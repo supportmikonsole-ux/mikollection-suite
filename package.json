@@ -1,0 +1,24 @@
+{
+  "name": "mikollection-suite",
+  "version": "0.9.0",
+  "description": "MiKollection for Choirs and MiKollection for Theatre: the suite's apps in one program",
+  "main": "main.js",
+  "author": "Michael A. Pierson",
+  "license": "UNLICENSED",
+  "private": true,
+  "scripts": {
+    "sync": "node sync-apps.js",
+    "start": "node sync-apps.js && electron . --package=choirs",
+    "theatre": "node sync-apps.js && electron . --package=theatre",
+    "build:choirs": "node sync-apps.js && npm run pack:choirs -- --win",
+    "build:theatre": "node sync-apps.js && npm run pack:theatre -- --win",
+    "build:win": "npm run build:choirs && npm run build:theatre",
+    "pack:choirs": "cross-env MI_PACKAGE=choirs CSC_IDENTITY_AUTO_DISCOVERY=false electron-builder --config builder.config.js",
+    "pack:theatre": "cross-env MI_PACKAGE=theatre CSC_IDENTITY_AUTO_DISCOVERY=false electron-builder --config builder.config.js"
+  },
+  "devDependencies": {
+    "cross-env": "^7.0.3",
+    "electron": "44.7.0",
+    "electron-builder": "^26.15.3"
+  }
+}

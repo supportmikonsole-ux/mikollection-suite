@@ -1,0 +1,1735 @@
+{
+  "format": "mikostume",
+  "version": 4,
+  "id": "kmy84yy3jjpxtb",
+  "kind": "production",
+  "name": "Lanterns on Juniper Street",
+  "year": "",
+  "units": "in",
+  "notes": "",
+  "ensembles": [],
+  "mikastLinks": [
+    {
+      "id": "kmy84yzuirczlh",
+      "path": "C:\\MiKollection Sample\\Lanterns on Juniper Street\\MiKast\\Lanterns on Juniper Street\\Lanterns on Juniper Street.mikast",
+      "prodId": "smpprodjuniper",
+      "prodName": "Lanterns on Juniper Street",
+      "groupId": "smpgcast",
+      "groupName": "Cast",
+      "ensembleId": "",
+      "savedAt": "2026-12-29T03:17:53.405Z",
+      "lastSync": "2026-12-29T03:18:11.293Z"
+    }
+  ],
+  "mikastLeftOut": [],
+  "people": [
+    {
+      "id": "kmy84z0pmwr7i7",
+      "first": "Nora",
+      "last": "Whitlock",
+      "pronouns": "she/her",
+      "part": "",
+      "role": "June Abbott",
+      "billing": "principal",
+      "crew": false,
+      "notes": "",
+      "active": true,
+      "ensembleIds": [],
+      "meas": {
+        "height": "5'5\"",
+        "chest": "39",
+        "waist": "32",
+        "head": "21.5",
+        "inseam": "30",
+        "shoe": "11",
+        "measDate": "2027-01-09",
+        "measBy": "Rosalind"
+      },
+      "added": "2026-12-29T03:18:11.291Z",
+      "source": "mikast",
+      "mikastId": "smpp01",
+      "mikastProd": "smpprodjuniper",
+      "mikastLinks": [
+        "kmy84yzuirczlh"
+      ],
+      "mikastFlag": "",
+      "mikastPart": "Soprano",
+      "mikastRole": "June Abbott",
+      "mikastBilling": "principal",
+      "partManual": false,
+      "roleManual": false,
+      "billingManual": false,
+      "mikastShot": "C:\\MiKollection Sample\\Lanterns on Juniper Street\\MiKast\\Lanterns on Juniper Street\\headshots\\smpp01.jpg",
+      "mikastUnit": "in",
+      "measBase": {
+        "height": "5'5\"",
+        "chest": "39",
+        "waist": "32",
+        "head": "21.5",
+        "inseam": "30",
+        "shoe": "11",
+        "measDate": "2027-01-09",
+        "measBy": "Rosalind"
+      },
+      "measPending": {},
+      "measFromMk": null
+    },
+    {
+      "id": "kmy84z0ponni0q",
+      "first": "Elliot",
+      "last": "Farrow",
+      "pronouns": "he/him",
+      "part": "",
+      "role": "Theo Marsh",
+      "billing": "principal",
+      "crew": false,
+      "notes": "",
+      "active": true,
+      "ensembleIds": [],
+      "meas": {
+        "height": "5'11\"",
+        "chest": "35",
+        "waist": "35",
+        "head": "21.5",
+        "inseam": "30",
+        "shoe": "7",
+        "measDate": "2027-01-09",
+        "measBy": "Rosalind"
+      },
+      "added": "2026-12-29T03:18:11.292Z",
+      "source": "mikast",
+      "mikastId": "smpp02",
+      "mikastProd": "smpprodjuniper",
+      "mikastLinks": [
+        "kmy84yzuirczlh"
+      ],
+      "mikastFlag": "",
+      "mikastPart": "Tenor",
+      "mikastRole": "Theo Marsh",
+      "mikastBilling": "principal",
+      "partManual": false,
+      "roleManual": false,
+      "billingManual": false,
+      "mikastShot": "C:\\MiKollection Sample\\Lanterns on Juniper Street\\MiKast\\Lanterns on Juniper Street\\headshots\\smpp02.jpg",
+      "mikastUnit": "in",
+      "measBase": {
+        "height": "5'11\"",
+        "chest": "35",
+        "waist": "35",
+        "head": "21.5",
+        "inseam": "30",
+        "shoe": "7",
+        "measDate": "2027-01-09",
+        "measBy": "Rosalind"
+      },
+      "measPending": {},
+      "measFromMk": null
+    },
+    {
+      "id": "kmy84z0pogywob",
+      "first": "Marguerite",
+      "last": "Sloan",
+      "pronouns": "she/her",
+      "part": "",
+      "role": "Mrs. Ogilvie",
+      "billing": "principal",
+      "crew": false,
+      "notes": "",
+      "active": true,
+      "ensembleIds": [],
+      "meas": {
+        "height": "5'4\"",
+        "chest": "33",
+        "waist": "27",
+        "head": "21.5",
+        "inseam": "30",
+        "shoe": "8",
+        "measDate": "2027-01-09",
+        "measBy": "Rosalind"
+      },
+      "added": "2026-12-29T03:18:11.292Z",
+      "source": "mikast",
+      "mikastId": "smpp03",
+      "mikastProd": "smpprodjuniper",
+      "mikastLinks": [
+        "kmy84yzuirczlh"
+      ],
+      "mikastFlag": "",
+      "mikastPart": "Alto",
+      "mikastRole": "Mrs. Ogilvie",
+      "mikastBilling": "principal",
+      "partManual": false,
+      "roleManual": false,
+      "billingManual": false,
+      "mikastShot": "C:\\MiKollection Sample\\Lanterns on Juniper Street\\MiKast\\Lanterns on Juniper Street\\headshots\\smpp03.jpg",
+      "mikastUnit": "in",
+      "measBase": {
+        "height": "5'4\"",
+        "chest": "33",
+        "waist": "27",
+        "head": "21.5",
+        "inseam": "30",
+        "shoe": "8",
+        "measDate": "2027-01-09",
+        "measBy": "Rosalind"
+      },
+      "measPending": {},
+      "measFromMk": null
+    },
+    {
+      "id": "kmy84z0po9id94",
+      "first": "Desmond",
+      "last": "Achebe",
+      "pronouns": "he/him",
+      "part": "",
+      "role": "Old Silas",
+      "billing": "principal",
+      "crew": false,
+      "notes": "",
+      "active": true,
+      "ensembleIds": [],
+      "meas": {
+        "height": "6'0\"",
+        "chest": "36",
+        "waist": "35",
+        "head": "22",
+        "inseam": "30",
+        "shoe": "11",
+        "measDate": "2027-01-09",
+        "measBy": "Rosalind"
+      },
+      "added": "2026-12-29T03:18:11.292Z",
+      "source": "mikast",
+      "mikastId": "smpp04",
+      "mikastProd": "smpprodjuniper",
+      "mikastLinks": [
+        "kmy84yzuirczlh"
+      ],
+      "mikastFlag": "",
+      "mikastPart": "Baritone",
+      "mikastRole": "Old Silas",
+      "mikastBilling": "principal",
+      "partManual": false,
+      "roleManual": false,
+      "billingManual": false,
+      "mikastShot": "C:\\MiKollection Sample\\Lanterns on Juniper Street\\MiKast\\Lanterns on Juniper Street\\headshots\\smpp04.jpg",
+      "mikastUnit": "in",
+      "measBase": {
+        "height": "6'0\"",
+        "chest": "36",
+        "waist": "35",
+        "head": "22",
+        "inseam": "30",
+        "shoe": "11",
+        "measDate": "2027-01-09",
+        "measBy": "Rosalind"
+      },
+      "measPending": {},
+      "measFromMk": null
+    },
+    {
+      "id": "kmy84z0pon7jhr",
+      "first": "Harold",
+      "last": "Pinkney",
+      "pronouns": "he/him",
+      "part": "",
+      "role": "Mayor Pettibone",
+      "billing": "supporting",
+      "crew": false,
+      "notes": "",
+      "active": true,
+      "ensembleIds": [],
+      "meas": {
+        "height": "5'9\"",
+        "chest": "36",
+        "waist": "30",
+        "head": "21.5",
+        "inseam": "33",
+        "shoe": "10",
+        "measDate": "2027-01-09",
+        "measBy": "Rosalind"
+      },
+      "added": "2026-12-29T03:18:11.292Z",
+      "source": "mikast",
+      "mikastId": "smpp05",
+      "mikastProd": "smpprodjuniper",
+      "mikastLinks": [
+        "kmy84yzuirczlh"
+      ],
+      "mikastFlag": "",
+      "mikastPart": "Baritone",
+      "mikastRole": "Mayor Pettibone",
+      "mikastBilling": "supporting",
+      "partManual": false,
+      "roleManual": false,
+      "billingManual": false,
+      "mikastShot": "C:\\MiKollection Sample\\Lanterns on Juniper Street\\MiKast\\Lanterns on Juniper Street\\headshots\\smpp05.jpg",
+      "mikastUnit": "in",
+      "measBase": {
+        "height": "5'9\"",
+        "chest": "36",
+        "waist": "30",
+        "head": "21.5",
+        "inseam": "33",
+        "shoe": "10",
+        "measDate": "2027-01-09",
+        "measBy": "Rosalind"
+      },
+      "measPending": {},
+      "measFromMk": null
+    },
+    {
+      "id": "kmy84z0poqtt0a",
+      "first": "Priya",
+      "last": "Raman",
+      "pronouns": "she/her",
+      "part": "",
+      "role": "Clara Vane",
+      "billing": "supporting",
+      "crew": false,
+      "notes": "",
+      "active": true,
+      "ensembleIds": [],
+      "meas": {
+        "height": "5'6\"",
+        "chest": "42",
+        "waist": "30",
+        "head": "22.5",
+        "inseam": "34",
+        "shoe": "11",
+        "measDate": "2027-01-09",
+        "measBy": "Rosalind"
+      },
+      "added": "2026-12-29T03:18:11.292Z",
+      "source": "mikast",
+      "mikastId": "smpp06",
+      "mikastProd": "smpprodjuniper",
+      "mikastLinks": [
+        "kmy84yzuirczlh"
+      ],
+      "mikastFlag": "",
+      "mikastPart": "Soprano",
+      "mikastRole": "Clara Vane",
+      "mikastBilling": "supporting",
+      "partManual": false,
+      "roleManual": false,
+      "billingManual": false,
+      "mikastShot": "C:\\MiKollection Sample\\Lanterns on Juniper Street\\MiKast\\Lanterns on Juniper Street\\headshots\\smpp06.jpg",
+      "mikastUnit": "in",
+      "measBase": {
+        "height": "5'6\"",
+        "chest": "42",
+        "waist": "30",
+        "head": "22.5",
+        "inseam": "34",
+        "shoe": "11",
+        "measDate": "2027-01-09",
+        "measBy": "Rosalind"
+      },
+      "measPending": {},
+      "measFromMk": null
+    },
+    {
+      "id": "kmy84z0pog5ny4",
+      "first": "Tobias",
+      "last": "Lindqvist",
+      "pronouns": "he/him",
+      "part": "",
+      "role": "Officer Finch",
+      "billing": "supporting",
+      "crew": false,
+      "notes": "",
+      "active": true,
+      "ensembleIds": [],
+      "meas": {
+        "height": "6'1\"",
+        "chest": "42",
+        "waist": "27",
+        "head": "23",
+        "inseam": "34",
+        "shoe": "9",
+        "measDate": "2027-01-09",
+        "measBy": "Rosalind"
+      },
+      "added": "2026-12-29T03:18:11.292Z",
+      "source": "mikast",
+      "mikastId": "smpp07",
+      "mikastProd": "smpprodjuniper",
+      "mikastLinks": [
+        "kmy84yzuirczlh"
+      ],
+      "mikastFlag": "",
+      "mikastPart": "Tenor",
+      "mikastRole": "Officer Finch",
+      "mikastBilling": "supporting",
+      "partManual": false,
+      "roleManual": false,
+      "billingManual": false,
+      "mikastShot": "C:\\MiKollection Sample\\Lanterns on Juniper Street\\MiKast\\Lanterns on Juniper Street\\headshots\\smpp07.jpg",
+      "mikastUnit": "in",
+      "measBase": {
+        "height": "6'1\"",
+        "chest": "42",
+        "waist": "27",
+        "head": "23",
+        "inseam": "34",
+        "shoe": "9",
+        "measDate": "2027-01-09",
+        "measBy": "Rosalind"
+      },
+      "measPending": {},
+      "measFromMk": null
+    },
+    {
+      "id": "kmy84z0po0b7j2",
+      "first": "Lucia",
+      "last": "Marrero",
+      "pronouns": "she/her",
+      "part": "",
+      "role": "Dot",
+      "billing": "supporting",
+      "crew": false,
+      "notes": "",
+      "active": true,
+      "ensembleIds": [],
+      "meas": {
+        "height": "5'2\"",
+        "chest": "38",
+        "waist": "28",
+        "head": "23",
+        "inseam": "33",
+        "shoe": "7",
+        "measDate": "2027-01-09",
+        "measBy": "Rosalind"
+      },
+      "added": "2026-12-29T03:18:11.292Z",
+      "source": "mikast",
+      "mikastId": "smpp08",
+      "mikastProd": "smpprodjuniper",
+      "mikastLinks": [
+        "kmy84yzuirczlh"
+      ],
+      "mikastFlag": "",
+      "mikastPart": "Alto",
+      "mikastRole": "Dot",
+      "mikastBilling": "supporting",
+      "partManual": false,
+      "roleManual": false,
+      "billingManual": false,
+      "mikastShot": "C:\\MiKollection Sample\\Lanterns on Juniper Street\\MiKast\\Lanterns on Juniper Street\\headshots\\smpp08.jpg",
+      "mikastUnit": "in",
+      "measBase": {
+        "height": "5'2\"",
+        "chest": "38",
+        "waist": "28",
+        "head": "23",
+        "inseam": "33",
+        "shoe": "7",
+        "measDate": "2027-01-09",
+        "measBy": "Rosalind"
+      },
+      "measPending": {},
+      "measFromMk": null
+    },
+    {
+      "id": "kmy84z0po1qe00",
+      "first": "Mateo",
+      "last": "Marrero",
+      "pronouns": "he/him",
+      "part": "",
+      "role": "Dash",
+      "billing": "supporting",
+      "crew": false,
+      "notes": "",
+      "active": true,
+      "ensembleIds": [],
+      "meas": {
+        "height": "5'3\"",
+        "chest": "36",
+        "waist": "31",
+        "head": "23",
+        "inseam": "29",
+        "shoe": "8",
+        "measDate": "2027-01-09",
+        "measBy": "Rosalind"
+      },
+      "added": "2026-12-29T03:18:11.292Z",
+      "source": "mikast",
+      "mikastId": "smpp09",
+      "mikastProd": "smpprodjuniper",
+      "mikastLinks": [
+        "kmy84yzuirczlh"
+      ],
+      "mikastFlag": "",
+      "mikastPart": "Tenor",
+      "mikastRole": "Dash",
+      "mikastBilling": "supporting",
+      "partManual": false,
+      "roleManual": false,
+      "billingManual": false,
+      "mikastShot": "C:\\MiKollection Sample\\Lanterns on Juniper Street\\MiKast\\Lanterns on Juniper Street\\headshots\\smpp09.jpg",
+      "mikastUnit": "in",
+      "measBase": {
+        "height": "5'3\"",
+        "chest": "36",
+        "waist": "31",
+        "head": "23",
+        "inseam": "29",
+        "shoe": "8",
+        "measDate": "2027-01-09",
+        "measBy": "Rosalind"
+      },
+      "measPending": {},
+      "measFromMk": null
+    },
+    {
+      "id": "kmy84z0pon75v5",
+      "first": "Wren",
+      "last": "Castellano",
+      "pronouns": "they/them",
+      "part": "",
+      "role": "Newsie / Ensemble",
+      "billing": "chorus",
+      "crew": false,
+      "notes": "",
+      "active": true,
+      "ensembleIds": [],
+      "meas": {
+        "height": "5'4\"",
+        "chest": "40",
+        "waist": "35",
+        "head": "22.5",
+        "inseam": "30",
+        "shoe": "8",
+        "measDate": "2027-01-09",
+        "measBy": "Rosalind"
+      },
+      "added": "2026-12-29T03:18:11.292Z",
+      "source": "mikast",
+      "mikastId": "smpp10",
+      "mikastProd": "smpprodjuniper",
+      "mikastLinks": [
+        "kmy84yzuirczlh"
+      ],
+      "mikastFlag": "",
+      "mikastPart": "Alto",
+      "mikastRole": "Newsie / Ensemble",
+      "mikastBilling": "chorus",
+      "partManual": false,
+      "roleManual": false,
+      "billingManual": false,
+      "mikastShot": "C:\\MiKollection Sample\\Lanterns on Juniper Street\\MiKast\\Lanterns on Juniper Street\\headshots\\smpp10.jpg",
+      "mikastUnit": "in",
+      "measBase": {
+        "height": "5'4\"",
+        "chest": "40",
+        "waist": "35",
+        "head": "22.5",
+        "inseam": "30",
+        "shoe": "8",
+        "measDate": "2027-01-09",
+        "measBy": "Rosalind"
+      },
+      "measPending": {},
+      "measFromMk": null
+    },
+    {
+      "id": "kmy84z0pond49g",
+      "first": "Grace",
+      "last": "Okafor",
+      "pronouns": "she/her",
+      "part": "",
+      "role": "Lamplighter / Ensemble",
+      "billing": "chorus",
+      "crew": false,
+      "notes": "",
+      "active": true,
+      "ensembleIds": [],
+      "meas": {
+        "height": "5'7\"",
+        "chest": "42",
+        "waist": "26",
+        "head": "23",
+        "inseam": "31",
+        "shoe": "11",
+        "measDate": "2027-01-09",
+        "measBy": "Rosalind"
+      },
+      "added": "2026-12-29T03:18:11.292Z",
+      "source": "mikast",
+      "mikastId": "smpp11",
+      "mikastProd": "smpprodjuniper",
+      "mikastLinks": [
+        "kmy84yzuirczlh"
+      ],
+      "mikastFlag": "",
+      "mikastPart": "Soprano",
+      "mikastRole": "Lamplighter / Ensemble",
+      "mikastBilling": "chorus",
+      "partManual": false,
+      "roleManual": false,
+      "billingManual": false,
+      "mikastShot": "C:\\MiKollection Sample\\Lanterns on Juniper Street\\MiKast\\Lanterns on Juniper Street\\headshots\\smpp11.jpg",
+      "mikastUnit": "in",
+      "measBase": {
+        "height": "5'7\"",
+        "chest": "42",
+        "waist": "26",
+        "head": "23",
+        "inseam": "31",
+        "shoe": "11",
+        "measDate": "2027-01-09",
+        "measBy": "Rosalind"
+      },
+      "measPending": {},
+      "measFromMk": null
+    },
+    {
+      "id": "kmy84z0pofoobu",
+      "first": "Simon",
+      "last": "Beckett",
+      "pronouns": "he/him",
+      "part": "",
+      "role": "Baker / Ensemble",
+      "billing": "chorus",
+      "crew": false,
+      "notes": "",
+      "active": true,
+      "ensembleIds": [],
+      "meas": {
+        "height": "5'10\"",
+        "chest": "40",
+        "waist": "34",
+        "head": "23",
+        "inseam": "31",
+        "shoe": "11",
+        "measDate": "2027-01-09",
+        "measBy": "Rosalind"
+      },
+      "added": "2026-12-29T03:18:11.292Z",
+      "source": "mikast",
+      "mikastId": "smpp12",
+      "mikastProd": "smpprodjuniper",
+      "mikastLinks": [
+        "kmy84yzuirczlh"
+      ],
+      "mikastFlag": "",
+      "mikastPart": "Baritone",
+      "mikastRole": "Baker / Ensemble",
+      "mikastBilling": "chorus",
+      "partManual": false,
+      "roleManual": false,
+      "billingManual": false,
+      "mikastShot": "C:\\MiKollection Sample\\Lanterns on Juniper Street\\MiKast\\Lanterns on Juniper Street\\headshots\\smpp12.jpg",
+      "mikastUnit": "in",
+      "measBase": {
+        "height": "5'10\"",
+        "chest": "40",
+        "waist": "34",
+        "head": "23",
+        "inseam": "31",
+        "shoe": "11",
+        "measDate": "2027-01-09",
+        "measBy": "Rosalind"
+      },
+      "measPending": {},
+      "measFromMk": null
+    },
+    {
+      "id": "kmy84z0polr688",
+      "first": "Hana",
+      "last": "Ishikawa",
+      "pronouns": "she/her",
+      "part": "",
+      "role": "Ensemble",
+      "billing": "chorus",
+      "crew": false,
+      "notes": "",
+      "active": true,
+      "ensembleIds": [],
+      "meas": {
+        "height": "5'3\"",
+        "chest": "40",
+        "waist": "30",
+        "head": "22.5",
+        "inseam": "29",
+        "shoe": "10",
+        "measDate": "2027-01-09",
+        "measBy": "Rosalind"
+      },
+      "added": "2026-12-29T03:18:11.292Z",
+      "source": "mikast",
+      "mikastId": "smpp13",
+      "mikastProd": "smpprodjuniper",
+      "mikastLinks": [
+        "kmy84yzuirczlh"
+      ],
+      "mikastFlag": "",
+      "mikastPart": "Soprano",
+      "mikastRole": "Ensemble",
+      "mikastBilling": "chorus",
+      "partManual": false,
+      "roleManual": false,
+      "billingManual": false,
+      "mikastShot": "C:\\MiKollection Sample\\Lanterns on Juniper Street\\MiKast\\Lanterns on Juniper Street\\headshots\\smpp13.jpg",
+      "mikastUnit": "in",
+      "measBase": {
+        "height": "5'3\"",
+        "chest": "40",
+        "waist": "30",
+        "head": "22.5",
+        "inseam": "29",
+        "shoe": "10",
+        "measDate": "2027-01-09",
+        "measBy": "Rosalind"
+      },
+      "measPending": {},
+      "measFromMk": null
+    },
+    {
+      "id": "kmy84z0po4ockm",
+      "first": "Peter",
+      "last": "Vandermeer",
+      "pronouns": "he/him",
+      "part": "",
+      "role": "Ensemble",
+      "billing": "chorus",
+      "crew": false,
+      "notes": "",
+      "active": true,
+      "ensembleIds": [],
+      "meas": {
+        "height": "6'2\""
+      },
+      "added": "2026-12-29T03:18:11.292Z",
+      "source": "mikast",
+      "mikastId": "smpp14",
+      "mikastProd": "smpprodjuniper",
+      "mikastLinks": [
+        "kmy84yzuirczlh"
+      ],
+      "mikastFlag": "",
+      "mikastPart": "Tenor",
+      "mikastRole": "Ensemble",
+      "mikastBilling": "chorus",
+      "partManual": false,
+      "roleManual": false,
+      "billingManual": false,
+      "mikastShot": "C:\\MiKollection Sample\\Lanterns on Juniper Street\\MiKast\\Lanterns on Juniper Street\\headshots\\smpp14.jpg",
+      "mikastUnit": "in",
+      "measBase": {
+        "height": "6'2\""
+      },
+      "measPending": {},
+      "measFromMk": null
+    },
+    {
+      "id": "kmy84z0po97zj0",
+      "first": "Alma",
+      "last": "Reyes",
+      "pronouns": "she/her",
+      "part": "",
+      "role": "Ensemble",
+      "billing": "chorus",
+      "crew": false,
+      "notes": "",
+      "active": true,
+      "ensembleIds": [],
+      "meas": {
+        "height": "5'5\"",
+        "chest": "34",
+        "waist": "35",
+        "head": "22",
+        "inseam": "30",
+        "shoe": "9",
+        "measDate": "2027-01-09",
+        "measBy": "Rosalind"
+      },
+      "added": "2026-12-29T03:18:11.292Z",
+      "source": "mikast",
+      "mikastId": "smpp15",
+      "mikastProd": "smpprodjuniper",
+      "mikastLinks": [
+        "kmy84yzuirczlh"
+      ],
+      "mikastFlag": "",
+      "mikastPart": "Alto",
+      "mikastRole": "Ensemble",
+      "mikastBilling": "chorus",
+      "partManual": false,
+      "roleManual": false,
+      "billingManual": false,
+      "mikastShot": "C:\\MiKollection Sample\\Lanterns on Juniper Street\\MiKast\\Lanterns on Juniper Street\\headshots\\smpp15.jpg",
+      "mikastUnit": "in",
+      "measBase": {
+        "height": "5'5\"",
+        "chest": "34",
+        "waist": "35",
+        "head": "22",
+        "inseam": "30",
+        "shoe": "9",
+        "measDate": "2027-01-09",
+        "measBy": "Rosalind"
+      },
+      "measPending": {},
+      "measFromMk": null
+    },
+    {
+      "id": "kmy84z0pox8gw1",
+      "first": "Calvin",
+      "last": "Tate",
+      "pronouns": "he/him",
+      "part": "",
+      "role": "Ensemble",
+      "billing": "chorus",
+      "crew": false,
+      "notes": "",
+      "active": true,
+      "ensembleIds": [],
+      "meas": {
+        "height": "5'8\"",
+        "chest": "36",
+        "waist": "26",
+        "head": "21.5",
+        "inseam": "29",
+        "shoe": "8",
+        "measDate": "2027-01-09",
+        "measBy": "Rosalind"
+      },
+      "added": "2026-12-29T03:18:11.292Z",
+      "source": "mikast",
+      "mikastId": "smpp16",
+      "mikastProd": "smpprodjuniper",
+      "mikastLinks": [
+        "kmy84yzuirczlh"
+      ],
+      "mikastFlag": "",
+      "mikastPart": "Baritone",
+      "mikastRole": "Ensemble",
+      "mikastBilling": "chorus",
+      "partManual": false,
+      "roleManual": false,
+      "billingManual": false,
+      "mikastShot": "C:\\MiKollection Sample\\Lanterns on Juniper Street\\MiKast\\Lanterns on Juniper Street\\headshots\\smpp16.jpg",
+      "mikastUnit": "in",
+      "measBase": {
+        "height": "5'8\"",
+        "chest": "36",
+        "waist": "26",
+        "head": "21.5",
+        "inseam": "29",
+        "shoe": "8",
+        "measDate": "2027-01-09",
+        "measBy": "Rosalind"
+      },
+      "measPending": {},
+      "measFromMk": null
+    },
+    {
+      "id": "kmy84z0poxa777",
+      "first": "Ivy",
+      "last": "Thornbury",
+      "pronouns": "she/her",
+      "part": "",
+      "role": "Ensemble",
+      "billing": "chorus",
+      "crew": false,
+      "notes": "",
+      "active": true,
+      "ensembleIds": [],
+      "meas": {
+        "height": "5'6\""
+      },
+      "added": "2026-12-29T03:18:11.292Z",
+      "source": "mikast",
+      "mikastId": "smpp17",
+      "mikastProd": "smpprodjuniper",
+      "mikastLinks": [
+        "kmy84yzuirczlh"
+      ],
+      "mikastFlag": "",
+      "mikastPart": "Soprano",
+      "mikastRole": "Ensemble",
+      "mikastBilling": "chorus",
+      "partManual": false,
+      "roleManual": false,
+      "billingManual": false,
+      "mikastShot": "C:\\MiKollection Sample\\Lanterns on Juniper Street\\MiKast\\Lanterns on Juniper Street\\headshots\\smpp17.jpg",
+      "mikastUnit": "in",
+      "measBase": {
+        "height": "5'6\""
+      },
+      "measPending": {},
+      "measFromMk": null
+    },
+    {
+      "id": "kmy84z0po6zf7e",
+      "first": "Jonah",
+      "last": "Feldman",
+      "pronouns": "he/him",
+      "part": "",
+      "role": "Ensemble",
+      "billing": "chorus",
+      "crew": false,
+      "notes": "",
+      "active": true,
+      "ensembleIds": [],
+      "meas": {
+        "height": "5'9\"",
+        "chest": "41",
+        "waist": "32",
+        "head": "22.5",
+        "inseam": "30",
+        "shoe": "9",
+        "measDate": "2027-01-09",
+        "measBy": "Rosalind"
+      },
+      "added": "2026-12-29T03:18:11.292Z",
+      "source": "mikast",
+      "mikastId": "smpp18",
+      "mikastProd": "smpprodjuniper",
+      "mikastLinks": [
+        "kmy84yzuirczlh"
+      ],
+      "mikastFlag": "",
+      "mikastPart": "Tenor",
+      "mikastRole": "Ensemble",
+      "mikastBilling": "chorus",
+      "partManual": false,
+      "roleManual": false,
+      "billingManual": false,
+      "mikastShot": "C:\\MiKollection Sample\\Lanterns on Juniper Street\\MiKast\\Lanterns on Juniper Street\\headshots\\smpp18.jpg",
+      "mikastUnit": "in",
+      "measBase": {
+        "height": "5'9\"",
+        "chest": "41",
+        "waist": "32",
+        "head": "22.5",
+        "inseam": "30",
+        "shoe": "9",
+        "measDate": "2027-01-09",
+        "measBy": "Rosalind"
+      },
+      "measPending": {},
+      "measFromMk": null
+    }
+  ],
+  "wearTypes": [
+    "Dress",
+    "Gown",
+    "Skirt",
+    "Blouse",
+    "Shirt",
+    "Pants",
+    "Jacket",
+    "Coat",
+    "Vest",
+    "Suit",
+    "Hat",
+    "Shoes",
+    "Cape",
+    "Accessory",
+    "Other"
+  ],
+  "wearNote": "",
+  "wear": [],
+  "kits": [],
+  "scenes": [
+    {
+      "id": "kmy850lrywvvkk",
+      "act": "Act One",
+      "name": "Market Morning",
+      "source": "mistage",
+      "mistageId": "ssmp012",
+      "inIds": [
+        "kmy84z0q6b8wfi",
+        "kmy84z0q60ohhi",
+        "kmy84z0q6qo6i6",
+        "kmy84z0q61uyj5",
+        "kmy84z0q6ltlyf",
+        "kmy84z0q6gtzc8",
+        "kmy84z0q6zswbf",
+        "kmy84z0q68ejvl",
+        "kmy84z0q67xou0",
+        "kmy84z0q6md7j5"
+      ],
+      "gone": false
+    },
+    {
+      "id": "kmy850lryjx6xt",
+      "act": "Act One",
+      "name": "The Lamplighter’s Shed",
+      "source": "mistage",
+      "mistageId": "ssmp018",
+      "inIds": [
+        "kmy84z0q6b8wfi",
+        "kmy84z0q6mgwza",
+        "kmy84z0q61uyj5",
+        "kmy84z0q6ltlyf"
+      ],
+      "gone": false
+    },
+    {
+      "id": "kmy850lryvl7kt",
+      "act": "Act One",
+      "name": "Town Meeting",
+      "source": "mistage",
+      "mistageId": "ssmp025",
+      "inIds": [
+        "kmy84z0q6b8wfi",
+        "kmy84z0q6mgwza",
+        "kmy84z0q60ohhi",
+        "kmy84z0q6qo6i6",
+        "kmy84z0q61uyj5",
+        "kmy84z0q6ltlyf",
+        "kmy84z0q6gsjm2",
+        "kmy84z0q6thbeb",
+        "kmy84z0q6gtzc8",
+        "kmy84z0q6zswbf",
+        "kmy84z0q68ejvl",
+        "kmy84z0q67xou0",
+        "kmy84z0q6md7j5"
+      ],
+      "gone": false
+    },
+    {
+      "id": "kmy850lryrybr7",
+      "act": "Act One",
+      "name": "First Snow",
+      "source": "mistage",
+      "mistageId": "ssmp032",
+      "inIds": [
+        "kmy84z0q6b8wfi",
+        "kmy84z0q6mgwza"
+      ],
+      "gone": false
+    },
+    {
+      "id": "kmy850lryh4xr5",
+      "act": "Act Two",
+      "name": "The Dark Street",
+      "source": "mistage",
+      "mistageId": "ssmp040",
+      "inIds": [
+        "kmy84z0q60ohhi",
+        "kmy84z0q6qo6i6",
+        "kmy84z0q61uyj5",
+        "kmy84z0q6ltlyf",
+        "kmy84z0q6gtzc8",
+        "kmy84z0q6zswbf",
+        "kmy84z0q68ejvl",
+        "kmy84z0q67xou0"
+      ],
+      "gone": false
+    },
+    {
+      "id": "kmy850lryh0789",
+      "act": "Act Two",
+      "name": "June’s Rooftop",
+      "source": "mistage",
+      "mistageId": "ssmp045",
+      "inIds": [
+        "kmy84z0q6b8wfi",
+        "kmy84z0q6thbeb"
+      ],
+      "gone": false
+    },
+    {
+      "id": "kmy850lry95vfx",
+      "act": "Act Two",
+      "name": "The Lantern Parade",
+      "source": "mistage",
+      "mistageId": "ssmp054",
+      "inIds": [
+        "kmy84z0q6b8wfi",
+        "kmy84z0q6mgwza",
+        "kmy84z0q60ohhi",
+        "kmy84z0q6qo6i6",
+        "kmy84z0q61uyj5",
+        "kmy84z0q6ltlyf",
+        "kmy84z0q6gsjm2",
+        "kmy84z0q6thbeb",
+        "kmy84z0q6gtzc8",
+        "kmy84z0q6zswbf",
+        "kmy84z0q68ejvl",
+        "kmy84z0q67xou0",
+        "kmy84z0q6md7j5"
+      ],
+      "gone": false
+    },
+    {
+      "id": "kmy850lrytqqbv",
+      "act": "Act Two",
+      "name": "Finale",
+      "source": "mistage",
+      "mistageId": "ssmp061",
+      "inIds": [
+        "kmy84z0q6b8wfi",
+        "kmy84z0q6mgwza",
+        "kmy84z0q60ohhi",
+        "kmy84z0q6qo6i6",
+        "kmy84z0q61uyj5",
+        "kmy84z0q6ltlyf",
+        "kmy84z0q6gsjm2",
+        "kmy84z0q6thbeb",
+        "kmy84z0q6gtzc8",
+        "kmy84z0q6zswbf",
+        "kmy84z0q68ejvl",
+        "kmy84z0q67xou0",
+        "kmy84z0q6md7j5"
+      ],
+      "gone": false
+    }
+  ],
+  "tracks": [
+    {
+      "id": "kmy84z0q6b8wfi",
+      "name": "June Abbott",
+      "source": "role",
+      "actorIds": [],
+      "notes": "",
+      "except": [],
+      "splitFrom": ""
+    },
+    {
+      "id": "kmy84z0q6mgwza",
+      "name": "Theo Marsh",
+      "source": "role",
+      "actorIds": [],
+      "notes": "",
+      "except": [],
+      "splitFrom": ""
+    },
+    {
+      "id": "kmy84z0q60ohhi",
+      "name": "Mrs. Ogilvie",
+      "source": "role",
+      "actorIds": [],
+      "notes": "",
+      "except": [],
+      "splitFrom": ""
+    },
+    {
+      "id": "kmy84z0q61uyj5",
+      "name": "Old Silas",
+      "source": "role",
+      "actorIds": [],
+      "notes": "",
+      "except": [],
+      "splitFrom": ""
+    },
+    {
+      "id": "kmy84z0q6gsjm2",
+      "name": "Mayor Pettibone",
+      "source": "role",
+      "actorIds": [],
+      "notes": "",
+      "except": [],
+      "splitFrom": ""
+    },
+    {
+      "id": "kmy84z0q6thbeb",
+      "name": "Clara Vane",
+      "source": "role",
+      "actorIds": [],
+      "notes": "",
+      "except": [],
+      "splitFrom": ""
+    },
+    {
+      "id": "kmy84z0q6gtzc8",
+      "name": "Officer Finch",
+      "source": "role",
+      "actorIds": [],
+      "notes": "",
+      "except": [],
+      "splitFrom": ""
+    },
+    {
+      "id": "kmy84z0q6zswbf",
+      "name": "Dot",
+      "source": "role",
+      "actorIds": [],
+      "notes": "",
+      "except": [],
+      "splitFrom": ""
+    },
+    {
+      "id": "kmy84z0q68ejvl",
+      "name": "Dash",
+      "source": "role",
+      "actorIds": [],
+      "notes": "",
+      "except": [],
+      "splitFrom": ""
+    },
+    {
+      "id": "kmy84z0q67xou0",
+      "name": "Newsie",
+      "source": "role",
+      "actorIds": [],
+      "notes": "",
+      "except": [],
+      "splitFrom": ""
+    },
+    {
+      "id": "kmy84z0q6md7j5",
+      "name": "Ensemble",
+      "source": "role",
+      "actorIds": [],
+      "notes": "",
+      "except": [],
+      "splitFrom": ""
+    },
+    {
+      "id": "kmy84z0q6ltlyf",
+      "name": "Lamplighter",
+      "source": "role",
+      "actorIds": [],
+      "notes": "",
+      "except": [],
+      "splitFrom": ""
+    },
+    {
+      "id": "kmy84z0q6qo6i6",
+      "name": "Baker",
+      "source": "role",
+      "actorIds": [],
+      "notes": "",
+      "except": [],
+      "splitFrom": ""
+    }
+  ],
+  "looks": [
+    {
+      "id": "smplk01",
+      "name": "June: street",
+      "color": "#a8434f",
+      "ownerIds": [
+        "kmy84z0q6b8wfi"
+      ],
+      "pieceIds": [
+        "smppc01",
+        "smppc02",
+        "smppc15"
+      ],
+      "notes": "",
+      "board": null
+    },
+    {
+      "id": "smplk02",
+      "name": "June: shed",
+      "color": "#b07a3a",
+      "ownerIds": [
+        "kmy84z0q6b8wfi"
+      ],
+      "pieceIds": [
+        "smppc02",
+        "smppc03",
+        "smppc15"
+      ],
+      "notes": "",
+      "board": null
+    },
+    {
+      "id": "smplk03",
+      "name": "June: rooftop",
+      "color": "#3f74a8",
+      "ownerIds": [
+        "kmy84z0q6b8wfi"
+      ],
+      "pieceIds": [
+        "smppc04",
+        "smppc05"
+      ],
+      "notes": "",
+      "board": null
+    },
+    {
+      "id": "smplk04",
+      "name": "June: parade",
+      "color": "#8f8040",
+      "ownerIds": [
+        "kmy84z0q6b8wfi"
+      ],
+      "pieceIds": [
+        "smppc01",
+        "smppc02",
+        "smppc14",
+        "smppc15"
+      ],
+      "notes": "",
+      "board": null
+    },
+    {
+      "id": "smplk05",
+      "name": "Theo: arrival",
+      "color": "#50709a",
+      "ownerIds": [
+        "kmy84z0q6mgwza"
+      ],
+      "pieceIds": [
+        "smppc06",
+        "smppc07"
+      ],
+      "notes": "",
+      "board": null
+    },
+    {
+      "id": "smplk06",
+      "name": "Theo: finale",
+      "color": "#4f8f5e",
+      "ownerIds": [
+        "kmy84z0q6mgwza"
+      ],
+      "pieceIds": [
+        "smppc06",
+        "smppc14"
+      ],
+      "notes": "",
+      "board": null
+    },
+    {
+      "id": "smplk07",
+      "name": "Bakery",
+      "color": "#8a5aa0",
+      "ownerIds": [
+        "kmy84z0q60ohhi",
+        "kmy84z0q6qo6i6"
+      ],
+      "pieceIds": [
+        "smppc08"
+      ],
+      "notes": "",
+      "board": null
+    },
+    {
+      "id": "smplk08",
+      "name": "Lamplighter",
+      "color": "#9a5440",
+      "ownerIds": [
+        "kmy84z0q61uyj5",
+        "kmy84z0q6ltlyf"
+      ],
+      "pieceIds": [
+        "smppc03",
+        "smppc09",
+        "smppc15"
+      ],
+      "notes": "",
+      "board": null
+    },
+    {
+      "id": "smplk09",
+      "name": "Mayor",
+      "color": "#5f63b0",
+      "ownerIds": [
+        "kmy84z0q6gsjm2"
+      ],
+      "pieceIds": [
+        "smppc06",
+        "smppc10"
+      ],
+      "notes": "",
+      "board": null
+    },
+    {
+      "id": "smplk10",
+      "name": "Clara: travel",
+      "color": "#b0608f",
+      "ownerIds": [
+        "kmy84z0q6thbeb"
+      ],
+      "pieceIds": [
+        "smppc11"
+      ],
+      "notes": "",
+      "board": null
+    },
+    {
+      "id": "smplk11",
+      "name": "Constable",
+      "color": "#3f8f8a",
+      "ownerIds": [
+        "kmy84z0q6gtzc8"
+      ],
+      "pieceIds": [
+        "smppc12"
+      ],
+      "notes": "",
+      "board": null
+    },
+    {
+      "id": "smplk12",
+      "name": "Newsies",
+      "color": "#6f9040",
+      "ownerIds": [
+        "kmy84z0q6zswbf",
+        "kmy84z0q68ejvl",
+        "kmy84z0q67xou0"
+      ],
+      "pieceIds": [
+        "smppc13",
+        "smppc07"
+      ],
+      "notes": "",
+      "board": null
+    },
+    {
+      "id": "smplk13",
+      "name": "Townsfolk",
+      "color": "#8f6a40",
+      "ownerIds": [
+        "kmy84z0q6md7j5"
+      ],
+      "pieceIds": [
+        "smppc07",
+        "smppc15"
+      ],
+      "notes": "",
+      "board": null
+    }
+  ],
+  "pieces": [
+    {
+      "id": "smppc01",
+      "tag": "P01",
+      "type": "Garment",
+      "desc": "Wool day coat",
+      "color": "Rust",
+      "size": "M",
+      "source": "Stock",
+      "status": "ready",
+      "location": "Rack 1",
+      "cost": "",
+      "notes": "",
+      "added": "2027-01-10T12:00:00.000Z",
+      "photos": []
+    },
+    {
+      "id": "smppc02",
+      "tag": "P02",
+      "type": "Garment",
+      "desc": "Walking skirt",
+      "color": "Brown",
+      "size": "",
+      "source": "Built",
+      "status": "alterations",
+      "location": "",
+      "cost": "",
+      "notes": "",
+      "added": "2027-01-10T12:00:00.000Z",
+      "photos": []
+    },
+    {
+      "id": "smppc03",
+      "tag": "P03",
+      "type": "Accessory",
+      "desc": "Lamplighter’s apron",
+      "color": "Leather",
+      "size": "",
+      "source": "Built",
+      "status": "building",
+      "location": "",
+      "cost": "",
+      "notes": "",
+      "added": "2027-01-10T12:00:00.000Z",
+      "photos": []
+    },
+    {
+      "id": "smppc04",
+      "tag": "P04",
+      "type": "Garment",
+      "desc": "Quilted dressing gown",
+      "color": "Blue",
+      "size": "",
+      "source": "Borrowed",
+      "status": "pulled",
+      "location": "",
+      "cost": "",
+      "notes": "",
+      "added": "2027-01-10T12:00:00.000Z",
+      "photos": []
+    },
+    {
+      "id": "smppc05",
+      "tag": "P05",
+      "type": "Accessory",
+      "desc": "Knit shawl",
+      "color": "Cream",
+      "size": "",
+      "source": "Bought",
+      "status": "ready",
+      "location": "Rack 1",
+      "cost": "18.00",
+      "notes": "",
+      "added": "2027-01-10T12:00:00.000Z",
+      "photos": []
+    },
+    {
+      "id": "smppc06",
+      "tag": "P06",
+      "type": "Garment",
+      "desc": "Three-piece suit",
+      "color": "Gray",
+      "size": "40R",
+      "source": "Stock",
+      "status": "fitting",
+      "location": "",
+      "cost": "",
+      "notes": "",
+      "added": "2027-01-10T12:00:00.000Z",
+      "photos": []
+    },
+    {
+      "id": "smppc07",
+      "tag": "P07",
+      "type": "Accessory",
+      "desc": "Long scarf",
+      "color": "Green",
+      "size": "",
+      "source": "Bought",
+      "status": "ready",
+      "location": "Rack 1",
+      "cost": "12.50",
+      "notes": "",
+      "added": "2027-01-10T12:00:00.000Z",
+      "photos": []
+    },
+    {
+      "id": "smppc08",
+      "tag": "P08",
+      "type": "Garment",
+      "desc": "Baker’s whites",
+      "color": "White",
+      "size": "",
+      "source": "Stock",
+      "status": "ready",
+      "location": "Rack 1",
+      "cost": "",
+      "notes": "",
+      "added": "2027-01-10T12:00:00.000Z",
+      "photos": []
+    },
+    {
+      "id": "smppc09",
+      "tag": "P09",
+      "type": "Hat / headpiece",
+      "desc": "Lamplighter’s cap",
+      "color": "Black",
+      "size": "",
+      "source": "Bought",
+      "status": "bought",
+      "location": "",
+      "cost": "22.00",
+      "notes": "",
+      "added": "2027-01-10T12:00:00.000Z",
+      "photos": []
+    },
+    {
+      "id": "smppc10",
+      "tag": "P10",
+      "type": "Accessory",
+      "desc": "Mayor’s sash",
+      "color": "Purple",
+      "size": "",
+      "source": "Built",
+      "status": "needed",
+      "location": "",
+      "cost": "",
+      "notes": "",
+      "added": "2027-01-10T12:00:00.000Z",
+      "photos": []
+    },
+    {
+      "id": "smppc11",
+      "tag": "P11",
+      "type": "Garment",
+      "desc": "Velvet traveling suit",
+      "color": "Plum",
+      "size": "8",
+      "source": "Rented",
+      "status": "sourcing",
+      "location": "",
+      "cost": "45.00",
+      "notes": "",
+      "added": "2027-01-10T12:00:00.000Z",
+      "photos": []
+    },
+    {
+      "id": "smppc12",
+      "tag": "P12",
+      "type": "Garment",
+      "desc": "Constable’s tunic",
+      "color": "Navy",
+      "size": "42",
+      "source": "Rented",
+      "status": "fitting",
+      "location": "",
+      "cost": "35.00",
+      "notes": "",
+      "added": "2027-01-10T12:00:00.000Z",
+      "photos": []
+    },
+    {
+      "id": "smppc13",
+      "tag": "P13",
+      "type": "Garment",
+      "desc": "Newsie knickers",
+      "color": "Tweed",
+      "size": "",
+      "source": "Stock",
+      "status": "ready",
+      "location": "Rack 1",
+      "cost": "",
+      "notes": "",
+      "added": "2027-01-10T12:00:00.000Z",
+      "photos": []
+    },
+    {
+      "id": "smppc14",
+      "tag": "P14",
+      "type": "Jewelry",
+      "desc": "Paper lantern pin",
+      "color": "Gold",
+      "size": "",
+      "source": "Built",
+      "status": "building",
+      "location": "",
+      "cost": "",
+      "notes": "",
+      "added": "2027-01-10T12:00:00.000Z",
+      "photos": []
+    },
+    {
+      "id": "smppc15",
+      "tag": "P15",
+      "type": "Shoes",
+      "desc": "Lace-up boots",
+      "color": "Black",
+      "size": "",
+      "source": "Stock",
+      "status": "ready",
+      "location": "Rack 1",
+      "cost": "",
+      "notes": "",
+      "added": "2027-01-10T12:00:00.000Z",
+      "photos": []
+    }
+  ],
+  "plot": {
+    "kmy84z0q6b8wfi": {
+      "kmy850lrywvvkk": "smplk01",
+      "kmy850lryvl7kt": "smplk01",
+      "kmy850lryrybr7": "smplk01",
+      "kmy850lryjx6xt": "smplk02",
+      "kmy850lryh0789": "smplk03",
+      "kmy850lry95vfx": "smplk04",
+      "kmy850lrytqqbv": "smplk04"
+    },
+    "kmy84z0q6mgwza": {
+      "kmy850lryjx6xt": "smplk05",
+      "kmy850lryvl7kt": "smplk05",
+      "kmy850lryrybr7": "smplk05",
+      "kmy850lry95vfx": "smplk05",
+      "kmy850lrytqqbv": "smplk06"
+    },
+    "kmy84z0q60ohhi": {
+      "kmy850lrywvvkk": "smplk07",
+      "kmy850lryvl7kt": "smplk07",
+      "kmy850lryh4xr5": "smplk07",
+      "kmy850lry95vfx": "smplk07",
+      "kmy850lrytqqbv": "smplk07"
+    },
+    "kmy84z0q6qo6i6": {
+      "kmy850lrywvvkk": "smplk07",
+      "kmy850lryvl7kt": "smplk07",
+      "kmy850lryh4xr5": "smplk07",
+      "kmy850lry95vfx": "smplk07",
+      "kmy850lrytqqbv": "smplk07"
+    },
+    "kmy84z0q61uyj5": {
+      "kmy850lrywvvkk": "smplk08",
+      "kmy850lryjx6xt": "smplk08",
+      "kmy850lryvl7kt": "smplk08",
+      "kmy850lryh4xr5": "smplk08",
+      "kmy850lry95vfx": "smplk08",
+      "kmy850lrytqqbv": "smplk08"
+    },
+    "kmy84z0q6ltlyf": {
+      "kmy850lrywvvkk": "smplk08",
+      "kmy850lryjx6xt": "smplk08",
+      "kmy850lryvl7kt": "smplk08",
+      "kmy850lryh4xr5": "smplk08",
+      "kmy850lry95vfx": "smplk08",
+      "kmy850lrytqqbv": "smplk08"
+    },
+    "kmy84z0q6gsjm2": {
+      "kmy850lryvl7kt": "smplk09",
+      "kmy850lry95vfx": "smplk09",
+      "kmy850lrytqqbv": "smplk09"
+    },
+    "kmy84z0q6thbeb": {
+      "kmy850lryvl7kt": "smplk10",
+      "kmy850lryh0789": "smplk10",
+      "kmy850lry95vfx": "smplk10",
+      "kmy850lrytqqbv": "smplk10"
+    },
+    "kmy84z0q6gtzc8": {
+      "kmy850lrywvvkk": "smplk11",
+      "kmy850lryvl7kt": "smplk11",
+      "kmy850lryh4xr5": "smplk11",
+      "kmy850lry95vfx": "smplk11",
+      "kmy850lrytqqbv": "smplk11"
+    },
+    "kmy84z0q6zswbf": {
+      "kmy850lrywvvkk": "smplk12",
+      "kmy850lryvl7kt": "smplk12",
+      "kmy850lryh4xr5": "smplk12",
+      "kmy850lry95vfx": "smplk12",
+      "kmy850lrytqqbv": "smplk12"
+    },
+    "kmy84z0q68ejvl": {
+      "kmy850lrywvvkk": "smplk12",
+      "kmy850lryvl7kt": "smplk12",
+      "kmy850lryh4xr5": "smplk12",
+      "kmy850lry95vfx": "smplk12",
+      "kmy850lrytqqbv": "smplk12"
+    },
+    "kmy84z0q67xou0": {
+      "kmy850lrywvvkk": "smplk12",
+      "kmy850lryvl7kt": "smplk12",
+      "kmy850lryh4xr5": "smplk12",
+      "kmy850lry95vfx": "smplk12",
+      "kmy850lrytqqbv": "smplk12"
+    },
+    "kmy84z0q6md7j5": {
+      "kmy850lrywvvkk": "smplk13",
+      "kmy850lryvl7kt": "smplk13",
+      "kmy850lry95vfx": "smplk13",
+      "kmy850lrytqqbv": "smplk13"
+    }
+  },
+  "mistageLink": {
+    "path": "C:\\MiKollection Sample\\Lanterns on Juniper Street\\MiStage\\Lanterns on Juniper Street\\Lanterns on Juniper Street.mistage",
+    "stageId": "kmy84yq4iy7h36",
+    "name": "Lanterns on Juniper Street",
+    "kind": "dramatic",
+    "savedAt": "2026-12-29T03:19:19.782Z",
+    "lastSync": "2026-12-29T03:19:25.246Z"
+  },
+  "pieceTypes": [
+    "Garment",
+    "Shoes",
+    "Hat / headpiece",
+    "Wig / hair",
+    "Accessory",
+    "Jewelry",
+    "Undergarment / foundation",
+    "Mask",
+    "Other"
+  ],
+  "todos": [],
+  "fittings": [],
+  "savedAt": "2026-12-29T03:19:26.168Z"
+}

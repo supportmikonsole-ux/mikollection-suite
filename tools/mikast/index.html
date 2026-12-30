@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta http-equiv="Content-Security-Policy"
+      content="default-src 'self' file:; script-src 'self' file:; style-src 'self' file: 'unsafe-inline'; font-src 'self' file: data:; img-src 'self' file: data: blob:; connect-src 'none'">
+<title>MiKast</title>
+<link rel="stylesheet" href="mi-fonts.css">
+<link rel="stylesheet" href="mi-theme.css">
+<link rel="stylesheet" href="mikast.css">
+</head>
+<body>
+
+<div id="frame">
+<div class="mi-console" id="console">
+  <!-- Brushed aluminum texture (same filter as MiKonsole and MiKue) -->
+  <div class="mi-console-texture">
+    <svg xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice">
+      <defs>
+        <filter id="hbrush" x="0%" y="0%" width="100%" height="100%" color-interpolation-filters="sRGB" primitiveUnits="userSpaceOnUse">
+          <feTurbulence type="turbulence" baseFrequency="0.003 0.33" numOctaves="3" seed="29" result="scratches"/>
+          <feColorMatrix type="saturate" values="0" in="scratches" result="gs"/>
+          <feComponentTransfer in="gs" result="cs">
+            <feFuncR type="linear" slope="2.6" intercept="-0.75"/>
+            <feFuncG type="linear" slope="2.6" intercept="-0.75"/>
+            <feFuncB type="linear" slope="2.6" intercept="-0.75"/>
+          </feComponentTransfer>
+          <feTurbulence type="turbulence" baseFrequency="0.001 0.25" numOctaves="1" seed="7" result="bands"/>
+          <feColorMatrix type="saturate" values="0" in="bands" result="gb"/>
+          <feComponentTransfer in="gb" result="cb">
+            <feFuncR type="linear" slope="0.5" intercept="-0.08"/>
+            <feFuncG type="linear" slope="0.5" intercept="-0.08"/>
+            <feFuncB type="linear" slope="0.5" intercept="-0.08"/>
+          </feComponentTransfer>
+          <feBlend in="cs" in2="cb" mode="screen" result="combined"/>
+          <feTurbulence type="fractalNoise" baseFrequency="0.55" numOctaves="4" seed="17" result="grain"/>
+          <feColorMatrix type="saturate" values="0" in="grain" result="gg"/>
+          <feBlend in="combined" in2="gg" mode="screen" result="full"/>
+          <feBlend in="SourceGraphic" in2="full" mode="soft-light" result="out"/>
+          <feComposite in="out" in2="SourceGraphic" operator="in"/>
+        </filter>
+      </defs>
+      <rect width="100%" height="100%" fill="#2c2c2c"/>
+      <rect width="100%" height="100%" filter="url(#hbrush)" opacity="0.11" fill="#949292"/>
+    </svg>
+  </div>
+
+  <div id="consoleInner">
+    <!-- ── Header ─────────────────────────────────────────────────── -->
+    <div class="mi-header">
+      <div class="mi-header-left">
+      <div class="mi-brand">
+        <svg width="40" height="50" viewBox="0 0 32 40" fill="none" style="display:block;flex-shrink:0">
+          <!-- Call-board sign-in sheet: a clipboard with names ticked off -->
+          <rect x="6" y="8" width="20" height="27" rx="2" stroke="#d4a84b" stroke-width="1.5"/>
+          <rect x="12" y="5.5" width="8" height="5" rx="1.2" fill="#d4a84b" opacity="0.85"/>
+          <path d="M9 16.2 L10.6 17.8 L13.2 14.6 M9 22.2 L10.6 23.8 L13.2 20.6" stroke="#d4a84b" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+          <rect x="9.2" y="27" width="3.6" height="3.4" rx="0.6" stroke="#d4a84b" stroke-width="1"/>
+          <path d="M15.5 16.3 H23 M15.5 22.3 H22 M15.5 28.7 H23" stroke="#d4a84b" stroke-width="1" stroke-linecap="round" opacity="0.55"/>
+        </svg>
+        <div>
+          <div class="mi-brand-name">M<span class="mi-brand-i">i</span>KAST</div>
+          <div class="mi-brand-sub">Cast &amp; Company</div>
+        </div>
+      </div>
+
+      <!-- File area: same look as MiKonsole's file bar, in the header -->
+      <div class="mi-file">
+        <div class="mi-file-label">Production</div>
+        <div class="mi-file-name" id="prodName" title="Not saved yet">Untitled Production</div>
+        <button class="mi-file-btn" id="btnNew" title="New production (Ctrl+N)">New</button>
+        <button class="mi-file-btn" id="btnOpen" title="Open a production (Ctrl+O)">Open</button>
+        <button class="mi-file-btn" id="btnSave" title="Save (Ctrl+S)">Save</button>
+        <button class="mi-file-btn" id="btnSaveAs" title="Save under a new name (Ctrl+Shift+S)">Save As</button>
+        <div class="mi-file-status" id="fileStatus">unsaved</div>
+      </div>
+      </div>
+
+      <div class="mi-status-bar">
+        <!-- People | Calls | Sign-in | Mics -->
+        <div class="seg mode-seg" role="group" aria-label="Mode">
+          <button class="mi-btn seg-btn" id="btnModePeople" title="The roster">People</button>
+          <button class="mi-btn seg-btn" id="btnModeCalls" title="Rehearsal and performance calls">Calls</button>
+          <button class="mi-btn seg-btn" id="btnModeSignin" title="Who has signed in for a call">Sign-in</button>
+          <button class="mi-btn seg-btn" id="btnModeMics" title="The mic plot: who wears each mic">Mics</button>
+        </div>
+        <div class="hdr-sep"></div>
+        <!-- Utilities menu -->
+        <div class="mi-menu" id="utilWrap">
+          <button class="mi-btn" id="btnUtil" aria-haspopup="true" aria-expanded="false" title="Import, groups, printing, manual">Utilities <span class="menu-caret">▾</span></button>
+          <div class="menu-list" id="utilMenu" role="menu">
+            <button class="menu-item" role="menuitem" id="miImport"><span>Import Roster…</span><span class="menu-hint">CSV or paste</span></button>
+            <button class="menu-item" role="menuitem" id="miGroups"><span>Groups</span><span class="menu-hint">cast, crew, sections</span></button>
+            <button class="menu-item" role="menuitem" id="miNumbers"><span>Sign-in Numbers…</span><span class="menu-hint">random, school or by name</span></button>
+            <button class="menu-item" role="menuitem" id="miConflicts"><span>Conflicts…</span><span class="menu-hint">dates people can't make</span></button>
+            <div class="menu-sep"></div>
+            <button class="menu-item" role="menuitem" id="miPrint"><span>Print &amp; PDF…</span><span class="menu-hint">roster, calls, mic plot</span></button>
+            <button class="menu-item" role="menuitem" id="miCsv"><span>Export CSV</span><span class="menu-hint">opens in Excel</span></button>
+            <div class="menu-sep"></div>
+            <button class="menu-item" role="menuitem" id="miManual"><span>User Manual</span><span class="menu-hint">F1</span></button>
+            <button class="menu-item" role="menuitem" id="miAbout"><span>About MiKast</span><span class="menu-hint">version</span></button>
+          </div>
+        </div>
+        <div class="hdr-sep"></div>
+        <button class="mi-btn mi-btn-exit" id="btnExit">Exit</button>
+      </div>
+    </div>
+
+    <!-- ── Save reminder: what MiKallbook reads isn't saved yet ──────── -->
+    <div class="save-bar" id="saveBar" role="status">
+      <span class="save-bar-dot"></span><span id="saveBarText"></span>
+      <button class="mi-btn mi-btn-go" id="btnSaveBar" title="Save (Ctrl+S)">Save Now</button>
+    </div>
+
+    <!-- ── Toolbar ────────────────────────────────────────────────── -->
+    <!-- Two halves over the list and the card, so the tick actions line up with the list's right edge -->
+    <div class="toolbar" id="peopleToolbar">
+      <div class="tb-half tb-list">
+        <button class="mi-btn mi-btn-go tb-add" id="btnAddPerson" title="Add a person (Ctrl+Shift+N)">+ Person</button>
+        <input class="mi-input tb-search" id="search" type="search" placeholder="Search names, roles, sections…  (Ctrl+F)" spellcheck="false">
+        <label class="tb-field"><span class="mi-label">Group</span>
+          <select class="mi-select" id="groupFilter" title="Show one group"></select></label>
+        <label class="tb-check" title="Also show people who have left the production"><input type="checkbox" id="showInactive"><span class="tb-check-text"> Show inactive</span></label>
+        <div class="tb-fill"></div>
+        <!-- Actions on the ticked people (Email now; batch changes later) -->
+        <div class="tick-acts" id="tickActs">
+          <button class="mi-btn tb-add" id="btnEmail" disabled>Email</button>
+        </div>
+      </div>
+      <div class="tb-half tb-card">
+        <div class="tb-fill"></div>
+        <span class="mi-label" id="peopleCount"></span>
+        <div class="seg" role="group" aria-label="View">
+          <button class="mi-btn seg-btn" id="btnViewList" title="List and details">List</button>
+          <button class="mi-btn seg-btn" id="btnViewPhotos" title="Headshot tiles">Photos</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- ── Body ───────────────────────────────────────────────────── -->
+    <div id="body">
+      <div class="people-wrap">
+        <div class="people-head" id="peopleHead"></div>
+        <div class="people-list mi-scroll" id="peopleList"></div>
+      </div>
+      <div class="mi-frame card-frame"><div class="card-wrap mi-scroll" id="cardWrap"></div></div>
+      <div class="photos mi-scroll" id="photos"></div>
+    </div>
+
+    <!-- ── Calls toolbar ──────────────────────────────────────────── -->
+    <div class="toolbar" id="callsToolbar">
+      <button class="mi-btn mi-btn-go tb-add" id="btnAddCall" title="Add a call (Ctrl+Shift+N)">+ Call</button>
+      <button class="mi-btn tb-add" id="btnAddRepeat" title="Add a run of calls on chosen weekdays">+ Repeating…</button>
+      <div class="seg" role="group" aria-label="Which calls">
+        <button class="mi-btn seg-btn" data-cfilter="upcoming" title="Today and later">Upcoming</button>
+        <button class="mi-btn seg-btn" data-cfilter="past" title="Before today, most recent first">Past</button>
+        <button class="mi-btn seg-btn" data-cfilter="all" title="Every call">All</button>
+      </div>
+      <label class="tb-field"><span class="mi-label">Month</span>
+        <select class="mi-select" id="callMonth" title="Show one month"></select></label>
+      <div class="tb-fill"></div>
+      <span class="mi-label" id="callCount"></span>
+    </div>
+
+    <!-- ── Calls body ─────────────────────────────────────────────── -->
+    <div id="callsBody">
+      <div class="people-wrap">
+        <div class="calls-head"><span>Time</span><span>Kind</span><span>Being worked · Place</span><span title="People called">Called</span></div>
+        <div class="people-list mi-scroll" id="callList"></div>
+      </div>
+      <div class="mi-frame card-frame"><div class="card-wrap mi-scroll" id="callCard"></div></div>
+    </div>
+
+    <!-- ── Sign-in toolbar ────────────────────────────────────────── -->
+    <div class="toolbar" id="signinToolbar">
+      <input class="mi-input si-date" type="date" id="siDate" title="The day">
+      <button class="mi-btn tb-add" id="btnSiToday" title="Today's call">Today</button>
+      <select class="mi-select si-call" id="siCall" title="The call"></select>
+      <div class="hdr-sep"></div>
+      <button class="mi-btn mi-btn-go tb-add" id="btnShare" title="Let phones and the stage-door kiosk sign in over the network">Start Sharing</button>
+      <button class="mi-btn tb-add" id="btnQr" title="The QR code and addresses for phones and the kiosk">QR Code…</button>
+      <button class="mi-btn tb-add" id="btnScreen" title="A full-screen sign-in page on this computer. Needs no network or permission.">Sign-in Screen…</button>
+      <div class="mi-status" id="shareStatus"></div>
+      <div class="tb-fill"></div>
+      <span class="si-counts" id="siCounts"></span>
+    </div>
+
+    <!-- ── Sign-in body ───────────────────────────────────────────── -->
+    <div id="signinBody">
+      <div class="mi-frame si-frame"><div class="si-wrap mi-scroll" id="siBody"></div></div>
+    </div>
+
+    <!-- ── Mics toolbar ───────────────────────────────────────────── -->
+    <div class="toolbar" id="micsToolbar">
+      <span class="mi-label">Plot</span>
+      <div class="seg" role="group" aria-label="Mic plot" id="micPlots"></div>
+      <button class="mi-btn tb-add" id="btnMicAddPlot" title="A new plot for swaps, copied from the one shown">+ Plot</button>
+      <div class="hdr-sep"></div>
+      <label class="tb-field"><span class="mi-label">Mics</span>
+        <input class="mi-input mic-count" id="micCount" type="number" min="1" max="200" step="1" title="How many mics the production has"></label>
+      <div class="tb-fill"></div>
+      <span class="mi-label" id="micUsed"></span>
+    </div>
+
+    <!-- ── Mics body ──────────────────────────────────────────────── -->
+    <div id="micsBody">
+      <div class="people-wrap">
+        <div class="mics-head"><span>Mic</span><span>Worn by</span><span>Note</span><span></span></div>
+        <div class="people-list mi-scroll" id="micList"></div>
+      </div>
+      <div class="mi-frame card-frame"><div class="card-wrap mi-scroll" id="micCard"></div></div>
+    </div>
+  </div>
+</div>
+</div>
+
+<!-- Groups -->
+<div class="modal-overlay" id="groupsOverlay">
+  <div class="modal groups-modal" id="groupsBody"></div>
+</div>
+
+<!-- Import Roster -->
+<div class="modal-overlay" id="importOverlay">
+  <div class="rp-dialog import-dialog" id="importBody"></div>
+</div>
+
+<!-- Print & PDF -->
+<div class="modal-overlay" id="printOverlay">
+  <div class="modal print-modal" id="printBody"></div>
+</div>
+
+<!-- New Call / Repeating Calls -->
+<div class="modal-overlay" id="callDlgOverlay">
+  <div class="rp-dialog call-dialog" id="callDlgBody"></div>
+</div>
+
+<!-- Who Is Called (for a call on the card) -->
+<div class="modal-overlay" id="whoOverlay">
+  <div class="modal who-modal" id="whoBody"></div>
+</div>
+
+<!-- Sign-in QR code -->
+<div class="modal-overlay" id="qrOverlay">
+  <div class="modal qr-modal" id="qrBody"></div>
+</div>
+
+<!-- Conflicts (all) and one conflict -->
+<div class="modal-overlay" id="confOverlay">
+  <div class="rp-dialog conf-dialog" id="confBody"></div>
+</div>
+<div class="modal-overlay" id="confEdOverlay">
+  <div class="modal conf-ed-modal" id="confEdBody"></div>
+</div>
+
+<!-- Opening the Sign-in Screen (signin.js, 2026-12-23) -->
+<div class="modal-overlay" id="scrOverlay">
+  <div class="modal scr-modal" id="scrBody"></div>
+</div>
+
+<!-- Absent warning -->
+<div class="modal-overlay" id="absentOverlay">
+  <div class="modal absent-modal" id="absentBody"></div>
+</div>
+
+<!-- MiKostume: boxes changed in both apps (mikostume-link.js) -->
+<div class="modal-overlay" id="kostOverlay">
+  <div class="modal kost-modal" id="kostBody"></div>
+</div>
+
+<!-- Modal (questions) -->
+<div class="modal-overlay" id="modalOverlay">
+  <div class="modal">
+    <div class="modal-msg" id="modalMsg"></div>
+    <div class="modal-detail" id="modalDetail"></div>
+    <div class="modal-btns" id="modalBtns"></div>
+  </div>
+</div>
+
+<!-- Start screen (2026.01 step 2): shown when the app opens, and for New -->
+<div class="start-overlay" id="startOverlay">
+  <div class="start-box" id="startBody"></div>
+</div>
+<div id="toasts"></div>
+
+<script src="roster-io.js"></script>
+<script src="attend-grid.js"></script>
+<script src="app.js"></script>
+<script src="calls.js"></script>
+<script src="vendor/qrcode/qrcode.js"></script>
+<script src="signin.js"></script>
+<script src="mics.js"></script>
+<script src="conflicts.js"></script>
+<script src="mikostume-link.js"></script>
+<script src="mi-menubar.js"></script>
+</body>
+</html>

@@ -1,0 +1,1013 @@
+{
+  "format": "micallbook",
+  "version": 1,
+  "id": "my850xfiyzywcf",
+  "name": "Untitled Show",
+  "document": {
+    "type": "script",
+    "pdf": {
+      "path": "script/Lanterns on Juniper Street Script.pdf",
+      "name": "Lanterns on Juniper Street Script.pdf"
+    }
+  },
+  "settings": {
+    "tabSide": "right"
+  },
+  "departments": [
+    {
+      "id": "my850xfike0dj4",
+      "code": "LX",
+      "name": "Lighting",
+      "color": "#d4a84b",
+      "target": "mikonsole",
+      "mics": false
+    },
+    {
+      "id": "my850xfj5pr6ps",
+      "code": "SQ",
+      "name": "Sound",
+      "color": "#4cc4c4",
+      "target": "micue",
+      "mics": false
+    },
+    {
+      "id": "my850xfjm30ie7",
+      "code": "MIC",
+      "name": "Sound Board",
+      "color": "#b8d86a",
+      "target": "none",
+      "mics": true
+    },
+    {
+      "id": "my850xfj6pw745",
+      "code": "FLY",
+      "name": "Fly",
+      "color": "#d9a0e0",
+      "target": "none",
+      "mics": false
+    },
+    {
+      "id": "my850xfj2obouo",
+      "code": "SPOT",
+      "name": "Followspot",
+      "color": "#e88a5a",
+      "target": "none",
+      "mics": false
+    },
+    {
+      "id": "my850xfjctblex",
+      "code": "VIDEO",
+      "name": "Video",
+      "color": "#f08cb0",
+      "target": "none",
+      "mics": false
+    },
+    {
+      "id": "my850xfjjfev6v",
+      "code": "DECK",
+      "name": "Deck",
+      "color": "#a8a49a",
+      "target": "none",
+      "mics": false
+    }
+  ],
+  "goPoints": [
+    {
+      "id": "smpgo01",
+      "at": {
+        "page": 1,
+        "x": 0.08,
+        "y": 0.18181818181818177
+      },
+      "standby": {
+        "page": 1,
+        "x": 0.08,
+        "y": 0.1515151515151515
+      },
+      "warn": null,
+      "cues": [
+        {
+          "dept": "@ms",
+          "number": "up1"
+        },
+        {
+          "dept": "my850xfike0dj4",
+          "number": "1"
+        },
+        {
+          "dept": "my850xfj5pr6ps",
+          "number": "2"
+        }
+      ],
+      "note": "",
+      "visual": false
+    },
+    {
+      "id": "smpgo02",
+      "at": {
+        "page": 1,
+        "x": 0.08,
+        "y": 0.24747474747474751
+      },
+      "standby": null,
+      "warn": null,
+      "cues": [
+        {
+          "dept": "my850xfjm30ie7",
+          "number": "8-9",
+          "mics": [
+            {
+              "m": "8-9",
+              "io": "in"
+            }
+          ]
+        }
+      ],
+      "note": "",
+      "visual": false
+    },
+    {
+      "id": "smpgo03",
+      "at": {
+        "page": 1,
+        "x": 0.08,
+        "y": 0.3232323232323232
+      },
+      "standby": null,
+      "warn": null,
+      "cues": [
+        {
+          "dept": "my850xfj5pr6ps",
+          "number": "3"
+        },
+        {
+          "dept": "my850xfike0dj4",
+          "number": "2"
+        }
+      ],
+      "note": "With the door",
+      "visual": true
+    },
+    {
+      "id": "smpgo04",
+      "at": {
+        "page": 1,
+        "x": 0.08,
+        "y": 0.41666666666666663
+      },
+      "standby": null,
+      "warn": null,
+      "cues": [
+        {
+          "dept": "my850xfjm30ie7",
+          "number": "1, 3-4",
+          "mics": [
+            {
+              "m": "1, 3-4",
+              "io": "in"
+            }
+          ]
+        }
+      ],
+      "note": "",
+      "visual": false
+    },
+    {
+      "id": "smpgo05",
+      "at": {
+        "page": 1,
+        "x": 0.08,
+        "y": 0.5858585858585859
+      },
+      "standby": {
+        "page": 1,
+        "x": 0.08,
+        "y": 0.5101010101010102
+      },
+      "warn": null,
+      "cues": [
+        {
+          "dept": "my850xfike0dj4",
+          "number": "3"
+        },
+        {
+          "dept": "my850xfj2obouo",
+          "number": "1"
+        }
+      ],
+      "note": "As the lamp catches",
+      "visual": true
+    },
+    {
+      "id": "smpgo06",
+      "at": {
+        "page": 1,
+        "x": 0.08,
+        "y": 0.7083333333333333
+      },
+      "standby": null,
+      "warn": null,
+      "cues": [
+        {
+          "dept": "my850xfike0dj4",
+          "number": "4"
+        },
+        {
+          "dept": "my850xfj5pr6ps",
+          "number": "4"
+        }
+      ],
+      "note": "",
+      "visual": false
+    },
+    {
+      "id": "smpgo07",
+      "at": {
+        "page": 1,
+        "x": 0.08,
+        "y": 0.7853535353535354
+      },
+      "standby": null,
+      "warn": null,
+      "cues": [
+        {
+          "dept": "my850xfike0dj4",
+          "number": "5"
+        },
+        {
+          "dept": "my850xfjjfev6v",
+          "number": "1"
+        }
+      ],
+      "note": "",
+      "visual": false
+    },
+    {
+      "id": "smpgo08",
+      "at": {
+        "page": 2,
+        "x": 0.08,
+        "y": 0.2727272727272727
+      },
+      "standby": {
+        "page": 2,
+        "x": 0.08,
+        "y": 0.19696969696969702
+      },
+      "warn": null,
+      "cues": [
+        {
+          "dept": "my850xfj5pr6ps",
+          "number": "5"
+        }
+      ],
+      "note": "",
+      "visual": false
+    },
+    {
+      "id": "smpgo09",
+      "at": {
+        "page": 2,
+        "x": 0.08,
+        "y": 0.3964646464646465
+      },
+      "standby": null,
+      "warn": null,
+      "cues": [
+        {
+          "dept": "my850xfike0dj4",
+          "number": "6"
+        },
+        {
+          "dept": "my850xfjjfev6v",
+          "number": "2"
+        }
+      ],
+      "note": "",
+      "visual": false
+    },
+    {
+      "id": "smpgo10",
+      "at": {
+        "page": 2,
+        "x": 0.08,
+        "y": 0.696969696969697
+      },
+      "standby": null,
+      "warn": null,
+      "cues": [
+        {
+          "dept": "my850xfike0dj4",
+          "number": "7"
+        }
+      ],
+      "note": "",
+      "visual": true
+    },
+    {
+      "id": "smpgo11",
+      "at": {
+        "page": 2,
+        "x": 0.08,
+        "y": 0.7727272727272727
+      },
+      "standby": {
+        "page": 2,
+        "x": 0.08,
+        "y": 0.7436868686868687
+      },
+      "warn": null,
+      "cues": [
+        {
+          "dept": "my850xfike0dj4",
+          "number": "8"
+        },
+        {
+          "dept": "my850xfj5pr6ps",
+          "number": "6"
+        },
+        {
+          "dept": "my850xfj6pw745",
+          "number": "1"
+        }
+      ],
+      "note": "Snow bag",
+      "visual": true
+    },
+    {
+      "id": "smpgo12",
+      "at": {
+        "page": 3,
+        "x": 0.08,
+        "y": 0.13383838383838387
+      },
+      "standby": null,
+      "warn": null,
+      "cues": [
+        {
+          "dept": "my850xfike0dj4",
+          "number": "9"
+        },
+        {
+          "dept": "my850xfj2obouo",
+          "number": "2"
+        }
+      ],
+      "note": "",
+      "visual": false
+    },
+    {
+      "id": "smpgo13",
+      "at": {
+        "page": 3,
+        "x": 0.08,
+        "y": 0.321969696969697
+      },
+      "standby": null,
+      "warn": null,
+      "cues": [
+        {
+          "dept": "my850xfj5pr6ps",
+          "number": "7"
+        },
+        {
+          "dept": "my850xfike0dj4",
+          "number": "10"
+        }
+      ],
+      "note": "",
+      "visual": false
+    },
+    {
+      "id": "smpgo14",
+      "at": {
+        "page": 3,
+        "x": 0.08,
+        "y": 0.351010101010101
+      },
+      "standby": null,
+      "warn": null,
+      "cues": [
+        {
+          "dept": "my850xfike0dj4",
+          "number": "11"
+        },
+        {
+          "dept": "my850xfj5pr6ps",
+          "number": "8"
+        },
+        {
+          "dept": "@ms",
+          "number": "down1"
+        }
+      ],
+      "note": "",
+      "visual": false
+    },
+    {
+      "id": "smpgo15",
+      "at": {
+        "page": 4,
+        "x": 0.08,
+        "y": 0.18181818181818177
+      },
+      "standby": null,
+      "warn": null,
+      "cues": [
+        {
+          "dept": "@ms",
+          "number": "up2"
+        },
+        {
+          "dept": "my850xfike0dj4",
+          "number": "12"
+        }
+      ],
+      "note": "",
+      "visual": false
+    },
+    {
+      "id": "smpgo16",
+      "at": {
+        "page": 4,
+        "x": 0.08,
+        "y": 0.4457070707070707
+      },
+      "standby": null,
+      "warn": null,
+      "cues": [
+        {
+          "dept": "my850xfike0dj4",
+          "number": "13"
+        },
+        {
+          "dept": "my850xfj2obouo",
+          "number": "3"
+        }
+      ],
+      "note": "",
+      "visual": false
+    },
+    {
+      "id": "smpgo17",
+      "at": {
+        "page": 4,
+        "x": 0.08,
+        "y": 0.7575757575757576
+      },
+      "standby": {
+        "page": 4,
+        "x": 0.08,
+        "y": 0.6805555555555556
+      },
+      "warn": null,
+      "cues": [
+        {
+          "dept": "my850xfj5pr6ps",
+          "number": "9"
+        },
+        {
+          "dept": "my850xfike0dj4",
+          "number": "14"
+        },
+        {
+          "dept": "my850xfj2obouo",
+          "number": "4"
+        }
+      ],
+      "note": "From the house",
+      "visual": true
+    },
+    {
+      "id": "smpgo18",
+      "at": {
+        "page": 5,
+        "x": 0.08,
+        "y": 0.08585858585858586
+      },
+      "standby": null,
+      "warn": null,
+      "cues": [
+        {
+          "dept": "my850xfike0dj4",
+          "number": "15"
+        }
+      ],
+      "note": "",
+      "visual": true
+    },
+    {
+      "id": "smpgo19",
+      "at": {
+        "page": 5,
+        "x": 0.08,
+        "y": 0.321969696969697
+      },
+      "standby": null,
+      "warn": null,
+      "cues": [
+        {
+          "dept": "my850xfike0dj4",
+          "number": "16"
+        },
+        {
+          "dept": "my850xfjjfev6v",
+          "number": "3"
+        }
+      ],
+      "note": "",
+      "visual": false
+    },
+    {
+      "id": "smpgo20",
+      "at": {
+        "page": 5,
+        "x": 0.08,
+        "y": 0.351010101010101
+      },
+      "standby": null,
+      "warn": null,
+      "cues": [
+        {
+          "dept": "my850xfike0dj4",
+          "number": "17"
+        },
+        {
+          "dept": "my850xfj5pr6ps",
+          "number": "10"
+        },
+        {
+          "dept": "@ms",
+          "number": "down2"
+        }
+      ],
+      "note": "Slow, 12 count",
+      "visual": false
+    }
+  ],
+  "callOrder": null,
+  "timing": {
+    "acts": 2
+  },
+  "reportFields": [
+    {
+      "id": "my850y89qy68b7",
+      "label": "Stage manager",
+      "type": "line",
+      "carry": true
+    },
+    {
+      "id": "my850y89ijwc91",
+      "label": "Call time",
+      "type": "time",
+      "carry": true
+    },
+    {
+      "id": "my850y89uvsse9",
+      "label": "House count",
+      "type": "number",
+      "carry": false
+    },
+    {
+      "id": "my850y895eqsqg",
+      "label": "Absent / late",
+      "type": "line",
+      "carry": false
+    },
+    {
+      "id": "my850y8924asii",
+      "label": "Called",
+      "type": "line",
+      "carry": false
+    },
+    {
+      "id": "my850y89jt6hmw",
+      "label": "General",
+      "type": "text",
+      "carry": false
+    },
+    {
+      "id": "my850y89nwctw2",
+      "label": "Lighting (LX)",
+      "type": "text",
+      "carry": false
+    },
+    {
+      "id": "my850y89f4fl7m",
+      "label": "Sound (SQ)",
+      "type": "text",
+      "carry": false
+    },
+    {
+      "id": "my850y894bjzkd",
+      "label": "Sound Board (MIC)",
+      "type": "text",
+      "carry": false
+    },
+    {
+      "id": "my850y89p4b2cu",
+      "label": "Fly (FLY)",
+      "type": "text",
+      "carry": false
+    },
+    {
+      "id": "my850y89rlpzuz",
+      "label": "Followspot (SPOT)",
+      "type": "text",
+      "carry": false
+    },
+    {
+      "id": "my850y89jgzbxz",
+      "label": "Video (VIDEO)",
+      "type": "text",
+      "carry": false
+    },
+    {
+      "id": "my850y893pq1o9",
+      "label": "Deck (DECK)",
+      "type": "text",
+      "carry": false
+    },
+    {
+      "id": "my850y8929jush",
+      "label": "Scenic & props",
+      "type": "text",
+      "carry": false
+    },
+    {
+      "id": "my850y89xbmfgk",
+      "label": "Costumes, hair & makeup",
+      "type": "text",
+      "carry": false
+    },
+    {
+      "id": "my850y89tgdfrf",
+      "label": "Cast",
+      "type": "text",
+      "carry": false
+    },
+    {
+      "id": "my850y89kfxr3f",
+      "label": "Front of house",
+      "type": "text",
+      "carry": false
+    },
+    {
+      "id": "my850y893uarh9",
+      "label": "Injuries & safety",
+      "type": "text",
+      "carry": false
+    },
+    {
+      "id": "my850y89sm471w",
+      "label": "Next call",
+      "type": "line",
+      "carry": true
+    }
+  ],
+  "reports": [
+    {
+      "id": "my850y8aja5y7i",
+      "kind": "Rehearsal",
+      "n": 1,
+      "date": "2027-01-05",
+      "created": 1798514381386,
+      "updated": 1798514381388,
+      "ended": 1798514381386,
+      "acts": 2,
+      "events": [],
+      "holds": [],
+      "fields": {
+        "my850y89ijwc91": "18:30",
+        "my850y89sm471w": "Thu, Jan 7 · Rehearsal 6:30 PM · Rehearsal Hall · Music: Act I",
+        "my850y8924asii": "22 called"
+      },
+      "call": "smpc01",
+      "planned": true,
+      "auto": {
+        "my850y89ijwc91": "18:30",
+        "my850y89sm471w": "Thu, Jan 7 · Rehearsal 6:30 PM · Rehearsal Hall · Music: Act I",
+        "my850y8924asii": "22 called"
+      }
+    },
+    {
+      "id": "my850y8c8vcv4n",
+      "kind": "Rehearsal",
+      "n": 2,
+      "date": "2027-01-07",
+      "created": 1798514381388,
+      "updated": 1798514381388,
+      "ended": 1798514381388,
+      "acts": 2,
+      "events": [],
+      "holds": [],
+      "fields": {
+        "my850y89ijwc91": "18:30",
+        "my850y89sm471w": "Tue, Jan 12 · Rehearsal 6:30 PM · Main Stage · Block Act I, scenes 1–2",
+        "my850y8924asii": "18 called"
+      },
+      "call": "smpc02",
+      "planned": true,
+      "auto": {
+        "my850y89ijwc91": "18:30",
+        "my850y89sm471w": "Tue, Jan 12 · Rehearsal 6:30 PM · Main Stage · Block Act I, scenes 1–2",
+        "my850y8924asii": "18 called"
+      }
+    },
+    {
+      "id": "my850y8c2e0f49",
+      "kind": "Rehearsal",
+      "n": 3,
+      "date": "2027-01-12",
+      "created": 1798514381388,
+      "updated": 1798514381388,
+      "ended": 1798514381388,
+      "acts": 2,
+      "events": [],
+      "holds": [],
+      "fields": {
+        "my850y89ijwc91": "18:30",
+        "my850y89sm471w": "Thu, Jan 14 · Rehearsal 6:30 PM · Studio B · Dance: Lantern Parade",
+        "my850y8924asii": "18 called"
+      },
+      "call": "smpc03",
+      "planned": true,
+      "auto": {
+        "my850y89ijwc91": "18:30",
+        "my850y89sm471w": "Thu, Jan 14 · Rehearsal 6:30 PM · Studio B · Dance: Lantern Parade",
+        "my850y8924asii": "18 called"
+      }
+    },
+    {
+      "id": "my850y8cd8fia3",
+      "kind": "Rehearsal",
+      "n": 4,
+      "date": "2027-01-14",
+      "created": 1798514381388,
+      "updated": 1798514381388,
+      "ended": 1798514381388,
+      "acts": 2,
+      "events": [],
+      "holds": [],
+      "fields": {
+        "my850y89ijwc91": "18:30",
+        "my850y89sm471w": "Tue, Jan 19 · Rehearsal 6:30 PM · Main Stage · Block Act I, scenes 3–4",
+        "my850y8924asii": "8 called"
+      },
+      "call": "smpc04",
+      "planned": true,
+      "auto": {
+        "my850y89ijwc91": "18:30",
+        "my850y89sm471w": "Tue, Jan 19 · Rehearsal 6:30 PM · Main Stage · Block Act I, scenes 3–4",
+        "my850y8924asii": "8 called"
+      }
+    },
+    {
+      "id": "my850y8c4vd57n",
+      "kind": "Rehearsal",
+      "n": 5,
+      "date": "2027-01-19",
+      "created": 1798514381388,
+      "updated": 1798514381389,
+      "ended": 1798514381388,
+      "acts": 2,
+      "events": [],
+      "holds": [],
+      "fields": {
+        "my850y89ijwc91": "18:30",
+        "my850y89sm471w": "Thu, Jan 21 · Rehearsal 6:30 PM · Rehearsal Hall · Music: Act II",
+        "my850y8924asii": "18 called"
+      },
+      "call": "smpc05",
+      "planned": true,
+      "auto": {
+        "my850y89ijwc91": "18:30",
+        "my850y89sm471w": "Thu, Jan 21 · Rehearsal 6:30 PM · Rehearsal Hall · Music: Act II",
+        "my850y8924asii": "18 called"
+      }
+    },
+    {
+      "id": "my850y8dx444m4",
+      "kind": "Rehearsal",
+      "n": 6,
+      "date": "2027-01-21",
+      "created": 1798514381389,
+      "updated": 1798514381389,
+      "ended": 1798514381389,
+      "acts": 2,
+      "events": [],
+      "holds": [],
+      "fields": {
+        "my850y89ijwc91": "18:30",
+        "my850y89sm471w": "Tue, Jan 26 · Rehearsal 6:30 PM · Main Stage · Block Act II",
+        "my850y8924asii": "18 called"
+      },
+      "call": "smpc06",
+      "planned": true,
+      "auto": {
+        "my850y89ijwc91": "18:30",
+        "my850y89sm471w": "Tue, Jan 26 · Rehearsal 6:30 PM · Main Stage · Block Act II",
+        "my850y8924asii": "18 called"
+      }
+    },
+    {
+      "id": "my850y8dfkg0s5",
+      "kind": "Rehearsal",
+      "n": 7,
+      "date": "2027-01-26",
+      "created": 1798514381389,
+      "updated": 1798514381389,
+      "ended": 1798514381389,
+      "acts": 2,
+      "events": [],
+      "holds": [],
+      "fields": {
+        "my850y89ijwc91": "18:30",
+        "my850y89sm471w": "Tue, Feb 2 · Rehearsal 6:30 PM · Main Stage · Run Act I",
+        "my850y8924asii": "18 called"
+      },
+      "call": "smpc07",
+      "planned": true,
+      "auto": {
+        "my850y89ijwc91": "18:30",
+        "my850y89sm471w": "Tue, Feb 2 · Rehearsal 6:30 PM · Main Stage · Run Act I",
+        "my850y8924asii": "18 called"
+      }
+    },
+    {
+      "id": "my850y8d2b804f",
+      "kind": "Rehearsal",
+      "n": 8,
+      "date": "2027-02-02",
+      "created": 1798514381389,
+      "updated": 1798514381389,
+      "ended": 1798514381389,
+      "acts": 2,
+      "events": [],
+      "holds": [],
+      "fields": {
+        "my850y89ijwc91": "18:30",
+        "my850y89sm471w": "Tue, Feb 9 · Rehearsal 6:30 PM · Main Stage · Run Act II",
+        "my850y8924asii": "23 called"
+      },
+      "call": "smpc08",
+      "planned": true,
+      "auto": {
+        "my850y89ijwc91": "18:30",
+        "my850y89sm471w": "Tue, Feb 9 · Rehearsal 6:30 PM · Main Stage · Run Act II",
+        "my850y8924asii": "23 called"
+      }
+    },
+    {
+      "id": "my850y8dft6i5b",
+      "kind": "Rehearsal",
+      "n": 9,
+      "date": "2027-02-09",
+      "created": 1798514381389,
+      "updated": 1798514381390,
+      "ended": 1798514381389,
+      "acts": 2,
+      "events": [],
+      "holds": [],
+      "fields": {
+        "my850y89ijwc91": "18:30",
+        "my850y89sm471w": "Tue, Feb 16 · Rehearsal 6:30 PM · Main Stage · Full run",
+        "my850y8924asii": "23 called"
+      },
+      "call": "smpc09",
+      "planned": true,
+      "auto": {
+        "my850y89ijwc91": "18:30",
+        "my850y89sm471w": "Tue, Feb 16 · Rehearsal 6:30 PM · Main Stage · Full run",
+        "my850y8924asii": "23 called"
+      }
+    },
+    {
+      "id": "my850y8e043kgw",
+      "kind": "Rehearsal",
+      "n": 10,
+      "date": "2027-02-16",
+      "created": 1798514381390,
+      "updated": 1798514381390,
+      "ended": 1798514381390,
+      "acts": 2,
+      "events": [],
+      "holds": [],
+      "fields": {
+        "my850y89ijwc91": "18:30",
+        "my850y89sm471w": "Sat, Feb 20 · Tech 10:00 AM · Main Stage · Cue to cue",
+        "my850y8924asii": "23 called"
+      },
+      "call": "smpc10",
+      "planned": true,
+      "auto": {
+        "my850y89ijwc91": "18:30",
+        "my850y89sm471w": "Sat, Feb 20 · Tech 10:00 AM · Main Stage · Cue to cue",
+        "my850y8924asii": "23 called"
+      }
+    },
+    {
+      "id": "my850y8eqvtsh7",
+      "kind": "Tech",
+      "n": 1,
+      "date": "2027-02-20",
+      "created": 1798514381390,
+      "updated": 1798514381390,
+      "ended": 1798514381390,
+      "acts": 2,
+      "events": [],
+      "holds": [],
+      "fields": {
+        "my850y89ijwc91": "10:00",
+        "my850y89sm471w": "Wed, Feb 24 · Dress 6:00 PM · Main Stage · Dress rehearsal",
+        "my850y8924asii": "23 called"
+      },
+      "call": "smpc11",
+      "planned": true,
+      "auto": {
+        "my850y89ijwc91": "10:00",
+        "my850y89sm471w": "Wed, Feb 24 · Dress 6:00 PM · Main Stage · Dress rehearsal",
+        "my850y8924asii": "23 called"
+      }
+    },
+    {
+      "id": "my850y8eco3eqv",
+      "kind": "Dress",
+      "n": 1,
+      "date": "2027-02-24",
+      "created": 1798514381390,
+      "updated": 1798514381390,
+      "ended": 1798514381390,
+      "acts": 2,
+      "events": [],
+      "holds": [],
+      "fields": {
+        "my850y89ijwc91": "18:00",
+        "my850y89sm471w": "Fri, Feb 26 · Performance 6:00 PM · Main Stage",
+        "my850y8924asii": "23 called"
+      },
+      "call": "smpc12",
+      "planned": true,
+      "auto": {
+        "my850y89ijwc91": "18:00",
+        "my850y89sm471w": "Fri, Feb 26 · Performance 6:00 PM · Main Stage",
+        "my850y8924asii": "23 called"
+      }
+    },
+    {
+      "id": "my850y8ehizsxy",
+      "kind": "Performance",
+      "n": 1,
+      "date": "2027-02-26",
+      "created": 1798514381390,
+      "updated": 1798514381390,
+      "ended": 1798514381390,
+      "acts": 2,
+      "events": [],
+      "holds": [],
+      "fields": {
+        "my850y89ijwc91": "18:00",
+        "my850y89sm471w": "Sat, Feb 27 · Performance 6:00 PM · Main Stage",
+        "my850y8924asii": "23 called"
+      },
+      "call": "smpc13",
+      "planned": true,
+      "auto": {
+        "my850y89ijwc91": "18:00",
+        "my850y89sm471w": "Sat, Feb 27 · Performance 6:00 PM · Main Stage",
+        "my850y8924asii": "23 called"
+      }
+    },
+    {
+      "id": "my850y8ex4huqa",
+      "kind": "Performance",
+      "n": 2,
+      "date": "2027-02-27",
+      "created": 1798514381390,
+      "updated": 1798514381390,
+      "ended": 1798514381390,
+      "acts": 2,
+      "events": [],
+      "holds": [],
+      "fields": {
+        "my850y89ijwc91": "18:00",
+        "my850y8924asii": "23 called"
+      },
+      "call": "smpc14",
+      "planned": true,
+      "auto": {
+        "my850y89ijwc91": "18:00",
+        "my850y8924asii": "23 called"
+      }
+    }
+  ],
+  "mikast": {
+    "path": "C:\\MiKollection Sample\\Lanterns on Juniper Street\\MiKast\\Lanterns on Juniper Street\\Lanterns on Juniper Street.mikast",
+    "rel": "",
+    "prodId": "smpprodjuniper",
+    "name": "Lanterns on Juniper Street",
+    "dismissed": []
+  },
+  "mikhoral": null,
+  "savedAt": "2026-12-29T03:19:45.422Z"
+}

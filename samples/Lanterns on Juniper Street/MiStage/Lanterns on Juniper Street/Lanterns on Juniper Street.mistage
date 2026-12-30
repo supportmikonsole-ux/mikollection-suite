@@ -1,0 +1,1932 @@
+{
+  "format": "mistage",
+  "version": 1,
+  "id": "kmy84yq4iy7h36",
+  "kind": "dramatic",
+  "name": "Lanterns on Juniper Street",
+  "parts": [
+    {
+      "id": "kmy84yq4ishhls",
+      "name": "Principal",
+      "color": "#d93a3f"
+    },
+    {
+      "id": "kmy84yq4ic20tz",
+      "name": "Supporting",
+      "color": "#2f6fd0"
+    },
+    {
+      "id": "kmy84yq4igg9b7",
+      "name": "Chorus",
+      "color": "#2f9e5b"
+    }
+  ],
+  "mikastLinks": [
+    {
+      "id": "kmy84yt84dtib8",
+      "path": "C:\\MiKollection Sample\\Lanterns on Juniper Street\\MiKast\\Lanterns on Juniper Street\\Lanterns on Juniper Street.mikast",
+      "prodId": "smpprodjuniper",
+      "prodName": "Lanterns on Juniper Street",
+      "groupId": "smpgcast",
+      "groupName": "Cast",
+      "savedAt": "2026-12-29T03:17:53.405Z",
+      "lastSync": "2026-12-29T03:18:03.452Z"
+    }
+  ],
+  "mikastLeftOut": [],
+  "members": [
+    {
+      "id": "kmy84yunvfrk2y",
+      "first": "Nora",
+      "last": "Whitlock",
+      "label": "",
+      "role": "June Abbott",
+      "part": "kmy84yq4ishhls",
+      "age": "teen",
+      "notes": "",
+      "active": true,
+      "source": "mikast",
+      "mikastId": "smpp01",
+      "mikastProd": "smpprodjuniper",
+      "mikastLinks": [
+        "kmy84yt84dtib8"
+      ],
+      "mikastSection": "Soprano",
+      "mikastRole": "June Abbott",
+      "mikastBilling": "principal",
+      "roleManual": false,
+      "mikastFlag": "",
+      "partManual": false,
+      "height": null,
+      "mikastHeight": 65,
+      "mikastHeightRaw": "5'5\"",
+      "added": "2026-12-29T03:18:03.451Z"
+    },
+    {
+      "id": "kmy84yunw21qyw",
+      "first": "Elliot",
+      "last": "Farrow",
+      "label": "",
+      "role": "Theo Marsh",
+      "part": "kmy84yq4ishhls",
+      "age": "teen",
+      "notes": "",
+      "active": true,
+      "source": "mikast",
+      "mikastId": "smpp02",
+      "mikastProd": "smpprodjuniper",
+      "mikastLinks": [
+        "kmy84yt84dtib8"
+      ],
+      "mikastSection": "Tenor",
+      "mikastRole": "Theo Marsh",
+      "mikastBilling": "principal",
+      "roleManual": false,
+      "mikastFlag": "",
+      "partManual": false,
+      "height": null,
+      "mikastHeight": 71,
+      "mikastHeightRaw": "5'11\"",
+      "added": "2026-12-29T03:18:03.452Z"
+    },
+    {
+      "id": "kmy84yunwwvpkf",
+      "first": "Marguerite",
+      "last": "Sloan",
+      "label": "",
+      "role": "Mrs. Ogilvie",
+      "part": "kmy84yq4ishhls",
+      "age": "teen",
+      "notes": "",
+      "active": true,
+      "source": "mikast",
+      "mikastId": "smpp03",
+      "mikastProd": "smpprodjuniper",
+      "mikastLinks": [
+        "kmy84yt84dtib8"
+      ],
+      "mikastSection": "Alto",
+      "mikastRole": "Mrs. Ogilvie",
+      "mikastBilling": "principal",
+      "roleManual": false,
+      "mikastFlag": "",
+      "partManual": false,
+      "height": null,
+      "mikastHeight": 64,
+      "mikastHeightRaw": "5'4\"",
+      "added": "2026-12-29T03:18:03.452Z"
+    },
+    {
+      "id": "kmy84yunwbjd1p",
+      "first": "Desmond",
+      "last": "Achebe",
+      "label": "",
+      "role": "Old Silas",
+      "part": "kmy84yq4ishhls",
+      "age": "teen",
+      "notes": "",
+      "active": true,
+      "source": "mikast",
+      "mikastId": "smpp04",
+      "mikastProd": "smpprodjuniper",
+      "mikastLinks": [
+        "kmy84yt84dtib8"
+      ],
+      "mikastSection": "Baritone",
+      "mikastRole": "Old Silas",
+      "mikastBilling": "principal",
+      "roleManual": false,
+      "mikastFlag": "",
+      "partManual": false,
+      "height": null,
+      "mikastHeight": 72,
+      "mikastHeightRaw": "6'0\"",
+      "added": "2026-12-29T03:18:03.452Z"
+    },
+    {
+      "id": "kmy84yunwdurtu",
+      "first": "Harold",
+      "last": "Pinkney",
+      "label": "",
+      "role": "Mayor Pettibone",
+      "part": "kmy84yq4ic20tz",
+      "age": "teen",
+      "notes": "",
+      "active": true,
+      "source": "mikast",
+      "mikastId": "smpp05",
+      "mikastProd": "smpprodjuniper",
+      "mikastLinks": [
+        "kmy84yt84dtib8"
+      ],
+      "mikastSection": "Baritone",
+      "mikastRole": "Mayor Pettibone",
+      "mikastBilling": "supporting",
+      "roleManual": false,
+      "mikastFlag": "",
+      "partManual": false,
+      "height": null,
+      "mikastHeight": 69,
+      "mikastHeightRaw": "5'9\"",
+      "added": "2026-12-29T03:18:03.452Z"
+    },
+    {
+      "id": "kmy84yunwaoso3",
+      "first": "Priya",
+      "last": "Raman",
+      "label": "",
+      "role": "Clara Vane",
+      "part": "kmy84yq4ic20tz",
+      "age": "teen",
+      "notes": "",
+      "active": true,
+      "source": "mikast",
+      "mikastId": "smpp06",
+      "mikastProd": "smpprodjuniper",
+      "mikastLinks": [
+        "kmy84yt84dtib8"
+      ],
+      "mikastSection": "Soprano",
+      "mikastRole": "Clara Vane",
+      "mikastBilling": "supporting",
+      "roleManual": false,
+      "mikastFlag": "",
+      "partManual": false,
+      "height": null,
+      "mikastHeight": 66,
+      "mikastHeightRaw": "5'6\"",
+      "added": "2026-12-29T03:18:03.452Z"
+    },
+    {
+      "id": "kmy84yunwjzyj3",
+      "first": "Tobias",
+      "last": "Lindqvist",
+      "label": "",
+      "role": "Officer Finch",
+      "part": "kmy84yq4ic20tz",
+      "age": "teen",
+      "notes": "",
+      "active": true,
+      "source": "mikast",
+      "mikastId": "smpp07",
+      "mikastProd": "smpprodjuniper",
+      "mikastLinks": [
+        "kmy84yt84dtib8"
+      ],
+      "mikastSection": "Tenor",
+      "mikastRole": "Officer Finch",
+      "mikastBilling": "supporting",
+      "roleManual": false,
+      "mikastFlag": "",
+      "partManual": false,
+      "height": null,
+      "mikastHeight": 73,
+      "mikastHeightRaw": "6'1\"",
+      "added": "2026-12-29T03:18:03.452Z"
+    },
+    {
+      "id": "kmy84yunw7llxm",
+      "first": "Lucia",
+      "last": "Marrero",
+      "label": "",
+      "role": "Dot",
+      "part": "kmy84yq4ic20tz",
+      "age": "teen",
+      "notes": "",
+      "active": true,
+      "source": "mikast",
+      "mikastId": "smpp08",
+      "mikastProd": "smpprodjuniper",
+      "mikastLinks": [
+        "kmy84yt84dtib8"
+      ],
+      "mikastSection": "Alto",
+      "mikastRole": "Dot",
+      "mikastBilling": "supporting",
+      "roleManual": false,
+      "mikastFlag": "",
+      "partManual": false,
+      "height": null,
+      "mikastHeight": 62,
+      "mikastHeightRaw": "5'2\"",
+      "added": "2026-12-29T03:18:03.452Z"
+    },
+    {
+      "id": "kmy84yunwbqmen",
+      "first": "Mateo",
+      "last": "Marrero",
+      "label": "",
+      "role": "Dash",
+      "part": "kmy84yq4ic20tz",
+      "age": "teen",
+      "notes": "",
+      "active": true,
+      "source": "mikast",
+      "mikastId": "smpp09",
+      "mikastProd": "smpprodjuniper",
+      "mikastLinks": [
+        "kmy84yt84dtib8"
+      ],
+      "mikastSection": "Tenor",
+      "mikastRole": "Dash",
+      "mikastBilling": "supporting",
+      "roleManual": false,
+      "mikastFlag": "",
+      "partManual": false,
+      "height": null,
+      "mikastHeight": 63,
+      "mikastHeightRaw": "5'3\"",
+      "added": "2026-12-29T03:18:03.452Z"
+    },
+    {
+      "id": "kmy84yunw8rxnj",
+      "first": "Wren",
+      "last": "Castellano",
+      "label": "",
+      "role": "Newsie / Ensemble",
+      "part": "kmy84yq4igg9b7",
+      "age": "teen",
+      "notes": "",
+      "active": true,
+      "source": "mikast",
+      "mikastId": "smpp10",
+      "mikastProd": "smpprodjuniper",
+      "mikastLinks": [
+        "kmy84yt84dtib8"
+      ],
+      "mikastSection": "Alto",
+      "mikastRole": "Newsie / Ensemble",
+      "mikastBilling": "chorus",
+      "roleManual": false,
+      "mikastFlag": "",
+      "partManual": false,
+      "height": null,
+      "mikastHeight": 64,
+      "mikastHeightRaw": "5'4\"",
+      "added": "2026-12-29T03:18:03.452Z"
+    },
+    {
+      "id": "kmy84yunwfa6bk",
+      "first": "Grace",
+      "last": "Okafor",
+      "label": "",
+      "role": "Lamplighter / Ensemble",
+      "part": "kmy84yq4igg9b7",
+      "age": "teen",
+      "notes": "",
+      "active": true,
+      "source": "mikast",
+      "mikastId": "smpp11",
+      "mikastProd": "smpprodjuniper",
+      "mikastLinks": [
+        "kmy84yt84dtib8"
+      ],
+      "mikastSection": "Soprano",
+      "mikastRole": "Lamplighter / Ensemble",
+      "mikastBilling": "chorus",
+      "roleManual": false,
+      "mikastFlag": "",
+      "partManual": false,
+      "height": null,
+      "mikastHeight": 67,
+      "mikastHeightRaw": "5'7\"",
+      "added": "2026-12-29T03:18:03.452Z"
+    },
+    {
+      "id": "kmy84yunwgcb6d",
+      "first": "Simon",
+      "last": "Beckett",
+      "label": "",
+      "role": "Baker / Ensemble",
+      "part": "kmy84yq4igg9b7",
+      "age": "teen",
+      "notes": "",
+      "active": true,
+      "source": "mikast",
+      "mikastId": "smpp12",
+      "mikastProd": "smpprodjuniper",
+      "mikastLinks": [
+        "kmy84yt84dtib8"
+      ],
+      "mikastSection": "Baritone",
+      "mikastRole": "Baker / Ensemble",
+      "mikastBilling": "chorus",
+      "roleManual": false,
+      "mikastFlag": "",
+      "partManual": false,
+      "height": null,
+      "mikastHeight": 70,
+      "mikastHeightRaw": "5'10\"",
+      "added": "2026-12-29T03:18:03.452Z"
+    },
+    {
+      "id": "kmy84yunw3e6tw",
+      "first": "Hana",
+      "last": "Ishikawa",
+      "label": "",
+      "role": "Ensemble",
+      "part": "kmy84yq4igg9b7",
+      "age": "teen",
+      "notes": "",
+      "active": true,
+      "source": "mikast",
+      "mikastId": "smpp13",
+      "mikastProd": "smpprodjuniper",
+      "mikastLinks": [
+        "kmy84yt84dtib8"
+      ],
+      "mikastSection": "Soprano",
+      "mikastRole": "Ensemble",
+      "mikastBilling": "chorus",
+      "roleManual": false,
+      "mikastFlag": "",
+      "partManual": false,
+      "height": null,
+      "mikastHeight": 63,
+      "mikastHeightRaw": "5'3\"",
+      "added": "2026-12-29T03:18:03.452Z"
+    },
+    {
+      "id": "kmy84yunwrsmqz",
+      "first": "Peter",
+      "last": "Vandermeer",
+      "label": "",
+      "role": "Ensemble",
+      "part": "kmy84yq4igg9b7",
+      "age": "teen",
+      "notes": "",
+      "active": true,
+      "source": "mikast",
+      "mikastId": "smpp14",
+      "mikastProd": "smpprodjuniper",
+      "mikastLinks": [
+        "kmy84yt84dtib8"
+      ],
+      "mikastSection": "Tenor",
+      "mikastRole": "Ensemble",
+      "mikastBilling": "chorus",
+      "roleManual": false,
+      "mikastFlag": "",
+      "partManual": false,
+      "height": null,
+      "mikastHeight": 74,
+      "mikastHeightRaw": "6'2\"",
+      "added": "2026-12-29T03:18:03.452Z"
+    },
+    {
+      "id": "kmy84yunwqm0w7",
+      "first": "Alma",
+      "last": "Reyes",
+      "label": "",
+      "role": "Ensemble",
+      "part": "kmy84yq4igg9b7",
+      "age": "teen",
+      "notes": "",
+      "active": true,
+      "source": "mikast",
+      "mikastId": "smpp15",
+      "mikastProd": "smpprodjuniper",
+      "mikastLinks": [
+        "kmy84yt84dtib8"
+      ],
+      "mikastSection": "Alto",
+      "mikastRole": "Ensemble",
+      "mikastBilling": "chorus",
+      "roleManual": false,
+      "mikastFlag": "",
+      "partManual": false,
+      "height": null,
+      "mikastHeight": 65,
+      "mikastHeightRaw": "5'5\"",
+      "added": "2026-12-29T03:18:03.452Z"
+    },
+    {
+      "id": "kmy84yunwai29m",
+      "first": "Calvin",
+      "last": "Tate",
+      "label": "",
+      "role": "Ensemble",
+      "part": "kmy84yq4igg9b7",
+      "age": "teen",
+      "notes": "",
+      "active": true,
+      "source": "mikast",
+      "mikastId": "smpp16",
+      "mikastProd": "smpprodjuniper",
+      "mikastLinks": [
+        "kmy84yt84dtib8"
+      ],
+      "mikastSection": "Baritone",
+      "mikastRole": "Ensemble",
+      "mikastBilling": "chorus",
+      "roleManual": false,
+      "mikastFlag": "",
+      "partManual": false,
+      "height": null,
+      "mikastHeight": 68,
+      "mikastHeightRaw": "5'8\"",
+      "added": "2026-12-29T03:18:03.452Z"
+    },
+    {
+      "id": "kmy84yunwrnq72",
+      "first": "Ivy",
+      "last": "Thornbury",
+      "label": "",
+      "role": "Ensemble",
+      "part": "kmy84yq4igg9b7",
+      "age": "teen",
+      "notes": "",
+      "active": true,
+      "source": "mikast",
+      "mikastId": "smpp17",
+      "mikastProd": "smpprodjuniper",
+      "mikastLinks": [
+        "kmy84yt84dtib8"
+      ],
+      "mikastSection": "Soprano",
+      "mikastRole": "Ensemble",
+      "mikastBilling": "chorus",
+      "roleManual": false,
+      "mikastFlag": "",
+      "partManual": false,
+      "height": null,
+      "mikastHeight": 66,
+      "mikastHeightRaw": "5'6\"",
+      "added": "2026-12-29T03:18:03.452Z"
+    },
+    {
+      "id": "kmy84yunwgyrkq",
+      "first": "Jonah",
+      "last": "Feldman",
+      "label": "",
+      "role": "Ensemble",
+      "part": "kmy84yq4igg9b7",
+      "age": "teen",
+      "notes": "",
+      "active": true,
+      "source": "mikast",
+      "mikastId": "smpp18",
+      "mikastProd": "smpprodjuniper",
+      "mikastLinks": [
+        "kmy84yt84dtib8"
+      ],
+      "mikastSection": "Tenor",
+      "mikastRole": "Ensemble",
+      "mikastBilling": "chorus",
+      "roleManual": false,
+      "mikastFlag": "",
+      "partManual": false,
+      "height": null,
+      "mikastHeight": 69,
+      "mikastHeightRaw": "5'9\"",
+      "added": "2026-12-29T03:18:03.452Z"
+    }
+  ],
+  "performances": [],
+  "tags": [],
+  "acts": [
+    {
+      "id": "asmp001",
+      "name": "Act One",
+      "notes": "",
+      "scenes": [
+        {
+          "id": "ssmp012",
+          "name": "Market Morning",
+          "notes": "",
+          "setPieces": [
+            {
+              "id": "spsmp002",
+              "type": "sp-rect",
+              "x": -13,
+              "y": -19,
+              "rot": 0,
+              "text": "Bakery",
+              "w": 10,
+              "l": 5
+            },
+            {
+              "id": "spsmp003",
+              "type": "sp-rect",
+              "x": 13,
+              "y": -19,
+              "rot": 0,
+              "text": "Town Hall",
+              "w": 10,
+              "l": 5
+            },
+            {
+              "id": "spsmp004",
+              "type": "sp-round",
+              "x": -4,
+              "y": -12,
+              "rot": 0,
+              "text": "Lamp",
+              "w": 1.6,
+              "l": 1.6
+            },
+            {
+              "id": "spsmp005",
+              "type": "sp-round",
+              "x": 7,
+              "y": -12,
+              "rot": 0,
+              "text": "Lamp",
+              "w": 1.6,
+              "l": 1.6
+            },
+            {
+              "id": "spsmp006",
+              "type": "sp-stairs",
+              "x": 13,
+              "y": -15,
+              "rot": 0,
+              "text": "",
+              "w": 5,
+              "l": 2.5
+            },
+            {
+              "id": "spsmp007",
+              "type": "sp-rect",
+              "x": -11,
+              "y": -8,
+              "rot": 12,
+              "text": "Cart",
+              "w": 5,
+              "l": 2.5
+            },
+            {
+              "id": "spsmp008",
+              "type": "sp-rect",
+              "x": 11,
+              "y": -7.5,
+              "rot": -10,
+              "text": "Crates",
+              "w": 5,
+              "l": 2.5
+            }
+          ],
+          "roleOverrides": {},
+          "measure": "",
+          "beats": [
+            {
+              "id": "bsmp009",
+              "name": "Before sunrise",
+              "layoutType": "floor",
+              "view": "director",
+              "layout": {
+                "v": 1,
+                "kind": "floor"
+              },
+              "placements": [
+                {
+                  "memberId": "kmy84yunw7llxm",
+                  "x": -6,
+                  "y": -5,
+                  "wing": null
+                },
+                {
+                  "memberId": "kmy84yunwbqmen",
+                  "x": -3,
+                  "y": -4.4,
+                  "wing": null
+                },
+                {
+                  "memberId": "kmy84yunwwvpkf",
+                  "x": -13,
+                  "y": -15.4,
+                  "wing": null
+                },
+                {
+                  "memberId": "kmy84yunwgcb6d",
+                  "x": -9.5,
+                  "y": -10.5,
+                  "wing": null
+                }
+              ],
+              "partOverrides": {},
+              "notes": "Street still dark. Dot and Dash sell to nobody."
+            },
+            {
+              "id": "bsmp010",
+              "name": "The lamp catches",
+              "layoutType": "floor",
+              "view": "director",
+              "layout": {
+                "v": 1,
+                "kind": "floor"
+              },
+              "placements": [
+                {
+                  "memberId": "kmy84yunw7llxm",
+                  "x": -9,
+                  "y": -4,
+                  "wing": null
+                },
+                {
+                  "memberId": "kmy84yunwbqmen",
+                  "x": -7,
+                  "y": -3.2,
+                  "wing": null
+                },
+                {
+                  "memberId": "kmy84yunwwvpkf",
+                  "x": -11,
+                  "y": -14,
+                  "wing": null
+                },
+                {
+                  "memberId": "kmy84yunwgcb6d",
+                  "x": -14,
+                  "y": -10,
+                  "wing": null
+                },
+                {
+                  "memberId": "kmy84yunvfrk2y",
+                  "x": -4,
+                  "y": -10.4,
+                  "wing": null
+                },
+                {
+                  "memberId": "kmy84yunwbjd1p",
+                  "x": -1,
+                  "y": -9,
+                  "wing": null
+                },
+                {
+                  "memberId": "kmy84yunw8rxnj",
+                  "x": 4,
+                  "y": -6,
+                  "wing": null
+                },
+                {
+                  "memberId": "kmy84yunwjzyj3",
+                  "x": 13.5,
+                  "y": -11,
+                  "wing": null
+                }
+              ],
+              "partOverrides": {},
+              "notes": "June on the ladder at the left lamp."
+            },
+            {
+              "id": "bsmp011",
+              "name": "Forty Lamps",
+              "layoutType": "floor",
+              "view": "director",
+              "layout": {
+                "v": 1,
+                "kind": "floor"
+              },
+              "placements": [
+                {
+                  "memberId": "kmy84yunvfrk2y",
+                  "x": 0,
+                  "y": -5,
+                  "wing": null
+                },
+                {
+                  "memberId": "kmy84yunwbjd1p",
+                  "x": 3.2,
+                  "y": -6,
+                  "wing": null
+                },
+                {
+                  "memberId": "kmy84yunwwvpkf",
+                  "x": -4,
+                  "y": -6,
+                  "wing": null
+                },
+                {
+                  "memberId": "kmy84yunw7llxm",
+                  "x": -7.5,
+                  "y": -4,
+                  "wing": null
+                },
+                {
+                  "memberId": "kmy84yunwbqmen",
+                  "x": 7.5,
+                  "y": -4,
+                  "wing": null
+                },
+                {
+                  "memberId": "kmy84yunwjzyj3",
+                  "x": 11,
+                  "y": -10.6,
+                  "wing": null
+                },
+                {
+                  "memberId": "kmy84yunw8rxnj",
+                  "x": -10,
+                  "y": -9.6,
+                  "wing": null
+                },
+                {
+                  "memberId": "kmy84yunwfa6bk",
+                  "x": -5,
+                  "y": -9.6,
+                  "wing": null
+                },
+                {
+                  "memberId": "kmy84yunwgcb6d",
+                  "x": 0,
+                  "y": -9.6,
+                  "wing": null
+                },
+                {
+                  "memberId": "kmy84yunw3e6tw",
+                  "x": 5,
+                  "y": -9.6,
+                  "wing": null
+                },
+                {
+                  "memberId": "kmy84yunwrsmqz",
+                  "x": 10,
+                  "y": -9.6,
+                  "wing": null
+                },
+                {
+                  "memberId": "kmy84yunwqm0w7",
+                  "x": -7.5,
+                  "y": -13.8,
+                  "wing": null
+                },
+                {
+                  "memberId": "kmy84yunwai29m",
+                  "x": -2.5,
+                  "y": -13.8,
+                  "wing": null
+                },
+                {
+                  "memberId": "kmy84yunwrnq72",
+                  "x": 2.5,
+                  "y": -13.8,
+                  "wing": null
+                },
+                {
+                  "memberId": "kmy84yunwgyrkq",
+                  "x": 7.5,
+                  "y": -13.8,
+                  "wing": null
+                }
+              ],
+              "partOverrides": {},
+              "notes": "Full company. Windows on the last eight counts."
+            }
+          ]
+        },
+        {
+          "id": "ssmp018",
+          "name": "The Lamplighter’s Shed",
+          "notes": "",
+          "setPieces": [
+            {
+              "id": "spsmp013",
+              "type": "sp-wall",
+              "x": 0,
+              "y": -16,
+              "rot": 0,
+              "text": "Shed wall",
+              "w": 22,
+              "l": 0.4
+            },
+            {
+              "id": "spsmp014",
+              "type": "sp-rect",
+              "x": -6,
+              "y": -12,
+              "rot": 0,
+              "text": "Workbench",
+              "w": 7,
+              "l": 2.5
+            },
+            {
+              "id": "spsmp015",
+              "type": "sp-rect",
+              "x": 8,
+              "y": -13,
+              "rot": 0,
+              "text": "Shelves",
+              "w": 3,
+              "l": 3
+            }
+          ],
+          "roleOverrides": {},
+          "measure": "",
+          "beats": [
+            {
+              "id": "bsmp016",
+              "name": "Theo arrives",
+              "layoutType": "floor",
+              "view": "director",
+              "layout": {
+                "v": 1,
+                "kind": "floor"
+              },
+              "placements": [
+                {
+                  "memberId": "kmy84yunvfrk2y",
+                  "x": -4,
+                  "y": -8.5,
+                  "wing": null
+                },
+                {
+                  "memberId": "kmy84yunwbjd1p",
+                  "x": -8.5,
+                  "y": -9,
+                  "wing": null
+                },
+                {
+                  "memberId": "kmy84yunw21qyw",
+                  "x": 12,
+                  "y": -7,
+                  "wing": null
+                }
+              ],
+              "partOverrides": {},
+              "notes": ""
+            },
+            {
+              "id": "bsmp017",
+              "name": "The clock",
+              "layoutType": "floor",
+              "view": "director",
+              "layout": {
+                "v": 1,
+                "kind": "floor"
+              },
+              "placements": [
+                {
+                  "memberId": "kmy84yunvfrk2y",
+                  "x": 3,
+                  "y": -7,
+                  "wing": null
+                },
+                {
+                  "memberId": "kmy84yunwbjd1p",
+                  "x": -2,
+                  "y": -7.4,
+                  "wing": null
+                },
+                {
+                  "memberId": "kmy84yunw21qyw",
+                  "x": 7,
+                  "y": -8,
+                  "wing": null
+                }
+              ],
+              "partOverrides": {},
+              "notes": "Clock strikes four. June exits first."
+            }
+          ]
+        },
+        {
+          "id": "ssmp025",
+          "name": "Town Meeting",
+          "notes": "",
+          "setPieces": [
+            {
+              "id": "spsmp019",
+              "type": "sp-rect",
+              "x": 0,
+              "y": -18,
+              "rot": 0,
+              "text": "Platform",
+              "w": 16,
+              "l": 5
+            },
+            {
+              "id": "spsmp020",
+              "type": "sp-rect",
+              "x": 0,
+              "y": -16.8,
+              "rot": 0,
+              "text": "Podium",
+              "w": 3,
+              "l": 1.5
+            },
+            {
+              "id": "spsmp021",
+              "type": "sp-rect",
+              "x": -9,
+              "y": -7,
+              "rot": 8,
+              "text": "Bench",
+              "w": 7,
+              "l": 1.4
+            },
+            {
+              "id": "spsmp022",
+              "type": "sp-rect",
+              "x": 9,
+              "y": -7,
+              "rot": -8,
+              "text": "Bench",
+              "w": 7,
+              "l": 1.4
+            }
+          ],
+          "roleOverrides": {},
+          "measure": "",
+          "beats": [
+            {
+              "id": "bsmp023",
+              "name": "Item one",
+              "layoutType": "floor",
+              "view": "director",
+              "layout": {
+                "v": 1,
+                "kind": "floor"
+              },
+              "placements": [
+                {
+                  "memberId": "kmy84yunwdurtu",
+                  "x": 0,
+                  "y": -18.6,
+                  "wing": null
+                },
+                {
+                  "memberId": "kmy84yunwaoso3",
+                  "x": 4.5,
+                  "y": -18,
+                  "wing": null
+                },
+                {
+                  "memberId": "kmy84yunvfrk2y",
+                  "x": -2.5,
+                  "y": -8,
+                  "wing": null
+                },
+                {
+                  "memberId": "kmy84yunw21qyw",
+                  "x": -4.8,
+                  "y": -7,
+                  "wing": null
+                },
+                {
+                  "memberId": "kmy84yunwbjd1p",
+                  "x": -8,
+                  "y": -8.8,
+                  "wing": null
+                },
+                {
+                  "memberId": "kmy84yunwwvpkf",
+                  "x": -11,
+                  "y": -8.2,
+                  "wing": null
+                },
+                {
+                  "memberId": "kmy84yunwjzyj3",
+                  "x": 14,
+                  "y": -11,
+                  "wing": null
+                },
+                {
+                  "memberId": "kmy84yunw8rxnj",
+                  "x": 7,
+                  "y": -8.8,
+                  "wing": null
+                },
+                {
+                  "memberId": "kmy84yunwgcb6d",
+                  "x": 10,
+                  "y": -8.4,
+                  "wing": null
+                },
+                {
+                  "memberId": "kmy84yunwrnq72",
+                  "x": 13,
+                  "y": -7.6,
+                  "wing": null
+                }
+              ],
+              "partOverrides": {},
+              "notes": ""
+            },
+            {
+              "id": "bsmp024",
+              "name": "Uproar",
+              "layoutType": "floor",
+              "view": "director",
+              "layout": {
+                "v": 1,
+                "kind": "floor"
+              },
+              "placements": [
+                {
+                  "memberId": "kmy84yunwdurtu",
+                  "x": 0,
+                  "y": -18.6,
+                  "wing": null
+                },
+                {
+                  "memberId": "kmy84yunwaoso3",
+                  "x": 4.5,
+                  "y": -18,
+                  "wing": null
+                },
+                {
+                  "memberId": "kmy84yunvfrk2y",
+                  "x": 0,
+                  "y": -6,
+                  "wing": null
+                },
+                {
+                  "memberId": "kmy84yunw21qyw",
+                  "x": -3.4,
+                  "y": -6.4,
+                  "wing": null
+                },
+                {
+                  "memberId": "kmy84yunwbjd1p",
+                  "x": -6.4,
+                  "y": -6,
+                  "wing": null
+                },
+                {
+                  "memberId": "kmy84yunwwvpkf",
+                  "x": -10,
+                  "y": -5,
+                  "wing": null
+                },
+                {
+                  "memberId": "kmy84yunwjzyj3",
+                  "x": 4,
+                  "y": -7.4,
+                  "wing": null
+                },
+                {
+                  "memberId": "kmy84yunw8rxnj",
+                  "x": 7.4,
+                  "y": -5.4,
+                  "wing": null
+                },
+                {
+                  "memberId": "kmy84yunwgcb6d",
+                  "x": 10.6,
+                  "y": -6,
+                  "wing": null
+                },
+                {
+                  "memberId": "kmy84yunwrnq72",
+                  "x": 13.6,
+                  "y": -5,
+                  "wing": null
+                }
+              ],
+              "partOverrides": {},
+              "notes": "Gavel twice."
+            }
+          ]
+        },
+        {
+          "id": "ssmp032",
+          "name": "First Snow",
+          "notes": "",
+          "setPieces": [
+            {
+              "id": "spsmp026",
+              "type": "sp-rect",
+              "x": -13,
+              "y": -19,
+              "rot": 0,
+              "text": "Bakery",
+              "w": 10,
+              "l": 5
+            },
+            {
+              "id": "spsmp027",
+              "type": "sp-rect",
+              "x": 13,
+              "y": -19,
+              "rot": 0,
+              "text": "Town Hall",
+              "w": 10,
+              "l": 5
+            },
+            {
+              "id": "spsmp028",
+              "type": "sp-round",
+              "x": -4,
+              "y": -12,
+              "rot": 0,
+              "text": "Lamp",
+              "w": 1.6,
+              "l": 1.6
+            },
+            {
+              "id": "spsmp029",
+              "type": "sp-round",
+              "x": 7,
+              "y": -12,
+              "rot": 0,
+              "text": "Lamp",
+              "w": 1.6,
+              "l": 1.6
+            },
+            {
+              "id": "spsmp030",
+              "type": "sp-stairs",
+              "x": 13,
+              "y": -15,
+              "rot": 0,
+              "text": "",
+              "w": 5,
+              "l": 2.5
+            }
+          ],
+          "roleOverrides": {},
+          "measure": "",
+          "beats": [
+            {
+              "id": "bsmp031",
+              "name": "Thirty-nine to go",
+              "layoutType": "floor",
+              "view": "director",
+              "layout": {
+                "v": 1,
+                "kind": "floor"
+              },
+              "placements": [
+                {
+                  "memberId": "kmy84yunvfrk2y",
+                  "x": -3,
+                  "y": -10.4,
+                  "wing": null
+                },
+                {
+                  "memberId": "kmy84yunw21qyw",
+                  "x": -6,
+                  "y": -9,
+                  "wing": null
+                }
+              ],
+              "partOverrides": {},
+              "notes": "Snow. One lamp left."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "asmp033",
+      "name": "Act Two",
+      "notes": "",
+      "scenes": [
+        {
+          "id": "ssmp040",
+          "name": "The Dark Street",
+          "notes": "",
+          "setPieces": [
+            {
+              "id": "spsmp034",
+              "type": "sp-rect",
+              "x": -13,
+              "y": -19,
+              "rot": 0,
+              "text": "Bakery",
+              "w": 10,
+              "l": 5
+            },
+            {
+              "id": "spsmp035",
+              "type": "sp-rect",
+              "x": 13,
+              "y": -19,
+              "rot": 0,
+              "text": "Town Hall",
+              "w": 10,
+              "l": 5
+            },
+            {
+              "id": "spsmp036",
+              "type": "sp-round",
+              "x": -4,
+              "y": -12,
+              "rot": 0,
+              "text": "Lamp",
+              "w": 1.6,
+              "l": 1.6
+            },
+            {
+              "id": "spsmp037",
+              "type": "sp-round",
+              "x": 7,
+              "y": -12,
+              "rot": 0,
+              "text": "Lamp",
+              "w": 1.6,
+              "l": 1.6
+            },
+            {
+              "id": "spsmp038",
+              "type": "sp-stairs",
+              "x": 13,
+              "y": -15,
+              "rot": 0,
+              "text": "",
+              "w": 5,
+              "l": 2.5
+            }
+          ],
+          "roleOverrides": {},
+          "measure": "",
+          "beats": [
+            {
+              "id": "bsmp039",
+              "name": "A match",
+              "layoutType": "floor",
+              "view": "director",
+              "layout": {
+                "v": 1,
+                "kind": "floor"
+              },
+              "placements": [
+                {
+                  "memberId": "kmy84yunwbjd1p",
+                  "x": 0,
+                  "y": -6,
+                  "wing": null
+                },
+                {
+                  "memberId": "kmy84yunwwvpkf",
+                  "x": -6,
+                  "y": -8,
+                  "wing": null
+                },
+                {
+                  "memberId": "kmy84yunwjzyj3",
+                  "x": 9,
+                  "y": -9,
+                  "wing": null
+                },
+                {
+                  "memberId": "kmy84yunw7llxm",
+                  "x": -10,
+                  "y": -5,
+                  "wing": null
+                },
+                {
+                  "memberId": "kmy84yunwbqmen",
+                  "x": -12.4,
+                  "y": -5.8,
+                  "wing": null
+                }
+              ],
+              "partOverrides": {},
+              "notes": "Only the match until Silas speaks."
+            }
+          ]
+        },
+        {
+          "id": "ssmp045",
+          "name": "June’s Rooftop",
+          "notes": "",
+          "setPieces": [
+            {
+              "id": "spsmp041",
+              "type": "sp-rect",
+              "x": 0,
+              "y": -11,
+              "rot": 0,
+              "text": "Roof",
+              "w": 18,
+              "l": 8
+            },
+            {
+              "id": "spsmp042",
+              "type": "sp-rect",
+              "x": -6,
+              "y": -13,
+              "rot": 0,
+              "text": "Chimney",
+              "w": 2,
+              "l": 2
+            },
+            {
+              "id": "spsmp043",
+              "type": "sp-stairs",
+              "x": 10.5,
+              "y": -9,
+              "rot": 90,
+              "text": "",
+              "w": 3,
+              "l": 3
+            }
+          ],
+          "roleOverrides": {},
+          "measure": "",
+          "beats": [
+            {
+              "id": "bsmp044",
+              "name": "Paper lantern",
+              "layoutType": "floor",
+              "view": "director",
+              "layout": {
+                "v": 1,
+                "kind": "floor"
+              },
+              "placements": [
+                {
+                  "memberId": "kmy84yunvfrk2y",
+                  "x": -2,
+                  "y": -10,
+                  "wing": null
+                },
+                {
+                  "memberId": "kmy84yunwaoso3",
+                  "x": 2.4,
+                  "y": -9.6,
+                  "wing": null
+                }
+              ],
+              "partOverrides": {},
+              "notes": ""
+            }
+          ]
+        },
+        {
+          "id": "ssmp054",
+          "name": "The Lantern Parade",
+          "notes": "",
+          "setPieces": [
+            {
+              "id": "spsmp046",
+              "type": "sp-rect",
+              "x": -13,
+              "y": -19,
+              "rot": 0,
+              "text": "Bakery",
+              "w": 10,
+              "l": 5
+            },
+            {
+              "id": "spsmp047",
+              "type": "sp-rect",
+              "x": 13,
+              "y": -19,
+              "rot": 0,
+              "text": "Town Hall",
+              "w": 10,
+              "l": 5
+            },
+            {
+              "id": "spsmp048",
+              "type": "sp-round",
+              "x": -4,
+              "y": -12,
+              "rot": 0,
+              "text": "Lamp",
+              "w": 1.6,
+              "l": 1.6
+            },
+            {
+              "id": "spsmp049",
+              "type": "sp-round",
+              "x": 7,
+              "y": -12,
+              "rot": 0,
+              "text": "Lamp",
+              "w": 1.6,
+              "l": 1.6
+            },
+            {
+              "id": "spsmp050",
+              "type": "sp-stairs",
+              "x": 13,
+              "y": -15,
+              "rot": 0,
+              "text": "",
+              "w": 5,
+              "l": 2.5
+            }
+          ],
+          "roleOverrides": {},
+          "measure": "",
+          "beats": [
+            {
+              "id": "bsmp051",
+              "name": "First lanterns",
+              "layoutType": "floor",
+              "view": "director",
+              "layout": {
+                "v": 1,
+                "kind": "floor"
+              },
+              "placements": [
+                {
+                  "memberId": "kmy84yunw7llxm",
+                  "x": -15,
+                  "y": -3,
+                  "wing": null
+                },
+                {
+                  "memberId": "kmy84yunwbqmen",
+                  "x": -12,
+                  "y": -3.4,
+                  "wing": null
+                },
+                {
+                  "memberId": "kmy84yunvfrk2y",
+                  "x": -3.6,
+                  "y": -9.6,
+                  "wing": null
+                },
+                {
+                  "memberId": "kmy84yunw21qyw",
+                  "x": -6.2,
+                  "y": -9,
+                  "wing": null
+                }
+              ],
+              "partOverrides": {},
+              "notes": "Dot and Dash enter from the house."
+            },
+            {
+              "id": "bsmp052",
+              "name": "The parade",
+              "layoutType": "floor",
+              "view": "director",
+              "layout": {
+                "v": 1,
+                "kind": "floor"
+              },
+              "placements": [
+                {
+                  "memberId": "kmy84yunw7llxm",
+                  "x": -14,
+                  "y": -4,
+                  "wing": null
+                },
+                {
+                  "memberId": "kmy84yunwbqmen",
+                  "x": -9.6,
+                  "y": -4,
+                  "wing": null
+                },
+                {
+                  "memberId": "kmy84yunw8rxnj",
+                  "x": -5.199999999999999,
+                  "y": -4,
+                  "wing": null
+                },
+                {
+                  "memberId": "kmy84yunwfa6bk",
+                  "x": -0.7999999999999989,
+                  "y": -4,
+                  "wing": null
+                },
+                {
+                  "memberId": "kmy84yunw3e6tw",
+                  "x": 3.6000000000000014,
+                  "y": -4,
+                  "wing": null
+                },
+                {
+                  "memberId": "kmy84yunwrsmqz",
+                  "x": 8,
+                  "y": -4,
+                  "wing": null
+                },
+                {
+                  "memberId": "kmy84yunwqm0w7",
+                  "x": -8,
+                  "y": -8,
+                  "wing": null
+                },
+                {
+                  "memberId": "kmy84yunwai29m",
+                  "x": -3.5999999999999996,
+                  "y": -8,
+                  "wing": null
+                },
+                {
+                  "memberId": "kmy84yunwrnq72",
+                  "x": 0.8000000000000007,
+                  "y": -8,
+                  "wing": null
+                },
+                {
+                  "memberId": "kmy84yunwgyrkq",
+                  "x": 5.200000000000001,
+                  "y": -8,
+                  "wing": null
+                },
+                {
+                  "memberId": "kmy84yunwgcb6d",
+                  "x": 9.600000000000001,
+                  "y": -8,
+                  "wing": null
+                },
+                {
+                  "memberId": "kmy84yunvfrk2y",
+                  "x": -3.8,
+                  "y": -11,
+                  "wing": null
+                },
+                {
+                  "memberId": "kmy84yunw21qyw",
+                  "x": -6.6,
+                  "y": -10.4,
+                  "wing": null
+                },
+                {
+                  "memberId": "kmy84yunwbjd1p",
+                  "x": 0.6,
+                  "y": -12.4,
+                  "wing": null
+                },
+                {
+                  "memberId": "kmy84yunwwvpkf",
+                  "x": 4.4,
+                  "y": -12.6,
+                  "wing": null
+                },
+                {
+                  "memberId": "kmy84yunwjzyj3",
+                  "x": 10.6,
+                  "y": -11.4,
+                  "wing": null
+                }
+              ],
+              "partOverrides": {},
+              "notes": "Two lines cross at center."
+            },
+            {
+              "id": "bsmp053",
+              "name": "Forty",
+              "layoutType": "floor",
+              "view": "director",
+              "layout": {
+                "v": 1,
+                "kind": "floor"
+              },
+              "placements": [
+                {
+                  "memberId": "kmy84yunvfrk2y",
+                  "x": -3.6,
+                  "y": -10.6,
+                  "wing": null
+                },
+                {
+                  "memberId": "kmy84yunw21qyw",
+                  "x": -6.4,
+                  "y": -9.8,
+                  "wing": null
+                },
+                {
+                  "memberId": "kmy84yunwbjd1p",
+                  "x": 0,
+                  "y": -6,
+                  "wing": null
+                },
+                {
+                  "memberId": "kmy84yunwdurtu",
+                  "x": 5,
+                  "y": -7,
+                  "wing": null
+                },
+                {
+                  "memberId": "kmy84yunwaoso3",
+                  "x": 8,
+                  "y": -6.4,
+                  "wing": null
+                },
+                {
+                  "memberId": "kmy84yunwwvpkf",
+                  "x": -10,
+                  "y": -6.6,
+                  "wing": null
+                },
+                {
+                  "memberId": "kmy84yunwjzyj3",
+                  "x": 12,
+                  "y": -8,
+                  "wing": null
+                },
+                {
+                  "memberId": "kmy84yunw7llxm",
+                  "x": -13,
+                  "y": -13.6,
+                  "wing": null
+                },
+                {
+                  "memberId": "kmy84yunwbqmen",
+                  "x": -9,
+                  "y": -13.6,
+                  "wing": null
+                },
+                {
+                  "memberId": "kmy84yunw8rxnj",
+                  "x": -5,
+                  "y": -13.6,
+                  "wing": null
+                },
+                {
+                  "memberId": "kmy84yunwfa6bk",
+                  "x": -1,
+                  "y": -13.6,
+                  "wing": null
+                },
+                {
+                  "memberId": "kmy84yunw3e6tw",
+                  "x": 3,
+                  "y": -13.6,
+                  "wing": null
+                },
+                {
+                  "memberId": "kmy84yunwrsmqz",
+                  "x": 1.4,
+                  "y": -14.4,
+                  "wing": null
+                },
+                {
+                  "memberId": "kmy84yunwqm0w7",
+                  "x": 5.199999999999999,
+                  "y": -14.4,
+                  "wing": null
+                },
+                {
+                  "memberId": "kmy84yunwai29m",
+                  "x": 9,
+                  "y": -14.4,
+                  "wing": null
+                },
+                {
+                  "memberId": "kmy84yunwrnq72",
+                  "x": 12.799999999999999,
+                  "y": -14.4,
+                  "wing": null
+                },
+                {
+                  "memberId": "kmy84yunwgyrkq",
+                  "x": 16.599999999999998,
+                  "y": -14.4,
+                  "wing": null
+                }
+              ],
+              "partOverrides": {},
+              "notes": ""
+            }
+          ]
+        },
+        {
+          "id": "ssmp061",
+          "name": "Finale",
+          "notes": "",
+          "setPieces": [
+            {
+              "id": "spsmp055",
+              "type": "sp-rect",
+              "x": -13,
+              "y": -19,
+              "rot": 0,
+              "text": "Bakery",
+              "w": 10,
+              "l": 5
+            },
+            {
+              "id": "spsmp056",
+              "type": "sp-rect",
+              "x": 13,
+              "y": -19,
+              "rot": 0,
+              "text": "Town Hall",
+              "w": 10,
+              "l": 5
+            },
+            {
+              "id": "spsmp057",
+              "type": "sp-round",
+              "x": -4,
+              "y": -12,
+              "rot": 0,
+              "text": "Lamp",
+              "w": 1.6,
+              "l": 1.6
+            },
+            {
+              "id": "spsmp058",
+              "type": "sp-round",
+              "x": 7,
+              "y": -12,
+              "rot": 0,
+              "text": "Lamp",
+              "w": 1.6,
+              "l": 1.6
+            },
+            {
+              "id": "spsmp059",
+              "type": "sp-stairs",
+              "x": 13,
+              "y": -15,
+              "rot": 0,
+              "text": "",
+              "w": 5,
+              "l": 2.5
+            }
+          ],
+          "roleOverrides": {},
+          "measure": "",
+          "beats": [
+            {
+              "id": "bsmp060",
+              "name": "Forty Lamps, reprise",
+              "layoutType": "floor",
+              "view": "director",
+              "layout": {
+                "v": 1,
+                "kind": "floor"
+              },
+              "placements": [
+                {
+                  "memberId": "kmy84yunvfrk2y",
+                  "x": -1.6,
+                  "y": -5,
+                  "wing": null
+                },
+                {
+                  "memberId": "kmy84yunw21qyw",
+                  "x": 1.6,
+                  "y": -5,
+                  "wing": null
+                },
+                {
+                  "memberId": "kmy84yunwbjd1p",
+                  "x": -5,
+                  "y": -5.4,
+                  "wing": null
+                },
+                {
+                  "memberId": "kmy84yunwwvpkf",
+                  "x": -8.4,
+                  "y": -6,
+                  "wing": null
+                },
+                {
+                  "memberId": "kmy84yunwdurtu",
+                  "x": 5,
+                  "y": -5.4,
+                  "wing": null
+                },
+                {
+                  "memberId": "kmy84yunwaoso3",
+                  "x": 8.4,
+                  "y": -6,
+                  "wing": null
+                },
+                {
+                  "memberId": "kmy84yunwjzyj3",
+                  "x": 11.6,
+                  "y": -6.8,
+                  "wing": null
+                },
+                {
+                  "memberId": "kmy84yunw7llxm",
+                  "x": -11.6,
+                  "y": -6.8,
+                  "wing": null
+                },
+                {
+                  "memberId": "kmy84yunwbqmen",
+                  "x": -14.6,
+                  "y": -7.8,
+                  "wing": null
+                },
+                {
+                  "memberId": "kmy84yunw8rxnj",
+                  "x": -9,
+                  "y": -9.6,
+                  "wing": null
+                },
+                {
+                  "memberId": "kmy84yunwfa6bk",
+                  "x": -4.5,
+                  "y": -9.6,
+                  "wing": null
+                },
+                {
+                  "memberId": "kmy84yunwgcb6d",
+                  "x": 0,
+                  "y": -9.6,
+                  "wing": null
+                },
+                {
+                  "memberId": "kmy84yunw3e6tw",
+                  "x": 4.5,
+                  "y": -9.6,
+                  "wing": null
+                },
+                {
+                  "memberId": "kmy84yunwrsmqz",
+                  "x": 9,
+                  "y": -9.6,
+                  "wing": null
+                },
+                {
+                  "memberId": "kmy84yunwqm0w7",
+                  "x": -6.8,
+                  "y": -13,
+                  "wing": null
+                },
+                {
+                  "memberId": "kmy84yunwai29m",
+                  "x": -2.3,
+                  "y": -13,
+                  "wing": null
+                },
+                {
+                  "memberId": "kmy84yunwrnq72",
+                  "x": 2.2,
+                  "y": -13,
+                  "wing": null
+                },
+                {
+                  "memberId": "kmy84yunwgyrkq",
+                  "x": 6.7,
+                  "y": -13,
+                  "wing": null
+                }
+              ],
+              "partOverrides": {},
+              "notes": ""
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "stage": {
+    "width": 40,
+    "depth": 24,
+    "wingWidth": 10,
+    "centerLine": true,
+    "snapGrid": false,
+    "names": true,
+    "transition": 2,
+    "numberLine": {
+      "interval": 2,
+      "center": "0",
+      "left": {
+        "style": "feet",
+        "start": null,
+        "custom": []
+      },
+      "right": {
+        "style": "feet",
+        "start": null,
+        "custom": []
+      },
+      "upstage": false,
+      "guides": false,
+      "snap": false
+    }
+  },
+  "playback": {
+    "hold": 6,
+    "move": 2,
+    "range": "scene"
+  },
+  "blockShare": {},
+  "savedAt": "2026-12-29T03:19:19.782Z"
+}

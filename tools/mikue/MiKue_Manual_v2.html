@@ -1,0 +1,736 @@
+<!DOCTYPE html>
+<html lang="en">
+<!--
+  MiKue — Sound Cue Player
+  Copyright © 2026 Michael A. Pierson. All rights reserved.
+-->
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>MiKue — User Manual v2</title>
+<link rel="stylesheet" href="mi-fonts.css"/>
+<style>
+:root {
+  --amber:#c09030; --gold:#907040; --brand:#f0e8d0; --light:#d0d0d0;
+  --mid:#888; --dim:#555; --purple:#a080d8; --teal:#5a9888;
+  --blue:#6090b8; --dark:#111110; --dark2:#1a1a14; --dark3:#1e1e1e;
+  --blind:#e8cc60; --adv:#5060a0; --green:#508060; --groups:#a0d8ff;
+  --fx:#c0a040; --cb:#6090b8; --ms-color:#a080d8;
+}
+*{box-sizing:border-box;margin:0;padding:0;}
+body{background:var(--dark);color:var(--light);font-family:'Barlow Condensed',sans-serif;font-size:16px;line-height:1.6;}
+
+.cover{width:100%;min-height:100vh;background:#0a0a08;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;padding-bottom:60px;position:relative;overflow:hidden;}
+.cover-console{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;}
+.cover-console svg{width:min(70vw,620px);height:auto;opacity:.18;transform:translateY(-12%);}
+.cover-gradient{position:absolute;inset:0;background:linear-gradient(to bottom,transparent 0%,rgba(10,10,8,.3) 50%,rgba(10,10,8,.92) 78%,#0a0a08 100%);}
+.cover-text{position:relative;z-index:2;text-align:center;}
+.cover-brand{font-family:'Bebas Neue',sans-serif;font-size:clamp(52px,10vw,96px);color:var(--brand);letter-spacing:8px;line-height:1;}
+.cover-brand .bi{font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:.88em;color:var(--amber);}
+.cover-sub{font-family:'Share Tech Mono',monospace;font-size:clamp(10px,2vw,14px);color:var(--amber);letter-spacing:4px;text-transform:uppercase;margin-top:6px;}
+.cover-rule{width:120px;height:2px;background:var(--amber);margin:18px auto;opacity:.6;}
+.cover-scroll{margin-top:28px;font-family:'Share Tech Mono',monospace;font-size:11px;color:var(--dim);letter-spacing:2px;animation:pulse 2s ease-in-out infinite;}
+@keyframes pulse{0%,100%{opacity:.3}50%{opacity:.8}}
+
+.layout{display:flex;max-width:1160px;margin:0 auto;padding:40px 20px;gap:32px;}
+.sidebar{width:210px;flex-shrink:0;position:sticky;top:24px;align-self:flex-start;max-height:calc(100vh - 48px);overflow-y:auto;}
+.sidebar::-webkit-scrollbar{width:4px;}
+.sidebar::-webkit-scrollbar-thumb{background:#2a2a1a;border-radius:2px;}
+.sidebar-title{font-family:'Share Tech Mono',monospace;font-size:9px;color:var(--amber);letter-spacing:2px;text-transform:uppercase;margin-bottom:12px;padding-bottom:6px;border-bottom:1px solid #2a2a1a;}
+.sidebar a{display:block;font-family:'Barlow Condensed',sans-serif;font-size:13px;color:var(--dim);text-decoration:none;padding:4px 8px;border-radius:3px;transition:all .15s;letter-spacing:.5px;}
+.sidebar a:hover{color:var(--amber);background:#1a1a10;}
+.content a:not(.back-top){color:var(--amber);text-decoration:underline;text-underline-offset:2px;}
+.content a:not(.back-top):hover{color:#f0c060;}
+.sidebar a.active{color:var(--amber);background:#201e10;}
+.sidebar a.sub{padding-left:18px;font-size:12px;}
+.content{flex:1;min-width:0;}
+section{margin-bottom:52px;scroll-margin-top:24px;}
+
+/* Section heading with icon */
+.section-h1{display:flex;align-items:center;gap:12px;border-bottom:2px solid var(--amber);padding-bottom:8px;margin-bottom:18px;}
+.section-h1 h1{font-family:'Bebas Neue',sans-serif;font-size:34px;color:var(--amber);letter-spacing:3px;line-height:1;border:none;padding:0;margin:0;}
+.section-icon{display:flex;align-items:center;justify-content:center;width:34px;height:34px;border:1.5px solid var(--amber);border-radius:6px;flex-shrink:0;opacity:.85;}
+
+h1{font-family:'Bebas Neue',sans-serif;font-size:34px;color:var(--amber);letter-spacing:3px;border-bottom:2px solid var(--amber);padding-bottom:8px;margin-bottom:18px;line-height:1;}
+h2{font-family:'Barlow Condensed',sans-serif;font-size:20px;font-weight:700;color:var(--brand);letter-spacing:1px;margin:26px 0 10px;}
+h3{font-family:'Barlow Condensed',sans-serif;font-size:16px;font-weight:700;color:var(--blue);margin:18px 0 6px;}
+p{font-size:16px;color:var(--light);line-height:1.65;margin-bottom:10px;}
+ul{list-style:none;margin:8px 0 12px;padding:0;}
+ul li{font-size:15px;color:var(--light);padding:3px 0 3px 18px;position:relative;line-height:1.55;}
+ul li::before{content:'·';position:absolute;left:4px;color:var(--amber);font-weight:700;}
+
+.note{background:#0e1e1c;border-left:3px solid var(--teal);padding:10px 14px;border-radius:0 4px 4px 0;margin:12px 0;font-size:14px;color:var(--teal);font-style:italic;}
+.warn{background:#1e1a0c;border-left:3px solid var(--amber);padding:10px 14px;border-radius:0 4px 4px 0;margin:12px 0;font-size:14px;color:var(--amber);font-style:italic;}
+.blind-note{background:#1a1600;border-left:3px solid var(--blind);padding:10px 14px;border-radius:0 4px 4px 0;margin:12px 0;font-size:14px;color:var(--blind);font-style:italic;}
+.cp-note{background:#0c1a2a;border-left:3px solid #4080c0;padding:10px 14px;border-radius:0 4px 4px 0;margin:12px 0;font-size:14px;color:#70b0e0;font-style:italic;}
+.adv-note{background:#0c0e1e;border-left:3px solid #6070c0;padding:10px 14px;border-radius:0 4px 4px 0;margin:12px 0;font-size:14px;color:#8090d0;font-style:italic;}
+
+.kbd-seq{display:flex;flex-wrap:wrap;align-items:center;gap:4px;background:#141410;border:1px solid #2a2a1a;border-radius:5px;padding:8px 14px;margin:8px 0;}
+.kbd{font-family:'Share Tech Mono',monospace;font-size:11px;background:var(--amber);color:#0a0a08;padding:2px 8px;border-radius:3px;font-weight:700;letter-spacing:.5px;}
+.ka{font-family:'Share Tech Mono',monospace;font-size:11px;color:var(--dim);}
+
+.ref-table{width:100%;border-collapse:collapse;margin:12px 0 20px;font-family:'Barlow Condensed',sans-serif;}
+.ref-table th{font-size:12px;font-weight:700;color:var(--amber);text-align:left;padding:8px 12px;background:#2a2a14;border-bottom:1.5px solid var(--amber);letter-spacing:1px;text-transform:uppercase;}
+.ref-table td{font-size:14px;color:var(--light);padding:7px 12px;border-bottom:1px solid #1e1e14;vertical-align:top;line-height:1.5;}
+.ref-table td:first-child{color:var(--brand);font-weight:500;white-space:nowrap;font-family:'Share Tech Mono',monospace;font-size:12px;}
+.ref-table tr:nth-child(odd) td{background:#1a1a0e;}
+.ref-table tr:nth-child(even) td{background:#141410;}
+.ref-table tr:hover td{background:#201e10;}
+
+/* Section colors matched to console header button accent colors */
+section.scenes h1,.section-h1.scenes h1{color:#c0a050;}.section-h1.scenes{border-color:#c0a050;}    /* Submasters: gold amber — matches SM panel */
+section.groups h1,.section-h1.groups h1{color:#a0d8ff;}.section-h1.groups{border-color:#a0d8ff;}    /* Groups: light blue — matches Groups btn hover */
+section.effects h1,.section-h1.effects h1{color:#c0a040;}.section-h1.effects{border-color:#7a6020;} /* Effects/FX: gold amber — matches FX button color */
+section.cues h1,.section-h1.cues h1{color:#5a9888;}.section-h1.cues{border-color:#4a8878;}          /* Cue List: teal — matches Cue List btn */
+section.fc h1,.section-h1.fc h1{color:#c0a050;}.section-h1.fc{border-color:#706840;}               /* Fixture Controls: gold — matches FC btn */
+section.ms h1,.section-h1.ms h1{color:#a080d8;}.section-h1.ms{border-color:#4a3878;}               /* Magic Sheet: purple — matches MS btn */
+section.blind h1,.section-h1.blind h1{color:#e8cc60;}.section-h1.blind{border-color:#c0a030;}       /* Blind: amber/yellow — matches blind btn */
+section.remote h1,.section-h1.remote h1{color:#8090c0;}.section-h1.remote{border-color:#8090c0;}
+section.adv h1,.section-h1.adv h1{color:#8090d0;}.section-h1.adv{border-color:#6070c0;}
+section.triggers h1,.section-h1.triggers h1{color:#70b070;}.section-h1.triggers{border-color:#508050;}
+
+/* Lowercase i in app names inside all-caps (Bebas) headings */
+h1 .li{font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:.9em;letter-spacing:1px;}
+.back-top{display:inline-block;margin-top:8px;font-family:'Share Tech Mono',monospace;font-size:10px;color:var(--dim);text-decoration:none;letter-spacing:1px;transition:color .15s;}
+.back-top:hover{color:var(--amber);}
+.manual-footer{text-align:center;padding:32px 20px;border-top:1px solid #1a1a14;font-family:'Share Tech Mono',monospace;font-size:10px;color:var(--dim);letter-spacing:1px;}
+@media(max-width:768px){.sidebar{display:none;}.layout{padding:24px 16px;}}
+</style>
+</head>
+<body>
+
+<!-- ══ COVER ══════════════════════════════════════════════ -->
+<div class="cover">
+  <div class="cover-console">
+    <svg viewBox="0 0 32 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <path d="M4 15 H9 L16 9 V31 L9 25 H4 Z" stroke="#d4a84b" stroke-width="1.5" stroke-linejoin="round"/>
+      <path d="M20 16 Q23 20 20 24" stroke="#d4a84b" stroke-width="1.5" stroke-linecap="round"/>
+      <path d="M23 13 Q28 20 23 27" stroke="#d4a84b" stroke-width="1.5" stroke-linecap="round"/>
+      <path d="M26 10 Q33 20 26 30" stroke="#d4a84b" stroke-width="1.5" stroke-linecap="round"/>
+    </svg>
+  </div>
+  <div class="cover-gradient"></div>
+  <div class="cover-text">
+    <div class="cover-brand">M<span class="bi">i</span>KUE</div>
+    <div class="cover-rule"></div>
+    <div class="cover-sub">Sound Cue Player</div>
+    <div style="margin-top:8px;font-size:14px;color:var(--mid);letter-spacing:3px;text-transform:uppercase;">User Manual</div>
+    <div style="margin-top:6px;font-family:'Share Tech Mono',monospace;font-size:11px;color:var(--amber);letter-spacing:2px;">Version 2</div>
+    <div class="cover-scroll" style="margin-top:24px;">&#9660; scroll to begin</div>
+  </div>
+</div>
+
+<!-- ══ CONTENT ════════════════════════════════════════════ -->
+<div class="layout">
+  <nav class="sidebar">
+    <div class="sidebar-title">Contents</div>
+    <a href="#intro">1. Introduction</a>
+    <a href="#screen">2. The MiKue Screen</a>
+    <a href="#modes">3. Edit and Show Modes</a>
+    <a href="#building">4. Building a Cue List</a>
+    <a href="#cuetypes">5. Cue Types</a>
+    <a href="#auto">6. Pre-wait, Continue, and Follow</a>
+    <a href="#running">7. Running the Show</a>
+    <a href="#waveform">8. Waveform and Preview</a>
+    <a href="#pads">9. Sound Pads</a>
+    <a href="#freesound">10. Freesound</a>
+    <a href="#outputs">11. Audio Outputs</a>
+    <a href="#mikonsole">12. Working with MiKonsole</a>
+    <a href="#mikallbook">13. Working with MiKallbook</a>
+    <a href="#files">14. Show Files</a>
+    <a href="#miklick">15. MiKlick: Click Tracks</a>
+    <a href="#triggers">16. Key Triggers and MIDI</a>
+    <a href="#appendix">Appendix</a>
+  </nav>
+  <div class="content">
+
+<!-- ── 1. Introduction ─────────────────────────────────── -->
+<section id="intro">
+<h1>1. Introduction</h1>
+<p>MiKue is a sound cue player for show choirs, community theatre, and small stages. You build a list of numbered cues (music, sound effects, fades, and stops) and run the show by pressing <strong>GO</strong>. MiKue is part of the Mi suite: a MiKue cue can fire a lighting cue in <strong>MiKonsole</strong>, and a stage manager running <strong>MiKallbook</strong> can call or drive MiKue's cues.</p>
+<p>MiKue covers:</p>
+<ul>
+  <li>Audio cues with level, fade in and out, start and end trims, and repeats or loops</li>
+  <li>Fade cues and Stop cues that act on other cues while they play</li>
+  <li>Memo cues for notes and placeholders</li>
+  <li>MiKonsole cues that fire lighting from the sound list</li>
+  <li>Klick cues (MiKlick): a click track with or without a linked track, and Klick View, a conductor's screen with the measure number and beats</li>
+  <li>Key Triggers and MIDI, so pedals and controllers can run the show</li>
+  <li>Pre-wait, Continue, and Follow, for cues that run themselves</li>
+  <li>A waveform view for trimming and fades, with a Preview that can play on headphones</li>
+  <li>Ten sound pads for sounds you fire by hand (doorbells, phones, applause)</li>
+  <li>A Freesound search for finding sound effects, with credits kept for the program</li>
+  <li>Show folders that hold every audio file a show uses, so a show can move between computers</li>
+</ul>
+<h2>System Requirements</h2>
+<ul>
+  <li>Windows 10 or later (a Mac build is also available)</li>
+  <li>Speakers or a sound system. Any audio output Windows can see, including USB interfaces and HDMI, can be chosen in MiKue.</li>
+  <li>For MiKonsole cues: MiKonsole running on the same computer</li>
+  <li>For Freesound: an internet connection</li>
+  <li>For a click in in-ears with the show on the sound system: a splitter or audio box on the headphone output, or a second audio device</li>
+</ul>
+<h2>Installing on Windows</h2>
+<ul>
+  <li>Run <em>MiKue Setup</em> and follow the steps. It adds MiKue to the Start menu and the desktop.</li>
+  <li>The first time, Windows may show <strong>Windows protected your PC</strong>. MiKue is free and isn't signed with a paid certificate, so Windows doesn't know it yet. Click <strong>More info</strong>, then <strong>Run anyway</strong>. This only happens once.</li>
+</ul>
+<h2>Installing on a Mac</h2>
+<ul>
+  <li>Open the <em>.dmg</em> and drag MiKue into <strong>Applications</strong>.</li>
+  <li>The first time you open it, macOS says it can't check MiKue for malware and offers only <strong>Done</strong> or <strong>Move to Trash</strong>. Click <strong>Done</strong>.</li>
+  <li>Open <strong>System Settings › Privacy &amp; Security</strong>, scroll down to the message about MiKue and click <strong>Open Anyway</strong>, then <strong>Open</strong> (your Mac may ask for its password). From then on it opens normally.</li>
+</ul>
+<h2>Updating</h2>
+<p>Install the new version over the old one. Your show folders are kept where you saved them and aren't touched. Use the same version of MiKue on every computer you work on.</p>
+<h2>Quick Start</h2>
+<ul>
+  <li>Open <strong>MiKue</strong> from its desktop or Start menu shortcut, and choose <strong>New Show</strong> on the start screen (or <strong>Open File…</strong>, or a recent show). It opens in <strong>Edit</strong> mode.</li>
+  <li>Choose your speakers in the <strong>Out</strong> menu in the header</li>
+  <li>Drag audio files from File Explorer onto the cue list, or click <strong>+ Audio</strong>. Each file becomes a numbered cue.</li>
+  <li>Click <strong>Save</strong> and name the show. MiKue creates a show folder and copies the audio into it.</li>
+  <li>Click <strong>Show</strong>, click the first cue to put it on Standby, and press <strong>Space</strong> (or click <strong>GO</strong>) to run the show</li>
+  <li><strong>Esc</strong> fades everything out over 1 second. Press it again quickly to stop everything at once.</li>
+</ul>
+<a href="#" class="back-top">&#8593; top</a>
+</section>
+
+<!-- ── 2. The MiKue Screen ─────────────────────────────── -->
+<section id="screen">
+<h1>2. The M<span class="li">i</span>Kue Screen</h1>
+<p>The screen has a header across the top, the transport column on the left, and the cue list on the right. In Edit mode, the waveform view sits under the cue list.</p>
+<h2>Header</h2>
+<table class="ref-table"><thead><tr><th>Item</th><th>What it does</th></tr></thead><tbody>
+<tr><td>SHOW</td><td>The show name, the <strong>New</strong>, <strong>Open</strong>, <strong>Save</strong>, and <strong>Save As</strong> buttons, and the file status: <em>unsaved</em> (never saved), <em>unsaved changes</em>, or <em>saved</em>. Hover over the show name to see where the file is. See <a href="#files">14. Show Files</a>.</td></tr>
+<tr><td>MiKonsole status</td><td>Whether MiKue can reach MiKonsole: <em>off</em>, <em>remote not connected</em>, or <em>linked</em> with MiKonsole's current cue. See <a href="#mikonsole">12. Working with MiKonsole</a>.</td></tr>
+<tr><td>Out</td><td>The audio output the show plays through. See <a href="#outputs">11. Audio Outputs</a>.</td></tr>
+<tr><td>Klick</td><td>Shows where the click goes (<em>Klick · Mix</em>, <em>L</em>, <em>R</em>, <em>Device</em>) and opens the MiKlick pop-up: Klick View, Key Triggers, MIDI, and Click output. See <a href="#miklick">15. MiKlick</a>.</td></tr>
+<tr><td>Pads</td><td>Opens the Sound Pads panel. See <a href="#pads">9. Sound Pads</a>.</td></tr>
+<tr><td>Freesound</td><td>Opens the Freesound search panel (Edit mode only). See <a href="#freesound">10. Freesound</a>.</td></tr>
+<tr><td>Edit / Show</td><td>Switches between building the show and running it. See <a href="#modes">3. Edit and Show Modes</a>.</td></tr>
+<tr><td>Utilities ▾</td><td><strong>User Manual</strong> opens this manual in its own window (F1 does the same; click back on the MiKue window before pressing Space for GO). <strong>About MiKue</strong> shows the version. Any key or a click elsewhere closes the menu; Space and Esc still GO and Stop All.</td></tr>
+<tr><td>Exit</td><td>Closes MiKue. It asks first, and offers to save if there are unsaved changes.</td></tr>
+</tbody></table>
+<h2>Transport Column</h2>
+<table class="ref-table"><thead><tr><th>Item</th><th>What it does</th></tr></thead><tbody>
+<tr><td>Now Playing</td><td>The sound started most recently, in the largest text, with its time left and how many others are playing (<em>+2 more</em>). Nothing playing: it says so.</td></tr>
+<tr><td>Standby</td><td>Under Now Playing, smaller: the cue that fires on the next GO, with its number, name, type and length, and its notes underneath</td></tr>
+<tr><td>GO</td><td>Fires the Standby cue and moves Standby down the list. Space does the same.</td></tr>
+<tr><td>Stop All</td><td>Fades out everything playing over 1 second, and cancels any waiting cues. Press again within 1.5 seconds to stop everything instantly. Esc does the same.</td></tr>
+<tr><td>Playing</td><td>Everything playing or waiting to start, with time left and a progress bar. Each item has its own <strong>Stop</strong> button.</td></tr>
+<tr><td>L / R meters</td><td>The output level of everything MiKue is playing, from −60 to 0 dB, with peak markers</td></tr>
+</tbody></table>
+<h2>Cue List</h2>
+<p>Each row is one cue. The Standby cue is highlighted, and a cue that is playing shows ▶ after its number.</p>
+<table class="ref-table"><thead><tr><th>Column</th><th>Shows</th></tr></thead><tbody>
+<tr><td>#</td><td>Cue number</td></tr>
+<tr><td>Type</td><td>Audio, Fade, Stop, Memo, MiKonsole, or Klick, in that type's color</td></tr>
+<tr><td>Name</td><td>Cue name. Memo cues are shown in italics.</td></tr>
+<tr><td>Target / File</td><td>The audio file, the cue a Fade or Stop acts on, or the MiKonsole cue it fires. Shown in red when something is missing, such as a file that can't load or a target that was deleted.</td></tr>
+<tr><td>Pre-wait</td><td>Delay between GO and the cue starting</td></tr>
+<tr><td>Length</td><td>How long the cue runs: the trimmed audio length (times the play count), or <em>loop</em>, or a Fade or Stop's fade time</td></tr>
+<tr><td>Then</td><td><em>Continue</em> or <em>Follow</em> when the cue sets off the next one. Blank means it waits for GO.</td></tr>
+</tbody></table>
+<a href="#" class="back-top">&#8593; top</a>
+</section>
+
+<!-- ── 3. Modes ───────────────────────────────────────── -->
+<section id="modes">
+<h1>3. Edit and Show Modes</h1>
+<p><strong>Edit</strong> mode is for building the show. <strong>Show</strong> mode is for running it, with editing locked so a stray click or key can't change a cue mid-performance.</p>
+<table class="ref-table"><thead><tr><th>In Show mode</th><th>&nbsp;</th></tr></thead><tbody>
+<tr><td>Works</td><td>GO, Stop All, the Playing panel's Stop buttons, clicking a row or using ↑ / ↓ to move Standby, firing Sound Pads, Save, the Out menu, the Klick pop-up, and double-clicking a Klick cue to get it ready in Klick View</td></tr>
+<tr><td>Locked</td><td>Adding, deleting, and moving cues, the Inspector, the waveform view, setting up pads, and Freesound</td></tr>
+</tbody></table>
+<p>A <em>SHOW MODE · editing locked</em> bar appears over the cue list. Switching to Show mode closes the Inspector and Freesound and stops any Preview.</p>
+<div class="note">&#9889; MiKallbook can drive MiKue in either mode. Show mode only locks editing on this screen.</div>
+<a href="#" class="back-top">&#8593; top</a>
+</section>
+
+<!-- ── 4. Building a Cue List ──────────────────────────── -->
+<section id="building">
+<h1>4. Building a Cue List</h1>
+<h2>Adding Cues</h2>
+<ul>
+  <li><strong>Audio:</strong> click <strong>+ Audio</strong> and choose one or more files, or drag audio files from File Explorer onto the cue list. Each file becomes its own cue, named after the file. MiKue plays WAV, MP3, OGG, FLAC, and M4A (AAC) files.</li>
+  <li><strong>Fade, Stop, Memo, MiKonsole, Klick:</strong> click <strong>+ Fade</strong>, <strong>+ Stop</strong>, <strong>+ Memo</strong>, <strong>+ MiKonsole</strong>, or <strong>+ Klick</strong>. The Inspector opens so you can set the new cue up. A new Fade or Stop starts out aimed at the nearest audio cue above it.</li>
+</ul>
+<p>New cues go in just below the Standby cue (or at the end if nothing is on Standby), and the last one added becomes the new Standby. A new cue is numbered to fit where it goes: between cues 1 and 2 it becomes <em>1.5</em> (several at once become 1.3, 1.5, 1.8 and so on), between 1 and 5 it takes 2, 3, 4. At the end of the list, or when there's no room, it gets one above the highest whole number in the show. Existing cues never change number on their own.</p>
+<h2>Cue Numbers</h2>
+<p>Cue numbers are yours to change in the Inspector. They can be decimals (<em>12.5</em>) or include letters, so a cue added later can sit between two existing numbers without renumbering. MiKallbook calls cues by their number, so once a show is in rehearsal, add new cues with in-between numbers rather than renumbering.</p>
+<p><strong>Renumber</strong> (Edit mode, in the toolbar) numbers every cue 1, 2, 3… in list order, after asking. Cues with no number stay unnumbered. Use it while building a set list, before MiKallbook or a calling script depends on the numbers.</p>
+<h2>Selecting, Inspecting, and Deleting</h2>
+<table class="ref-table"><thead><tr><th>Action</th><th>How</th></tr></thead><tbody>
+<tr><td>Select a cue</td><td>Click its row, or use ↑ / ↓. The selected cue is the Standby cue.</td></tr>
+<tr><td>Open the Inspector</td><td>Double-click the row, press <strong>Enter</strong>, or click <strong>Inspect</strong>. It opens as a panel over the right side of the list and closes only with its <strong>Close</strong> button.</td></tr>
+<tr><td>Delete a cue</td><td>Click the red <strong>✕</strong> at the end of its row, or select it and press <strong>Delete</strong>, then confirm. If Fade or Stop cues aim at it, the confirmation lists them; they will show <em>target missing</em> until you point them somewhere else.</td></tr>
+<tr><td>Move a cue</td><td>Drag the row up or down. A line shows where it will land.</td></tr>
+</tbody></table>
+<a href="#" class="back-top">&#8593; top</a>
+</section>
+
+<!-- ── 5. Cue Types ───────────────────────────────────── -->
+<section id="cuetypes">
+<h1>5. Cue Types</h1>
+<h2>Settings Every Cue Has</h2>
+<table class="ref-table"><thead><tr><th>Setting</th><th>What it does</th></tr></thead><tbody>
+<tr><td>Number</td><td>The cue number shown in the list and used by MiKallbook</td></tr>
+<tr><td>Name</td><td>The name shown in the list, on Standby, and in the Playing panel</td></tr>
+<tr><td>Pre-wait</td><td>Seconds between GO and the cue actually starting. A waiting cue shows in the Playing panel as <em>wait</em> with a countdown, and its Stop button cancels it.</td></tr>
+<tr><td>Then</td><td>What happens to the next cue: <strong>Wait for GO</strong>, <strong>Continue</strong> (start the next cue now), or <strong>Follow</strong> (start the next cue when this one ends). See <a href="#auto">6. Pre-wait, Continue, and Follow</a>.</td></tr>
+<tr><td>Notes</td><td>Text shown under Standby when this cue is next. Use it for the standby call, a warning, or what to listen for.</td></tr>
+</tbody></table>
+
+<h2>Audio</h2>
+<p>Plays an audio file.</p>
+<table class="ref-table"><thead><tr><th>Setting</th><th>What it does</th></tr></thead><tbody>
+<tr><td>File</td><td>The audio file. <strong>Choose File…</strong> replaces it. The note under it shows the file's full length. Saving copies the file into the show folder.</td></tr>
+<tr><td>Level</td><td>Playback level in dB, from −60 (silent) to +12. 0 plays the file as recorded.</td></tr>
+<tr><td>Fade in</td><td>Seconds to fade up from silence when the cue starts</td></tr>
+<tr><td>Fade out</td><td>Seconds to fade down to silence before the end, so the cue ends smoothly on its own</td></tr>
+<tr><td>Start at</td><td>Where playback starts, in seconds into the file</td></tr>
+<tr><td>End at</td><td>Where playback ends, in seconds into the file. Blank plays to the end.</td></tr>
+<tr><td>Play count</td><td>How many times the trimmed section plays. <strong>0</strong> loops until the cue is stopped.</td></tr>
+<tr><td>Include Fade In/Out</td><td>With a play count above 1 or a loop: fade out and back in at every repeat, instead of only at the very start and end</td></tr>
+<tr><td>Song</td><td>Marks the cue as a song in the set list, played without a click. Klick View shows it as Next, and shows its name and time left while it plays, and Next Song stops on it. Leave sound effects unticked. See <a href="#miklick">15. MiKlick</a>.</td></tr>
+</tbody></table>
+<div class="note">&#9889; Changes to an Audio cue apply while it is playing, so you can set a level or trim against the sound itself.</div>
+
+<h2>Fade</h2>
+<p>Changes the level of an audio cue that is already playing.</p>
+<table class="ref-table"><thead><tr><th>Setting</th><th>What it does</th></tr></thead><tbody>
+<tr><td>Target cue</td><td>The audio cue to fade</td></tr>
+<tr><td>Fade to</td><td><strong>Silence</strong>, or untick it and set a <strong>Level</strong> in dB (for example, −20 to take music under dialogue)</td></tr>
+<tr><td>Duration</td><td>Seconds the fade takes</td></tr>
+<tr><td>When done</td><td><strong>Stop the target cue</strong>: once the fade finishes, the target stops. Leave it unticked to keep the target playing at the new level.</td></tr>
+</tbody></table>
+<p>A Fade cue does nothing if its target isn't playing.</p>
+
+<h2>Stop</h2>
+<p>Stops one audio cue, or everything.</p>
+<table class="ref-table"><thead><tr><th>Setting</th><th>What it does</th></tr></thead><tbody>
+<tr><td>Stop</td><td><strong>All cues</strong> (everything playing, including pads), or one audio cue</td></tr>
+<tr><td>Fade out</td><td>Seconds to fade before stopping. 0 cuts it off.</td></tr>
+</tbody></table>
+
+<h2>Memo</h2>
+<p>Does nothing when it fires. Use it for a note in the running order, a placeholder for a sound you don't have yet, or a cue that only exists to hold a <strong>Then</strong>.</p>
+
+<h2>MiKonsole</h2>
+<p>Fires a lighting cue in MiKonsole. See <a href="#mikonsole">12. Working with MiKonsole</a>.</p>
+<table class="ref-table"><thead><tr><th>Setting</th><th>What it does</th></tr></thead><tbody>
+<tr><td>Action</td><td><strong>Go to a specific cue</strong>, or <strong>GO (next cue in MiKonsole)</strong></td></tr>
+<tr><td>Cue</td><td>For Go to: the MiKonsole cue to fire, picked from MiKonsole's live cue list</td></tr>
+<tr><td>Refresh</td><td>Reloads MiKonsole's cue list into the picker</td></tr>
+</tbody></table>
+
+<h2>Klick</h2>
+<p>Plays a click track, with or without a linked audio track, and drives Klick View. See <a href="#miklick">15. MiKlick: Click Tracks</a>.</p>
+<a href="#" class="back-top">&#8593; top</a>
+</section>
+
+<!-- ── 6. Pre-wait, Continue, Follow ────────────────────── -->
+<section id="auto">
+<h1>6. Pre-wait, Continue, and Follow</h1>
+<p>These let one GO start several cues, at once or one after another.</p>
+<table class="ref-table"><thead><tr><th>Then</th><th>The next cue starts…</th></tr></thead><tbody>
+<tr><td>Wait for GO</td><td>On the next GO (the default)</td></tr>
+<tr><td>Continue</td><td>At the same moment as this cue. Use it to start music and lights together, or to stack several sounds on one GO.</td></tr>
+<tr><td>Follow</td><td>When this cue ends. For an Audio cue that is when it reaches its end by itself; stopping it early does not set off the next cue. For a Fade or Stop cue it is when its fade finishes. For a Memo or MiKonsole cue it is straight away.</td></tr>
+</tbody></table>
+<ul>
+  <li>The next cue's own <strong>Pre-wait</strong> still applies, so "Continue, then 2 seconds" is a Continue on this cue and a 2-second Pre-wait on the next.</li>
+  <li>Chains can be as long as you like. GO moves Standby past the whole chain, to the first cue after it that waits for GO.</li>
+  <li>A cue set to Follow is shown in the Playing panel as <em>next</em> with a countdown while it waits, unless it is following an Audio cue.</li>
+  <li>An Audio cue that loops (play count 0) never ends by itself, so a Follow after it never fires. Use a Stop or Fade cue to end the loop instead.</li>
+</ul>
+<div class="note">&#9889; Stop All cancels every waiting Pre-wait and Follow as well as stopping the sound.</div>
+<a href="#" class="back-top">&#8593; top</a>
+</section>
+
+<!-- ── 7. Running the Show ────────────────────────────── -->
+<section id="running">
+<h1>7. Running the Show</h1>
+<ul>
+  <li>Switch to <strong>Show</strong> mode.</li>
+  <li>Click the first cue, or use ↑ / ↓, to put it on <strong>Standby</strong>. Its notes appear under the Standby name.</li>
+  <li>Press <strong>Space</strong> or click <strong>GO</strong>. The cue fires and Standby moves to the next cue.</li>
+  <li>To jump, click any row to put that cue on Standby, then GO.</li>
+</ul>
+<h2>GO Protection</h2>
+<p>A second GO within 0.3 seconds of the first is ignored, so a double-press doesn't skip a cue. Holding Space down does not repeat GO.</p>
+<h2>Stopping</h2>
+<table class="ref-table"><thead><tr><th>How</th><th>What stops</th></tr></thead><tbody>
+<tr><td>Stop button on a Playing item</td><td>That one sound, with a short fade (0.3 s), or that one waiting cue</td></tr>
+<tr><td>Stop All / Esc</td><td>Everything, with a 1-second fade, including pads and Preview. Waiting cues are cancelled.</td></tr>
+<tr><td>Stop All / Esc again within 1.5 s</td><td>Everything, instantly. The Stop All button lights while a second press would cut.</td></tr>
+<tr><td>A Stop cue</td><td>Whatever the cue is set to stop</td></tr>
+</tbody></table>
+<h2>When a Cue Can't Play</h2>
+<p>If a cue can't fire (its audio file is missing or still loading, a Fade has no target, a MiKonsole cue can't reach MiKonsole), its row flashes red and a message says why. The rest of the GO, including any Continue or Follow, still goes ahead.</p>
+<div class="note">&#9889; After clicking any button, Space goes back to meaning GO. Only typing in a text box keeps Space for typing.</div>
+<a href="#" class="back-top">&#8593; top</a>
+</section>
+
+<!-- ── 8. Waveform & Preview ──────────────────────────── -->
+<section id="waveform">
+<h1>8. Waveform and Preview</h1>
+<p>In Edit mode, the waveform view under the cue list shows the selected Audio cue (or the pad being set up). The bar above it shows the file's full length and how long the cue plays.</p>
+<table class="ref-table"><thead><tr><th>Action</th><th>How</th></tr></thead><tbody>
+<tr><td>Trim the start or end</td><td>Drag the <strong>S</strong> or <strong>E</strong> handle</td></tr>
+<tr><td>Set the fade in or fade out</td><td>Drag the <strong>◆</strong> diamond at each end</td></tr>
+<tr><td>Choose where Preview starts</td><td>Click in the waveform. Clicking while Preview is playing jumps it there.</td></tr>
+<tr><td>Zoom</td><td>Mouse wheel. <strong>Fit</strong> zooms out to the whole file.</td></tr>
+<tr><td>Scroll</td><td>Drag the waveform, or Shift + mouse wheel</td></tr>
+<tr><td>Hide or show the view</td><td>The <strong>▾</strong> / <strong>▴</strong> button at the right end of the bar (remembered on this computer)</td></tr>
+</tbody></table>
+<p>The Inspector's Start at, End at, Fade in and Fade out boxes follow the handles as you drag, and the changes apply to the cue while it plays. A playing cue's position shows as a playhead.</p>
+<h2>Preview</h2>
+<p><strong>▶ Preview</strong> plays the selected cue once from its start (or from where you clicked), at its level and with its fade out, but without its fade in. Click <strong>■ Stop Preview</strong> to stop.</p>
+<p><strong>Preview out</strong> chooses where Preview plays: <strong>Same as Out</strong>, or a different output such as headphones, so you can listen to a sound without the audience hearing it. The choice is remembered on this computer.</p>
+<a href="#" class="back-top">&#8593; top</a>
+</section>
+
+<!-- ── 9. Sound Pads ──────────────────────────────────── -->
+<section id="pads">
+<h1>9. Sound Pads</h1>
+<p>Pads are ten sounds you fire by clicking, outside the cue list: a doorbell rung on an actor's timing, a phone that rings until answered, a laugh or applause sweetener. Firing a pad doesn't touch Standby or the GO sequence, and pads work in Show mode.</p>
+<p>Click <strong>Pads</strong> in the header to open the panel. Click a pad to fire it. A playing pad lights and shows its progress.</p>
+<h2>Setting Up a Pad (Edit Mode)</h2>
+<ul>
+  <li>Click the pad's <strong>✎</strong> (or click an empty pad) to open its settings under the grid, or drag an audio file straight onto the pad</li>
+  <li><strong>Choose File…</strong> picks the sound. <strong>Clear Pad</strong> empties it.</li>
+  <li><strong>Mode:</strong> <strong>Play</strong> restarts the sound each time the pad is pressed; <strong>Toggle</strong> starts it on one press and fades it out on the next</li>
+  <li>Level, Fade in, Fade out, Start at, End at, Play count and Include Fade In/Out work as they do on an Audio cue. In Toggle mode, Fade out is also the fade when the pad is turned off (half a second if Fade out is 0).</li>
+  <li>The waveform view shows the pad being set up, for trimming and Preview</li>
+</ul>
+<div class="note">&#9889; Stop All stops pads too. A Stop cue set to All cues stops them as well.</div>
+<a href="#" class="back-top">&#8593; top</a>
+</section>
+
+<!-- ── 10. Freesound ──────────────────────────────────── -->
+<section id="freesound">
+<h1>10. Freesound</h1>
+<p>Freesound (freesound.org) is a free library of sound effects. In Edit mode, the <strong>Freesound</strong> panel searches it, lets you listen, and adds a sound to the show as a cue or onto a pad.</p>
+<h2>API Key</h2>
+<p>MiKue comes with its own Freesound key. If searches stop working, or you want to use your own, click <strong>API key…</strong> at the bottom of the panel, paste your key, and click <strong>Save Key</strong>. Get a key free by signing in at freesound.org and using <em>Get a key</em>. The bottom of the panel shows which key is in use.</p>
+<h2>Searching</h2>
+<ul>
+  <li>Type what you want (<em>thunder</em>, <em>doorbell</em>, <em>crowd</em>) and press Enter or click <strong>Search</strong></li>
+  <li><strong>Length</strong> limits how long sounds can be (Under 10 s by default)</li>
+  <li><strong>License</strong>: <strong>CC0 + Attribution</strong> (the default), <strong>CC0 only</strong>, or <strong>All</strong>, which includes NonCommercial sounds</li>
+  <li><strong>Sort</strong>: best match, top rated, most downloaded, or shortest</li>
+  <li><strong>More results</strong> at the bottom loads the next page</li>
+</ul>
+<h2>Using a Sound</h2>
+<table class="ref-table"><thead><tr><th>Button</th><th>What it does</th></tr></thead><tbody>
+<tr><td>▶ / ■</td><td>Listen, through the Preview output</td></tr>
+<tr><td>+ Cue</td><td>Adds the sound as an Audio cue below Standby</td></tr>
+<tr><td>→ Pad…</td><td>Puts the sound on the pad you pick (it asks before replacing a pad's sound)</td></tr>
+<tr><td>page</td><td>Opens the sound's page on freesound.org</td></tr>
+</tbody></table>
+<p>MiKue downloads Freesound's MP3 version of the sound. Like any other audio, it is copied into the show folder when you save.</p>
+<h2>Licenses and Credits</h2>
+<p>Each sound shows its license. <strong>CC0</strong> sounds are public domain. <strong>CC BY</strong> sounds may be used if the creator is credited. <strong>CC BY-NC</strong> sounds also may not be used for anything commercial, such as a show that sells tickets, so check before using one.</p>
+<p>MiKue keeps each Freesound sound's name, creator, license and link with its cue or pad (shown in the Inspector). <strong>Sound Credits…</strong> lists every Freesound sound in the show, credits-required first, ready to <strong>Copy</strong> into a program.</p>
+<a href="#" class="back-top">&#8593; top</a>
+</section>
+
+<!-- ── 11. Audio Outputs ──────────────────────────────── -->
+<section id="outputs">
+<h1>11. Audio Outputs</h1>
+<p>The <strong>Out</strong> menu in the header lists every audio output on the computer. Cues and pads play through the output chosen there.</p>
+<ul>
+  <li>The choice is saved with the show by the device's name, and also remembered on this computer for new shows</li>
+  <li>When a show opens on a computer that doesn't have its output (a different sound card, or a USB interface that isn't plugged in), MiKue plays through the system default and says so</li>
+  <li>Outputs plugged in while MiKue is running appear in the list without restarting</li>
+</ul>
+<p>Preview has its own output setting in the waveform bar. See <a href="#waveform">8. Waveform and Preview</a>.</p>
+<p>Klick cues' click can go to its own side of Out or to a second device. See <a href="#miklick">Click Output</a> in 15. MiKlick.</p>
+<a href="#" class="back-top">&#8593; top</a>
+</section>
+
+<!-- ── 12. MiKonsole ──────────────────────────────────── -->
+<section id="mikonsole">
+<h1>12. Working with M<span class="li">i</span>Konsole</h1>
+<p>A <strong>MiKonsole</strong> cue fires a lighting cue when the sound cue fires, so a sound and its light change happen on one GO. MiKue reaches MiKonsole through MiKonsole's phone-remote relay, the same way a phone does.</p>
+<h2>Setting Up the Link</h2>
+<ul>
+  <li>Run MiKonsole on the same computer as MiKue</li>
+  <li>In MiKonsole, open <strong>Settings ▸ Phone Remote</strong> and click <strong>Connect</strong> (no phone is needed)</li>
+  <li>The MiKonsole status in MiKue's header changes to <em>linked</em>, with MiKonsole's current cue</li>
+</ul>
+<table class="ref-table"><thead><tr><th>Status</th><th>Meaning</th></tr></thead><tbody>
+<tr><td>MiKonsole: off</td><td>MiKonsole isn't running on this computer</td></tr>
+<tr><td>MiKonsole: remote not connected</td><td>MiKonsole is running, but its Phone Remote isn't set to Connect</td></tr>
+<tr><td>MiKonsole: linked</td><td>Ready. MiKonsole's cue list is available and MiKonsole cues will fire.</td></tr>
+</tbody></table>
+<h2>Making a MiKonsole Cue</h2>
+<ul>
+  <li>Click <strong>+ MiKonsole</strong> and choose an <strong>Action</strong>:
+    <strong>Go to a specific cue</strong> fires the MiKonsole cue you pick from its live list; <strong>GO</strong> fires whatever is next in MiKonsole</li>
+  <li>To fire lights with a sound, put the MiKonsole cue just after the Audio cue and set the Audio cue's <strong>Then</strong> to <strong>Continue</strong> (or the other way round)</li>
+</ul>
+<div class="warn">&#9888; Use <strong>Go to</strong> whenever you can. It always lands on the right lighting cue, even if someone pressed GO in MiKonsole or MiKonsole's place in its list has drifted. <strong>GO</strong> only says "next".</div>
+<ul>
+  <li>If the link isn't up when you make the cue, the picker can't list MiKonsole's cues. Connect MiKonsole's Phone Remote and click <strong>Refresh</strong>.</li>
+  <li>If a MiKonsole cue is aimed at a cue that is no longer in MiKonsole's list, the picker marks it <em>not in MiKonsole's list now</em></li>
+  <li>MiKue only sends while it is linked. If MiKonsole isn't connected when the cue fires, the row flashes and nothing is sent. This stops a backlog of GOs from firing all at once when MiKonsole connects later.</li>
+</ul>
+<a href="#" class="back-top">&#8593; top</a>
+</section>
+
+<!-- ── 13. MiKallbook ─────────────────────────────────── -->
+<section id="mikallbook">
+<h1>13. Working with M<span class="li">i</span>Kallbook</h1>
+<p>MiKallbook, the stage manager's prompt book, can read MiKue's cue list and drive it. There is nothing to set up in MiKue: while MiKue is running, MiKallbook on the same computer finds it.</p>
+<p>MiKallbook can:</p>
+<ul>
+  <li>Read the show name, the cue list, what is on Standby, and what is playing</li>
+  <li>GO, or fire a cue by its number</li>
+  <li>Put a cue on Standby without firing it</li>
+  <li>Stop one cue (and the cues it set off with Continue or Follow), or Stop All, each with a 1-second fade</li>
+</ul>
+<p>MiKallbook also sees which MiKonsole cue each MiKonsole cue fires, so it can show combined cues such as <em>LX 1.5 / SQ 2</em> and avoid firing the same lights twice.</p>
+<ul>
+  <li>Cues are found by number, so inserting cues never changes what "cue 12" means to MiKallbook</li>
+  <li>While a MiKue dialog is open (Save changes?, Delete cue?), MiKallbook's commands are refused until it closes</li>
+  <li>MiKallbook's link works only on this computer. MiKue listens on port 8090; if another program is using that port, MiKue says <em>Remote control is off</em> when it starts and runs without it.</li>
+</ul>
+<a href="#" class="back-top">&#8593; top</a>
+</section>
+
+<!-- ── 14. Show Files ─────────────────────────────────── -->
+<section id="files">
+<h1>14. Show Files</h1>
+<p>A MiKue show is a folder. Saving a new show creates <code>&lt;Show Name&gt;/&lt;Show Name&gt;.mikue</code> and a <code>media</code> folder beside it, and copies every audio file the show uses into <code>media</code>. Copy or move the whole show folder to take a show to another computer.</p>
+<table class="ref-table"><thead><tr><th>Button</th><th>What it does</th></tr></thead><tbody>
+<tr><td>New (Ctrl+N)</td><td>The start screen: <strong>New Show</strong>, <strong>Open File…</strong>, and the recent shows. ✕ goes back to the show you had open; Esc does too, and is still Stop All. When MiKue first opens, the start screen can&rsquo;t be closed.</td></tr>
+<tr><td>Open (Ctrl+O)</td><td>Opens a .mikue show (or an older .micue show)</td></tr>
+<tr><td>Save (Ctrl+S)</td><td>Saves the show. The first save asks for a name and place and creates the show folder.</td></tr>
+<tr><td>Save As (Ctrl+Shift+S)</td><td>Saves a copy as a new show folder</td></tr>
+</tbody></table>
+<ul>
+  <li>The show's name is its file name</li>
+  <li>New, Open, and Exit ask <em>Save changes?</em> when there are unsaved changes: <strong>Cancel</strong>, <strong>Don't Save</strong>, or <strong>Save</strong></li>
+  <li>Exit still asks <em>Exit MiKue?</em> when there's nothing to save, so a stray click can't end the show. Closing the window does the same.</li>
+  <li>An audio file used by several cues is copied once</li>
+  <li>If an audio file can't be found when saving, the show still saves and MiKue lists what wasn't copied</li>
+  <li>If audio files are missing when a show opens, MiKue lists them, and those cues show <em>can't load</em>. Use <strong>Choose File…</strong> in the Inspector (or the pad's settings) to point each one at the file again.</li>
+</ul>
+<h2>Older Shows (.micue)</h2>
+<p>Shows made before MiKue was renamed have the extension <code>.micue</code>. MiKue opens them. The show opens marked as having unsaved changes, and the first save writes <code>&lt;Name&gt;.mikue</code> in the same folder, leaving the old file as it was. If the show has already been saved as .mikue, opening the old file offers to open the MiKue copy instead.</p>
+<a href="#" class="back-top">&#8593; top</a>
+</section>
+
+<!-- ── 15. MiKlick ────────────────────────────────────── -->
+<section id="miklick">
+<h1>15. M<span class="li">i</span>Klick: Click Tracks</h1>
+<p>MiKlick is MiKue's click-track and conductor mode. A <strong>Klick cue</strong> plays a click, with or without a backing or SFX track linked to it, and shows the conductor where the music is in <strong>Klick View</strong>: a large measure number, the beats of the measure, and a scrolling strip of what's coming. A Klick cue is a cue like any other, so it fires on GO, can have a pre-wait, Continue, or Follow, shows in the Playing panel, and stops with Stop All.</p>
+<p>A typical setup: the computer's headphone output goes to an audio box that sends the left side to the conductor's in-ears and the right side to the sound board. Set <strong>Click output</strong> to <em>Click in left · show in right</em>, link each song's track to a Klick cue, and run the show with GO or a pedal.</p>
+
+<h2>Making a Klick Cue</h2>
+<p>Click <strong>+ Klick</strong>. The Inspector opens with the Klick settings. The <strong>Help</strong> button in the Inspector's header shows or hides the explanations under the settings. It starts on, and your choice is saved with the show.</p>
+<table class="ref-table"><thead><tr><th>Setting</th><th>What it does</th></tr></thead><tbody>
+<tr><td>Source</td><td><strong>Click only</strong>, or <strong>Linked to a track</strong> to play an audio file with the click</td></tr>
+<tr><td>Track</td><td>The linked audio file. <strong>Choose File…</strong> picks it. Saving copies it into the show folder, like an Audio cue's file.</td></tr>
+<tr><td>Detect tempo</td><td>Suggests the tempo, time signature, and where measure 1 starts in the track. See <a href="#miklick-detect">Detecting the Tempo</a>.</td></tr>
+<tr><td>m 1 starts at</td><td>Seconds into the track where the first measure begins. 0 when the file starts right on measure 1. Music before it (a pickup) plays under the count-in. The <strong>−10 ms / −1 / +1 / +10 ms</strong> buttons nudge it.</td></tr>
+<tr><td>Track level</td><td>The track's level in dB, from −60 to +12</td></tr>
+<tr><td>Mute track</td><td>Measure ranges where the track is silent and the click keeps going, for example <em>m 1 to m 40</em>. The track stops at the start of the first measure and comes back at the end of the last. <strong>+ Mute range</strong> adds one; ✕ removes it.</td></tr>
+<tr><td>Time sig.</td><td>Beats per measure and the beat's note value: 4/4, 3/4, 6/8, 7/8, 2/2 and so on</td></tr>
+<tr><td>Tempo</td><td>The note the tempo counts, and how many per minute. <em>Quarter = 120 BPM</em>, or <em>Dotted quarter = 88</em> for a 6/8 counted in two.</td></tr>
+<tr><td>Tap</td><td>Tap along on the beat (8 or more taps is steadier), then <strong>Use</strong> to set the tempo. A 2-second pause starts the count again.</td></tr>
+<tr><td>Click on</td><td>What actually clicks: half notes, quarters, dotted quarters, eighths, triplet eighths, sixteenths. It can differ from the tempo note, so a 6/8 counted in dotted quarters can still click every eighth.</td></tr>
+<tr><td>Grouping</td><td>For odd meters, how the measure splits into beats, counted in the time signature's note: <em>2+2+3</em> for a 7/8. Blank uses an automatic grouping.</td></tr>
+<tr><td>Count-in</td><td>Measures of click before measure 1 (0 to 8). Klick View shows them in gold.</td></tr>
+<tr><td>First measure</td><td>The number of the first measure after the count-in, so the numbers match the score (for example 0 for a pickup measure)</td></tr>
+<tr><td>Rehearse from</td><td>Start at this measure instead of the top: the count-in plays, then that measure, with the track coming in exactly there. While it's set, the cue list shows <em>▶ FROM m 41</em> so it isn't left on for the show. <strong>From the top</strong> clears it.</td></tr>
+<tr><td>Length</td><td>How many measures the cue runs. With a track, <strong>Fit to track</strong> (on by default) sets it to cover the whole file. With click only, <strong>Until stopped</strong> keeps it going until you stop it.</td></tr>
+<tr><td>Level</td><td>The click's level in dB</td></tr>
+</tbody></table>
+<div class="note">&#9889; Changes to a Klick cue take effect the next time it fires. <strong>Visual only</strong> is the exception: it also changes a running cue at once.</div>
+
+<h2>Changes and Holds</h2>
+<p><strong>+ Tempo / meter change</strong> adds a change that starts on a measure and lasts until the next change: a new time signature, tempo, tempo note, or <em>Click on</em>. A new change starts with the settings already in force at that measure, so only change what's different. Count-in measures always use the first measure's settings.</p>
+<p><strong>+ Hold (fermata)</strong> (click-only cues) sets a hold at a measure and beat. The click plays that beat and waits. During a hold, Klick View shows <em>HOLDING</em>, keeps the beat lit, and shows a <strong>Release hold</strong> button. GO, Space, a pedal, or Release hold goes on: time starts again from the held beat, so the next click comes one full beat later, in tempo. While a cue is holding, GO releases it instead of firing the next cue.</p>
+<div class="note">&#9889; Holds aren't available on a cue with a linked track, because a recording can't wait.</div>
+
+<h2>Click Sound</h2>
+<table class="ref-table"><thead><tr><th>Setting</th><th>What it does</th></tr></thead><tbody>
+<tr><td>Sound</td><td>Sine click, Beep, Woodblock, Cowbell, Rimshot, Clave, or Hi-hat</td></tr>
+<tr><td>Beat 1</td><td>The first beat of each measure: on/off, pitch, and level</td></tr>
+<tr><td>Other beats</td><td>The remaining beats: on/off, pitch, and level</td></tr>
+<tr><td>In between</td><td>Clicks between beats, such as the eighths when <em>Click on</em> is Eighth in 4/4: on/off, pitch, and level</td></tr>
+<tr><td>Visual only</td><td>Mutes the click. Klick View still shows every beat. Klick View can also turn it on and off while the cue runs.</td></tr>
+<tr><td>▶ Audition</td><td>Plays through Preview out: two measures of click, or with a track, one count-in measure and four measures of click and track together. Use it to check the tempo and where measure 1 starts.</td></tr>
+<tr><td>On GO</td><td><strong>Open Klick View when this cue fires</strong></td></tr>
+</tbody></table>
+
+<h2 id="miklick-detect">Detecting the Tempo</h2>
+<p>With a linked track, <strong>Detect tempo</strong> reads the track and suggests a tempo, a time signature, and where measure 1 starts, with a confidence level. Nothing changes until you click <strong>Use this</strong>.</p>
+<ul>
+  <li><strong>High confidence:</strong> the file is a WAV exported from a DAW with a timestamp, and the tempo puts that timestamp exactly on a bar line</li>
+  <li><strong>Medium or low:</strong> the tempo comes from how the sounds in the track line up with a steady beat. The time signature and measure 1 are guesses from which beats are strongest.</li>
+  <li><strong>Use, m 1 at …</strong> appears when measure 1 is a guess. It keeps the tempo and puts measure 1 where the music starts.</li>
+</ul>
+<p>Always check a detected tempo with <strong>▶ Audition</strong>. Detection assumes a steady tempo; for a live recording or a song that changes tempo, set the tempo by hand (or with Tap) and add changes.</p>
+
+<h2>Running Klick Cues</h2>
+<ul>
+  <li>GO fires a Klick cue like any other cue. Its count-in starts about 60 ms after GO.</li>
+  <li><strong>One click at a time:</strong> starting a Klick cue stops any Klick cue that is already playing, with its track. Sound cues, pads, and MiKonsole cues are not affected.</li>
+  <li>The Playing panel shows where a running Klick cue is, such as <em>m 12 · −1:05</em></li>
+  <li>Stop All, Esc, Stop cues, and the Playing panel's Stop all stop Klick cues. A Klick cue set to Follow fires the next cue when it ends on its own.</li>
+  <li>MiKallbook's status shows the measure and beat of a running Klick cue</li>
+</ul>
+
+<h2>Klick View</h2>
+<p>Klick View is the conductor's screen. Open it from the <strong>Klick</strong> button in the header (<strong>Klick View</strong>), or let a Klick cue open it when it fires. It opens maximized: on a second monitor when there is one, otherwise over MiKue. When a GO opens it, it doesn't take the keyboard from MiKue, so Space still means GO there.</p>
+<table class="ref-table"><thead><tr><th>Part</th><th>Shows</th></tr></thead><tbody>
+<tr><td>State and song</td><td>Centered at the top: <em>PLAYING</em>, <em>HOLDING</em>, <em>STOPPED</em>, or <em>READY</em>, with the song's number and name</td></tr>
+<tr><td>Measure number</td><td>The current measure, large. During the count-in it shows the count-in measure in gold.</td></tr>
+<tr><td>Beat boxes</td><td>One box per beat of the measure. The current beat lights; beat 1 lights gold. They follow tempo and meter changes.</td></tr>
+<tr><td>Strip</td><td>Scrolls under a fixed playhead: measure lines with numbers, beat and in-between ticks, the track's waveform, muted ranges marked <em>TRACK MUTED</em>, and holds marked with a fermata</td></tr>
+<tr><td>Header</td><td>The tempo and time signature of the current measure, and a <em>Visual only</em> badge when the click is muted</td></tr>
+<tr><td>Next / Ready</td><td>The next song in the list (Klick cue or Audio cue marked Song), and the <strong>Next Song</strong> button (<strong>Start Song</strong> when nothing is playing)</td></tr>
+<tr><td>Song without a click</td><td>While an Audio cue marked <strong>Song</strong> plays: <em>PLAYING · NO CLICK</em>, its name, the time left in place of the measure number, and its waveform on the strip. Stop stops it; the measure buttons are off.</td></tr>
+</tbody></table>
+<table class="ref-table"><thead><tr><th>Button or key</th><th>What it does</th></tr></thead><tbody>
+<tr><td>Restart / Home</td><td>Back to the start of the count-in</td></tr>
+<tr><td>◀ Measure / ←, Measure ▶ / →</td><td>Back or forward one measure. Back within the first half second of a measure goes to the measure before.</td></tr>
+<tr><td>Stop</td><td>Stops the Klick cue shown</td></tr>
+<tr><td>Visual only</td><td>Mutes or unmutes the click</td></tr>
+<tr><td>Next Song</td><td>Stops the song playing and starts the next song in the list: a Klick cue or an Audio cue marked <strong>Song</strong>, skipping any other cues in between (sound effects keep playing). The stopped song's Follow doesn't fire.</td></tr>
+<tr><td>Release hold</td><td>Appears during a hold; goes on</td></tr>
+<tr><td>Drag the strip</td><td>Scrubs: the cue jumps there when you let go</td></tr>
+<tr><td>Space / Esc</td><td>GO / Stop All, as in MiKue</td></tr>
+</tbody></table>
+<h3>Rehearsing</h3>
+<ul>
+  <li>After a song stops or ends, Klick View keeps it: <strong>Restart</strong> plays it again from the top</li>
+  <li><strong>◀ / ▶ Measure</strong> picks a measure (the big number shows it), and Restart becomes <strong>Play from m 41</strong>: the count-in plays, then the song from that measure. This doesn't change the cue's settings.</li>
+  <li>In <strong>Show</strong> mode, double-click a Klick cue to get it ready: Klick View comes to the front showing <em>READY</em> and that song, and Space, a pedal, or <strong>Start Song</strong> plays it</li>
+</ul>
+
+<h2>Click Output</h2>
+<p>The <strong>Klick</strong> button in the header shows where the click goes (<em>Klick · Mix</em>, <em>L</em>, <em>R</em>, or <em>Device</em>) and opens the MiKlick pop-up.</p>
+<table class="ref-table"><thead><tr><th>Choice</th><th>What happens</th></tr></thead><tbody>
+<tr><td>With show</td><td>The click plays with everything else on Out</td></tr>
+<tr><td>Click in left · show in right</td><td>The click on the left of Out; everything else MiKue plays (tracks, cues, pads) in mono on the right. The meters change to <em>Click</em> and <em>Show</em>.</td></tr>
+<tr><td>Click in right · show in left</td><td>The same, sides swapped</td></tr>
+<tr><td>Device: (name)</td><td>The click on another audio device; the show stays in stereo on Out. <strong>Click offset</strong> (−500 to +500 ms) lines the two devices up: click <strong>Test 4 s</strong> and move the offset until the high click (click device) and the low click (Out) land together.</td></tr>
+</tbody></table>
+<ul>
+  <li>Saved with the show by the device's name, and remembered on this computer for new shows</li>
+  <li>Changing it while a song plays takes effect within a click or two</li>
+  <li>Preview and Audition always use Preview out</li>
+</ul>
+<div class="warn">&#9888; With a split output, check your computer isn't set to play stereo as mono (on a Mac: Accessibility ▸ Audio). Play a few measures with the track muted and listen for the click in one side only.</div>
+<a href="#" class="back-top">&#8593; top</a>
+</section>
+
+<!-- ── 16. Key Triggers and MIDI ──────────────────────── -->
+<section id="triggers">
+<h1>16. Key Triggers and MIDI</h1>
+<p>Pedals, foot switches, presentation clickers, and MIDI controllers can run MiKue. Both windows open from the MiKlick pop-up (the <strong>Klick</strong> button in the header), and both are saved with the show.</p>
+<table class="ref-table"><thead><tr><th>Action</th><th>What it does</th></tr></thead><tbody>
+<tr><td>GO</td><td>Fires the Standby cue (or releases a hold)</td></tr>
+<tr><td>Stop All</td><td>As Stop All; twice quickly stops instantly</td></tr>
+<tr><td>Standby ↑ / ↓</td><td>Moves Standby</td></tr>
+<tr><td>Next Song</td><td>Stops the running Klick cue and starts the next one</td></tr>
+<tr><td>Release hold</td><td>Goes on after a hold</td></tr>
+<tr><td>Stop Klick</td><td>Stops the Klick cue in Klick View</td></tr>
+<tr><td>◀ Measure / Measure ▶</td><td>Back or forward one measure</td></tr>
+<tr><td>Restart</td><td>Back to the start of the count-in</td></tr>
+<tr><td>Visual only</td><td>Mutes or unmutes the click</td></tr>
+</tbody></table>
+<h2>Key Triggers</h2>
+<p>Works the same as MiKonsole's Key Triggers. Most Bluetooth page-turner pedals connect as a keyboard and send a key such as Page Down. Click <strong>Learn</strong> next to an action and press the key or pedal.</p>
+<ul>
+  <li>Esc cancels a Learn. Keys MiKue keeps for itself (Esc, F1, Delete, Backspace, and Ctrl+S, O, N, Z, C, V, A) are refused with <em>Key reserved by MiKue</em>.</li>
+  <li>Learning a key that's already in use moves it, and the indicator says where it came from</li>
+  <li>A bound key does only its trigger, never MiKue's own key for it. A pedal that sends Space can be Next Song without also being GO.</li>
+  <li>Triggers work with MiKue or Klick View in front (not when another program is in front), never while typing in a text box, and holding a pedal down doesn't repeat it</li>
+</ul>
+<h2>MIDI</h2>
+<p>For MIDI pedals, keyboards, and controllers. Click <strong>Enable MIDI</strong>; the status line lists the MIDI devices MiKue can see. Choose a receive <strong>Channel</strong> (All, or 1–16), then <strong>Learn</strong> each action and press the pedal or play the note.</p>
+<ul>
+  <li>A note fires on Note On. A pedal that sends a controller (CC, most often CC 64) fires once each time it is pressed down; letting go does nothing.</li>
+  <li>A show with MIDI triggers turns MIDI on by itself when it opens</li>
+  <li>USB MIDI devices work directly. A Bluetooth MIDI pedal usually needs Windows' Bluetooth MIDI support or its maker's app first; in keyboard mode it works through Key Triggers instead.</li>
+</ul>
+<a href="#" class="back-top">&#8593; top</a>
+</section>
+
+<!-- ── Appendix ───────────────────────────────────────── -->
+<section id="appendix">
+<h1>Appendix</h1>
+<h2>Keyboard Shortcuts</h2>
+<table class="ref-table"><thead><tr><th>Key</th><th>Action</th></tr></thead><tbody>
+<tr><td>F1</td><td>Open this manual</td></tr>
+<tr><td>Space</td><td>GO</td></tr>
+<tr><td>Esc</td><td>Stop All (1 s fade). Press again within 1.5 s to stop instantly.</td></tr>
+<tr><td>↑ / ↓</td><td>Move Standby up or down</td></tr>
+<tr><td>Enter</td><td>Open the Inspector for the Standby cue (Edit mode)</td></tr>
+<tr><td>Delete</td><td>Delete the Standby cue, after asking (Edit mode)</td></tr>
+<tr><td>Ctrl+N</td><td>New show</td></tr>
+<tr><td>Ctrl+O</td><td>Open a show</td></tr>
+<tr><td>Ctrl+S</td><td>Save</td></tr>
+<tr><td>Ctrl+Shift+S</td><td>Save As</td></tr>
+</tbody></table>
+<p>While typing in a text box, Space and the arrow keys type as usual. Esc still stops all.</p>
+<h2>Klick View Keys</h2>
+<table class="ref-table"><thead><tr><th>Key</th><th>Action</th></tr></thead><tbody>
+<tr><td>Space</td><td>GO (releases a hold)</td></tr>
+<tr><td>Esc</td><td>Stop All</td></tr>
+<tr><td>← / →</td><td>Back / forward one measure (after a song stops: pick a measure to play from)</td></tr>
+<tr><td>Home</td><td>Restart from the count-in</td></tr>
+</tbody></table>
+<p>Key Triggers and MIDI triggers work in Klick View too. See <a href="#triggers">16. Key Triggers and MIDI</a>.</p>
+<h2>Glossary</h2>
+<table class="ref-table"><thead><tr><th>Term</th><th>Meaning</th></tr></thead><tbody>
+<tr><td>Standby</td><td>The cue that fires on the next GO</td></tr>
+<tr><td>GO</td><td>Fires the Standby cue and moves Standby on</td></tr>
+<tr><td>Pre-wait</td><td>A delay between GO and the cue starting</td></tr>
+<tr><td>Continue</td><td>Starts the next cue at the same time as this one</td></tr>
+<tr><td>Follow</td><td>Starts the next cue when this one ends</td></tr>
+<tr><td>Trim</td><td>The Start at and End at points that set which part of a file plays</td></tr>
+<tr><td>Play count</td><td>How many times an Audio cue's trimmed section plays; 0 loops until stopped</td></tr>
+<tr><td>dB</td><td>Decibels. 0 dB is the file's own level, −10 dB sounds about half as loud, and −60 dB is silent.</td></tr>
+<tr><td>Pad</td><td>One of ten sounds fired by clicking, outside the cue list</td></tr>
+<tr><td>Preview</td><td>Listening to a cue or pad in Edit mode, optionally on a separate output such as headphones</td></tr>
+<tr><td>Show folder</td><td>The folder holding a show's .mikue file and its media folder</td></tr>
+<tr><td>.mikue</td><td>The MiKue show file (.micue before the rename)</td></tr>
+<tr><td>Klick cue</td><td>A cue that plays a click, with or without a linked track (MiKlick)</td></tr>
+<tr><td>Klick View</td><td>The conductor's window: measure number, beats, and a scrolling strip</td></tr>
+<tr><td>Count-in</td><td>Measures of click before measure 1</td></tr>
+<tr><td>Hold</td><td>A point where the click waits (a fermata) until GO or a pedal</td></tr>
+<tr><td>Click output</td><td>Where the click goes: with the show, its own side of Out, or another device</td></tr>
+<tr><td>Key Trigger</td><td>A key or pedal bound to a MiKue action</td></tr>
+</tbody></table>
+<a href="#" class="back-top">&#8593; top</a>
+</section>
+
+
+  </div>
+</div>
+
+<div class="manual-footer">MiKue &middot; All rights reserved &middot; Version 2026.01 &middot; Manual v2</div>
+
+<script>
+const sections = document.querySelectorAll('section[id]');
+const links = document.querySelectorAll('.sidebar a');
+const obs = new IntersectionObserver(entries => {
+  entries.forEach(e => {
+    if (e.isIntersecting) {
+      links.forEach(l => l.classList.remove('active'));
+      const a = document.querySelector('.sidebar a[href="#' + e.target.id + '"]');
+      if (a) a.classList.add('active');
+    }
+  });
+}, { rootMargin: '-20% 0px -70% 0px' });
+sections.forEach(s => obs.observe(s));
+</script>
+</body>
+</html>

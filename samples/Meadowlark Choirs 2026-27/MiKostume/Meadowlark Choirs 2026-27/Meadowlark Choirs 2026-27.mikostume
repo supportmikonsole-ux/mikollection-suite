@@ -1,0 +1,2835 @@
+{
+  "format": "mikostume",
+  "version": 4,
+  "id": "kmy88kcru0dywd",
+  "kind": "choir",
+  "name": "Untitled School Year",
+  "year": "2026–27",
+  "units": "in",
+  "notes": "",
+  "ensembles": [
+    {
+      "id": "smce1",
+      "name": "Concert Choir",
+      "notes": "Black robes, gold stoles"
+    },
+    {
+      "id": "smce2",
+      "name": "Chamber Choir",
+      "notes": "Long dresses, tuxes"
+    }
+  ],
+  "mikastLinks": [
+    {
+      "id": "kmy88kexlouchr",
+      "path": "C:\\MiKollection Sample\\Meadowlark Choirs 2026-27\\MiKast\\Meadowlark Choirs 2026-27\\Meadowlark Choirs 2026-27.mikast",
+      "prodId": "smcrostermeadow",
+      "prodName": "Meadowlark Choirs 2026-27",
+      "groupId": "smcgconc",
+      "groupName": "Concert Choir",
+      "ensembleId": "smce1",
+      "savedAt": "2026-12-29T04:58:04.872Z",
+      "lastSync": "2026-12-29T04:58:51.693Z"
+    },
+    {
+      "id": "kmy88khiibrr6v",
+      "path": "C:\\MiKollection Sample\\Meadowlark Choirs 2026-27\\MiKast\\Meadowlark Choirs 2026-27\\Meadowlark Choirs 2026-27.mikast",
+      "prodId": "smcrostermeadow",
+      "prodName": "Meadowlark Choirs 2026-27",
+      "groupId": "smcgcham",
+      "groupName": "Chamber Choir",
+      "ensembleId": "smce2",
+      "savedAt": "2026-12-29T04:58:04.872Z",
+      "lastSync": "2026-12-29T04:58:51.693Z"
+    }
+  ],
+  "mikastLeftOut": [],
+  "people": [
+    {
+      "id": "kmy88kfqxkjx44",
+      "first": "Adeline",
+      "last": "Tremaine",
+      "pronouns": "she/her",
+      "part": "S1",
+      "role": "",
+      "billing": "",
+      "crew": false,
+      "notes": "",
+      "active": true,
+      "ensembleIds": [],
+      "meas": {
+        "height": "5'2\"",
+        "chest": "34",
+        "waist": "37",
+        "inseam": "29"
+      },
+      "added": "2026-12-29T04:58:49.401Z",
+      "source": "mikast",
+      "mikastId": "smcp01",
+      "mikastProd": "smcrostermeadow",
+      "mikastLinks": [
+        "kmy88kexlouchr",
+        "kmy88khiibrr6v"
+      ],
+      "mikastFlag": "",
+      "mikastPart": "S1",
+      "mikastRole": "",
+      "mikastBilling": "",
+      "partManual": false,
+      "roleManual": false,
+      "billingManual": false,
+      "mikastShot": "C:\\MiKollection Sample\\Meadowlark Choirs 2026-27\\MiKast\\Meadowlark Choirs 2026-27\\headshots\\smcp01.jpg",
+      "mikastUnit": "in",
+      "measBase": {
+        "height": "5'2\"",
+        "chest": "34",
+        "waist": "37",
+        "inseam": "29"
+      },
+      "measPending": {},
+      "measFromMk": null
+    },
+    {
+      "id": "kmy88kfqym8fnx",
+      "first": "Bianca",
+      "last": "Okonkwo",
+      "pronouns": "she/her",
+      "part": "S1",
+      "role": "",
+      "billing": "",
+      "crew": false,
+      "notes": "",
+      "active": true,
+      "ensembleIds": [],
+      "meas": {
+        "height": "5'2\""
+      },
+      "added": "2026-12-29T04:58:49.402Z",
+      "source": "mikast",
+      "mikastId": "smcp02",
+      "mikastProd": "smcrostermeadow",
+      "mikastLinks": [
+        "kmy88kexlouchr"
+      ],
+      "mikastFlag": "",
+      "mikastPart": "S1",
+      "mikastRole": "",
+      "mikastBilling": "",
+      "partManual": false,
+      "roleManual": false,
+      "billingManual": false,
+      "mikastShot": "C:\\MiKollection Sample\\Meadowlark Choirs 2026-27\\MiKast\\Meadowlark Choirs 2026-27\\headshots\\smcp02.jpg",
+      "mikastUnit": "in",
+      "measBase": {
+        "height": "5'2\""
+      },
+      "measPending": {},
+      "measFromMk": null
+    },
+    {
+      "id": "kmy88kfqyf387r",
+      "first": "Chloe",
+      "last": "Winslow",
+      "pronouns": "she/her",
+      "part": "S1",
+      "role": "",
+      "billing": "",
+      "crew": false,
+      "notes": "",
+      "active": true,
+      "ensembleIds": [],
+      "meas": {
+        "height": "5'6\"",
+        "chest": "32",
+        "waist": "29",
+        "inseam": "31"
+      },
+      "added": "2026-12-29T04:58:49.402Z",
+      "source": "mikast",
+      "mikastId": "smcp03",
+      "mikastProd": "smcrostermeadow",
+      "mikastLinks": [
+        "kmy88kexlouchr",
+        "kmy88khiibrr6v"
+      ],
+      "mikastFlag": "",
+      "mikastPart": "S1",
+      "mikastRole": "",
+      "mikastBilling": "",
+      "partManual": false,
+      "roleManual": false,
+      "billingManual": false,
+      "mikastShot": "C:\\MiKollection Sample\\Meadowlark Choirs 2026-27\\MiKast\\Meadowlark Choirs 2026-27\\headshots\\smcp03.jpg",
+      "mikastUnit": "in",
+      "measBase": {
+        "height": "5'6\"",
+        "chest": "32",
+        "waist": "29",
+        "inseam": "31"
+      },
+      "measPending": {},
+      "measFromMk": null
+    },
+    {
+      "id": "kmy88kfqyavxwp",
+      "first": "Daphne",
+      "last": "Zielinski",
+      "pronouns": "she/her",
+      "part": "S1",
+      "role": "",
+      "billing": "",
+      "crew": false,
+      "notes": "",
+      "active": true,
+      "ensembleIds": [],
+      "meas": {
+        "height": "5'1\"",
+        "chest": "36",
+        "waist": "34",
+        "inseam": "34"
+      },
+      "added": "2026-12-29T04:58:49.402Z",
+      "source": "mikast",
+      "mikastId": "smcp04",
+      "mikastProd": "smcrostermeadow",
+      "mikastLinks": [
+        "kmy88kexlouchr"
+      ],
+      "mikastFlag": "",
+      "mikastPart": "S1",
+      "mikastRole": "",
+      "mikastBilling": "",
+      "partManual": false,
+      "roleManual": false,
+      "billingManual": false,
+      "mikastShot": "C:\\MiKollection Sample\\Meadowlark Choirs 2026-27\\MiKast\\Meadowlark Choirs 2026-27\\headshots\\smcp04.jpg",
+      "mikastUnit": "in",
+      "measBase": {
+        "height": "5'1\"",
+        "chest": "36",
+        "waist": "34",
+        "inseam": "34"
+      },
+      "measPending": {},
+      "measFromMk": null
+    },
+    {
+      "id": "kmy88kfqyra0n6",
+      "first": "Elise",
+      "last": "Ellery",
+      "pronouns": "she/her",
+      "part": "S1",
+      "role": "",
+      "billing": "",
+      "crew": false,
+      "notes": "",
+      "active": true,
+      "ensembleIds": [],
+      "meas": {
+        "height": "5'4\"",
+        "chest": "41",
+        "waist": "27",
+        "inseam": "32"
+      },
+      "added": "2026-12-29T04:58:49.402Z",
+      "source": "mikast",
+      "mikastId": "smcp05",
+      "mikastProd": "smcrostermeadow",
+      "mikastLinks": [
+        "kmy88kexlouchr",
+        "kmy88khiibrr6v"
+      ],
+      "mikastFlag": "",
+      "mikastPart": "S1",
+      "mikastRole": "",
+      "mikastBilling": "",
+      "partManual": false,
+      "roleManual": false,
+      "billingManual": false,
+      "mikastShot": "C:\\MiKollection Sample\\Meadowlark Choirs 2026-27\\MiKast\\Meadowlark Choirs 2026-27\\headshots\\smcp05.jpg",
+      "mikastUnit": "in",
+      "measBase": {
+        "height": "5'4\"",
+        "chest": "41",
+        "waist": "27",
+        "inseam": "32"
+      },
+      "measPending": {},
+      "measFromMk": null
+    },
+    {
+      "id": "kmy88kfqyhiz96",
+      "first": "Freya",
+      "last": "Ingram",
+      "pronouns": "she/her",
+      "part": "S2",
+      "role": "",
+      "billing": "",
+      "crew": false,
+      "notes": "",
+      "active": true,
+      "ensembleIds": [],
+      "meas": {
+        "height": "5'7\"",
+        "chest": "41",
+        "waist": "37",
+        "inseam": "30"
+      },
+      "added": "2026-12-29T04:58:49.402Z",
+      "source": "mikast",
+      "mikastId": "smcp06",
+      "mikastProd": "smcrostermeadow",
+      "mikastLinks": [
+        "kmy88kexlouchr"
+      ],
+      "mikastFlag": "",
+      "mikastPart": "S2",
+      "mikastRole": "",
+      "mikastBilling": "",
+      "partManual": false,
+      "roleManual": false,
+      "billingManual": false,
+      "mikastShot": "C:\\MiKollection Sample\\Meadowlark Choirs 2026-27\\MiKast\\Meadowlark Choirs 2026-27\\headshots\\smcp06.jpg",
+      "mikastUnit": "in",
+      "measBase": {
+        "height": "5'7\"",
+        "chest": "41",
+        "waist": "37",
+        "inseam": "30"
+      },
+      "measPending": {},
+      "measFromMk": null
+    },
+    {
+      "id": "kmy88kfqy2uqwf",
+      "first": "Greta",
+      "last": "Eastman",
+      "pronouns": "she/her",
+      "part": "S2",
+      "role": "",
+      "billing": "",
+      "crew": false,
+      "notes": "",
+      "active": true,
+      "ensembleIds": [],
+      "meas": {
+        "height": "5'7\"",
+        "chest": "43",
+        "waist": "35",
+        "inseam": "32"
+      },
+      "added": "2026-12-29T04:58:49.402Z",
+      "source": "mikast",
+      "mikastId": "smcp07",
+      "mikastProd": "smcrostermeadow",
+      "mikastLinks": [
+        "kmy88kexlouchr",
+        "kmy88khiibrr6v"
+      ],
+      "mikastFlag": "",
+      "mikastPart": "S2",
+      "mikastRole": "",
+      "mikastBilling": "",
+      "partManual": false,
+      "roleManual": false,
+      "billingManual": false,
+      "mikastShot": "C:\\MiKollection Sample\\Meadowlark Choirs 2026-27\\MiKast\\Meadowlark Choirs 2026-27\\headshots\\smcp07.jpg",
+      "mikastUnit": "in",
+      "measBase": {
+        "height": "5'7\"",
+        "chest": "43",
+        "waist": "35",
+        "inseam": "32"
+      },
+      "measPending": {},
+      "measFromMk": null
+    },
+    {
+      "id": "kmy88kfqywk1yl",
+      "first": "Imogen",
+      "last": "Iwasaki",
+      "pronouns": "she/her",
+      "part": "S2",
+      "role": "",
+      "billing": "",
+      "crew": false,
+      "notes": "",
+      "active": true,
+      "ensembleIds": [],
+      "meas": {
+        "height": "5'7\"",
+        "chest": "41",
+        "waist": "31",
+        "inseam": "29"
+      },
+      "added": "2026-12-29T04:58:49.402Z",
+      "source": "mikast",
+      "mikastId": "smcp08",
+      "mikastProd": "smcrostermeadow",
+      "mikastLinks": [
+        "kmy88kexlouchr"
+      ],
+      "mikastFlag": "",
+      "mikastPart": "S2",
+      "mikastRole": "",
+      "mikastBilling": "",
+      "partManual": false,
+      "roleManual": false,
+      "billingManual": false,
+      "mikastShot": "C:\\MiKollection Sample\\Meadowlark Choirs 2026-27\\MiKast\\Meadowlark Choirs 2026-27\\headshots\\smcp08.jpg",
+      "mikastUnit": "in",
+      "measBase": {
+        "height": "5'7\"",
+        "chest": "41",
+        "waist": "31",
+        "inseam": "29"
+      },
+      "measPending": {},
+      "measFromMk": null
+    },
+    {
+      "id": "kmy88kfqyko1xm",
+      "first": "Jocelyn",
+      "last": "Cordova",
+      "pronouns": "she/her",
+      "part": "S2",
+      "role": "",
+      "billing": "",
+      "crew": false,
+      "notes": "",
+      "active": true,
+      "ensembleIds": [],
+      "meas": {
+        "height": "5'1\"",
+        "chest": "42",
+        "waist": "32",
+        "inseam": "28"
+      },
+      "added": "2026-12-29T04:58:49.402Z",
+      "source": "mikast",
+      "mikastId": "smcp09",
+      "mikastProd": "smcrostermeadow",
+      "mikastLinks": [
+        "kmy88kexlouchr"
+      ],
+      "mikastFlag": "",
+      "mikastPart": "S2",
+      "mikastRole": "",
+      "mikastBilling": "",
+      "partManual": false,
+      "roleManual": false,
+      "billingManual": false,
+      "mikastShot": "C:\\MiKollection Sample\\Meadowlark Choirs 2026-27\\MiKast\\Meadowlark Choirs 2026-27\\headshots\\smcp09.jpg",
+      "mikastUnit": "in",
+      "measBase": {
+        "height": "5'1\"",
+        "chest": "42",
+        "waist": "32",
+        "inseam": "28"
+      },
+      "measPending": {},
+      "measFromMk": null
+    },
+    {
+      "id": "kmy88kfqyl6qke",
+      "first": "Keiko",
+      "last": "Rosewood",
+      "pronouns": "she/her",
+      "part": "S2",
+      "role": "",
+      "billing": "",
+      "crew": false,
+      "notes": "",
+      "active": true,
+      "ensembleIds": [],
+      "meas": {
+        "height": "5'8\"",
+        "chest": "42",
+        "waist": "38",
+        "inseam": "34"
+      },
+      "added": "2026-12-29T04:58:49.402Z",
+      "source": "mikast",
+      "mikastId": "smcp10",
+      "mikastProd": "smcrostermeadow",
+      "mikastLinks": [
+        "kmy88kexlouchr"
+      ],
+      "mikastFlag": "",
+      "mikastPart": "S2",
+      "mikastRole": "",
+      "mikastBilling": "",
+      "partManual": false,
+      "roleManual": false,
+      "billingManual": false,
+      "mikastShot": "C:\\MiKollection Sample\\Meadowlark Choirs 2026-27\\MiKast\\Meadowlark Choirs 2026-27\\headshots\\smcp10.jpg",
+      "mikastUnit": "in",
+      "measBase": {
+        "height": "5'8\"",
+        "chest": "42",
+        "waist": "38",
+        "inseam": "34"
+      },
+      "measPending": {},
+      "measFromMk": null
+    },
+    {
+      "id": "kmy88kfqynkuuy",
+      "first": "Leila",
+      "last": "Farnsworth",
+      "pronouns": "she/her",
+      "part": "A1",
+      "role": "",
+      "billing": "",
+      "crew": false,
+      "notes": "",
+      "active": true,
+      "ensembleIds": [],
+      "meas": {
+        "height": "5'2\"",
+        "chest": "32",
+        "waist": "36",
+        "inseam": "33"
+      },
+      "added": "2026-12-29T04:58:49.402Z",
+      "source": "mikast",
+      "mikastId": "smcp11",
+      "mikastProd": "smcrostermeadow",
+      "mikastLinks": [
+        "kmy88kexlouchr",
+        "kmy88khiibrr6v"
+      ],
+      "mikastFlag": "",
+      "mikastPart": "A1",
+      "mikastRole": "",
+      "mikastBilling": "",
+      "partManual": false,
+      "roleManual": false,
+      "billingManual": false,
+      "mikastShot": "C:\\MiKollection Sample\\Meadowlark Choirs 2026-27\\MiKast\\Meadowlark Choirs 2026-27\\headshots\\smcp11.jpg",
+      "mikastUnit": "in",
+      "measBase": {
+        "height": "5'2\"",
+        "chest": "32",
+        "waist": "36",
+        "inseam": "33"
+      },
+      "measPending": {},
+      "measFromMk": null
+    },
+    {
+      "id": "kmy88kfqyrvq2a",
+      "first": "Maren",
+      "last": "Dalgaard",
+      "pronouns": "she/her",
+      "part": "A1",
+      "role": "",
+      "billing": "",
+      "crew": false,
+      "notes": "",
+      "active": true,
+      "ensembleIds": [],
+      "meas": {
+        "height": "5'6\"",
+        "chest": "40",
+        "waist": "32",
+        "inseam": "31"
+      },
+      "added": "2026-12-29T04:58:49.402Z",
+      "source": "mikast",
+      "mikastId": "smcp12",
+      "mikastProd": "smcrostermeadow",
+      "mikastLinks": [
+        "kmy88kexlouchr"
+      ],
+      "mikastFlag": "",
+      "mikastPart": "A1",
+      "mikastRole": "",
+      "mikastBilling": "",
+      "partManual": false,
+      "roleManual": false,
+      "billingManual": false,
+      "mikastShot": "C:\\MiKollection Sample\\Meadowlark Choirs 2026-27\\MiKast\\Meadowlark Choirs 2026-27\\headshots\\smcp12.jpg",
+      "mikastUnit": "in",
+      "measBase": {
+        "height": "5'6\"",
+        "chest": "40",
+        "waist": "32",
+        "inseam": "31"
+      },
+      "measPending": {},
+      "measFromMk": null
+    },
+    {
+      "id": "kmy88kfqysg6vr",
+      "first": "Noemi",
+      "last": "Mbeki",
+      "pronouns": "she/her",
+      "part": "A1",
+      "role": "",
+      "billing": "",
+      "crew": false,
+      "notes": "",
+      "active": true,
+      "ensembleIds": [],
+      "meas": {
+        "height": "5'2\"",
+        "chest": "32",
+        "waist": "36",
+        "inseam": "31"
+      },
+      "added": "2026-12-29T04:58:49.402Z",
+      "source": "mikast",
+      "mikastId": "smcp13",
+      "mikastProd": "smcrostermeadow",
+      "mikastLinks": [
+        "kmy88kexlouchr",
+        "kmy88khiibrr6v"
+      ],
+      "mikastFlag": "",
+      "mikastPart": "A1",
+      "mikastRole": "",
+      "mikastBilling": "",
+      "partManual": false,
+      "roleManual": false,
+      "billingManual": false,
+      "mikastShot": "C:\\MiKollection Sample\\Meadowlark Choirs 2026-27\\MiKast\\Meadowlark Choirs 2026-27\\headshots\\smcp13.jpg",
+      "mikastUnit": "in",
+      "measBase": {
+        "height": "5'2\"",
+        "chest": "32",
+        "waist": "36",
+        "inseam": "31"
+      },
+      "measPending": {},
+      "measFromMk": null
+    },
+    {
+      "id": "kmy88kfqycxr7a",
+      "first": "Opal",
+      "last": "Castillo",
+      "pronouns": "they/them",
+      "part": "A1",
+      "role": "",
+      "billing": "",
+      "crew": false,
+      "notes": "",
+      "active": true,
+      "ensembleIds": [],
+      "meas": {
+        "height": "5'1\"",
+        "chest": "43",
+        "waist": "35",
+        "inseam": "34"
+      },
+      "added": "2026-12-29T04:58:49.402Z",
+      "source": "mikast",
+      "mikastId": "smcp14",
+      "mikastProd": "smcrostermeadow",
+      "mikastLinks": [
+        "kmy88kexlouchr"
+      ],
+      "mikastFlag": "",
+      "mikastPart": "A1",
+      "mikastRole": "",
+      "mikastBilling": "",
+      "partManual": false,
+      "roleManual": false,
+      "billingManual": false,
+      "mikastShot": "C:\\MiKollection Sample\\Meadowlark Choirs 2026-27\\MiKast\\Meadowlark Choirs 2026-27\\headshots\\smcp14.jpg",
+      "mikastUnit": "in",
+      "measBase": {
+        "height": "5'1\"",
+        "chest": "43",
+        "waist": "35",
+        "inseam": "34"
+      },
+      "measPending": {},
+      "measFromMk": null
+    },
+    {
+      "id": "kmy88kfqy5w7yr",
+      "first": "Paige",
+      "last": "Bellamy",
+      "pronouns": "she/her",
+      "part": "A1",
+      "role": "",
+      "billing": "",
+      "crew": false,
+      "notes": "",
+      "active": true,
+      "ensembleIds": [],
+      "meas": {
+        "height": "5'1\"",
+        "chest": "39",
+        "waist": "38",
+        "inseam": "29"
+      },
+      "added": "2026-12-29T04:58:49.402Z",
+      "source": "mikast",
+      "mikastId": "smcp15",
+      "mikastProd": "smcrostermeadow",
+      "mikastLinks": [
+        "kmy88kexlouchr",
+        "kmy88khiibrr6v"
+      ],
+      "mikastFlag": "",
+      "mikastPart": "A1",
+      "mikastRole": "",
+      "mikastBilling": "",
+      "partManual": false,
+      "roleManual": false,
+      "billingManual": false,
+      "mikastShot": "C:\\MiKollection Sample\\Meadowlark Choirs 2026-27\\MiKast\\Meadowlark Choirs 2026-27\\headshots\\smcp15.jpg",
+      "mikastUnit": "in",
+      "measBase": {
+        "height": "5'1\"",
+        "chest": "39",
+        "waist": "38",
+        "inseam": "29"
+      },
+      "measPending": {},
+      "measFromMk": null
+    },
+    {
+      "id": "kmy88kfqybfuwq",
+      "first": "Renata",
+      "last": "Northcott",
+      "pronouns": "she/her",
+      "part": "A2",
+      "role": "",
+      "billing": "",
+      "crew": false,
+      "notes": "",
+      "active": true,
+      "ensembleIds": [],
+      "meas": {
+        "height": "5'4\"",
+        "chest": "39",
+        "waist": "29",
+        "inseam": "33"
+      },
+      "added": "2026-12-29T04:58:49.402Z",
+      "source": "mikast",
+      "mikastId": "smcp16",
+      "mikastProd": "smcrostermeadow",
+      "mikastLinks": [
+        "kmy88kexlouchr"
+      ],
+      "mikastFlag": "",
+      "mikastPart": "A2",
+      "mikastRole": "",
+      "mikastBilling": "",
+      "partManual": false,
+      "roleManual": false,
+      "billingManual": false,
+      "mikastShot": "C:\\MiKollection Sample\\Meadowlark Choirs 2026-27\\MiKast\\Meadowlark Choirs 2026-27\\headshots\\smcp16.jpg",
+      "mikastUnit": "in",
+      "measBase": {
+        "height": "5'4\"",
+        "chest": "39",
+        "waist": "29",
+        "inseam": "33"
+      },
+      "measPending": {},
+      "measFromMk": null
+    },
+    {
+      "id": "kmy88kfqyvi3h8",
+      "first": "Selah",
+      "last": "Lindholm",
+      "pronouns": "she/her",
+      "part": "A2",
+      "role": "",
+      "billing": "",
+      "crew": false,
+      "notes": "",
+      "active": true,
+      "ensembleIds": [],
+      "meas": {
+        "height": "5'7\"",
+        "chest": "39",
+        "waist": "28",
+        "inseam": "31"
+      },
+      "added": "2026-12-29T04:58:49.402Z",
+      "source": "mikast",
+      "mikastId": "smcp17",
+      "mikastProd": "smcrostermeadow",
+      "mikastLinks": [
+        "kmy88kexlouchr",
+        "kmy88khiibrr6v"
+      ],
+      "mikastFlag": "",
+      "mikastPart": "A2",
+      "mikastRole": "",
+      "mikastBilling": "",
+      "partManual": false,
+      "roleManual": false,
+      "billingManual": false,
+      "mikastShot": "C:\\MiKollection Sample\\Meadowlark Choirs 2026-27\\MiKast\\Meadowlark Choirs 2026-27\\headshots\\smcp17.jpg",
+      "mikastUnit": "in",
+      "measBase": {
+        "height": "5'7\"",
+        "chest": "39",
+        "waist": "28",
+        "inseam": "31"
+      },
+      "measPending": {},
+      "measFromMk": null
+    },
+    {
+      "id": "kmy88kfqy9yfs2",
+      "first": "Tamsin",
+      "last": "Sandoval",
+      "pronouns": "she/her",
+      "part": "A2",
+      "role": "",
+      "billing": "",
+      "crew": false,
+      "notes": "",
+      "active": true,
+      "ensembleIds": [],
+      "meas": {
+        "height": "5'5\"",
+        "chest": "35",
+        "waist": "38",
+        "inseam": "31"
+      },
+      "added": "2026-12-29T04:58:49.402Z",
+      "source": "mikast",
+      "mikastId": "smcp18",
+      "mikastProd": "smcrostermeadow",
+      "mikastLinks": [
+        "kmy88kexlouchr"
+      ],
+      "mikastFlag": "",
+      "mikastPart": "A2",
+      "mikastRole": "",
+      "mikastBilling": "",
+      "partManual": false,
+      "roleManual": false,
+      "billingManual": false,
+      "mikastShot": "C:\\MiKollection Sample\\Meadowlark Choirs 2026-27\\MiKast\\Meadowlark Choirs 2026-27\\headshots\\smcp18.jpg",
+      "mikastUnit": "in",
+      "measBase": {
+        "height": "5'5\"",
+        "chest": "35",
+        "waist": "38",
+        "inseam": "31"
+      },
+      "measPending": {},
+      "measFromMk": null
+    },
+    {
+      "id": "kmy88kfqyx0jkr",
+      "first": "Una",
+      "last": "Ashworth",
+      "pronouns": "she/her",
+      "part": "A2",
+      "role": "",
+      "billing": "",
+      "crew": false,
+      "notes": "",
+      "active": true,
+      "ensembleIds": [],
+      "meas": {
+        "height": "5'3\"",
+        "chest": "41",
+        "waist": "36",
+        "inseam": "33"
+      },
+      "added": "2026-12-29T04:58:49.402Z",
+      "source": "mikast",
+      "mikastId": "smcp19",
+      "mikastProd": "smcrostermeadow",
+      "mikastLinks": [
+        "kmy88kexlouchr"
+      ],
+      "mikastFlag": "",
+      "mikastPart": "A2",
+      "mikastRole": "",
+      "mikastBilling": "",
+      "partManual": false,
+      "roleManual": false,
+      "billingManual": false,
+      "mikastShot": "C:\\MiKollection Sample\\Meadowlark Choirs 2026-27\\MiKast\\Meadowlark Choirs 2026-27\\headshots\\smcp19.jpg",
+      "mikastUnit": "in",
+      "measBase": {
+        "height": "5'3\"",
+        "chest": "41",
+        "waist": "36",
+        "inseam": "33"
+      },
+      "measPending": {},
+      "measFromMk": null
+    },
+    {
+      "id": "kmy88kfqy894ps",
+      "first": "Anders",
+      "last": "Hollis",
+      "pronouns": "he/him",
+      "part": "T1",
+      "role": "",
+      "billing": "",
+      "crew": false,
+      "notes": "",
+      "active": true,
+      "ensembleIds": [],
+      "meas": {
+        "height": "5'8\"",
+        "chest": "42",
+        "waist": "30",
+        "inseam": "29"
+      },
+      "added": "2026-12-29T04:58:49.402Z",
+      "source": "mikast",
+      "mikastId": "smcp20",
+      "mikastProd": "smcrostermeadow",
+      "mikastLinks": [
+        "kmy88kexlouchr",
+        "kmy88khiibrr6v"
+      ],
+      "mikastFlag": "",
+      "mikastPart": "T1",
+      "mikastRole": "",
+      "mikastBilling": "",
+      "partManual": false,
+      "roleManual": false,
+      "billingManual": false,
+      "mikastShot": "C:\\MiKollection Sample\\Meadowlark Choirs 2026-27\\MiKast\\Meadowlark Choirs 2026-27\\headshots\\smcp20.jpg",
+      "mikastUnit": "in",
+      "measBase": {
+        "height": "5'8\"",
+        "chest": "42",
+        "waist": "30",
+        "inseam": "29"
+      },
+      "measPending": {},
+      "measFromMk": null
+    },
+    {
+      "id": "kmy88kfqyaehc5",
+      "first": "Benedict",
+      "last": "Valencia",
+      "pronouns": "he/him",
+      "part": "T1",
+      "role": "",
+      "billing": "",
+      "crew": false,
+      "notes": "",
+      "active": true,
+      "ensembleIds": [],
+      "meas": {
+        "height": "5'10\""
+      },
+      "added": "2026-12-29T04:58:49.402Z",
+      "source": "mikast",
+      "mikastId": "smcp21",
+      "mikastProd": "smcrostermeadow",
+      "mikastLinks": [
+        "kmy88kexlouchr"
+      ],
+      "mikastFlag": "",
+      "mikastPart": "T1",
+      "mikastRole": "",
+      "mikastBilling": "",
+      "partManual": false,
+      "roleManual": false,
+      "billingManual": false,
+      "mikastShot": "C:\\MiKollection Sample\\Meadowlark Choirs 2026-27\\MiKast\\Meadowlark Choirs 2026-27\\headshots\\smcp21.jpg",
+      "mikastUnit": "in",
+      "measBase": {
+        "height": "5'10\""
+      },
+      "measPending": {},
+      "measFromMk": null
+    },
+    {
+      "id": "kmy88kfqy6j9y5",
+      "first": "Caleb",
+      "last": "Yamada",
+      "pronouns": "he/him",
+      "part": "T1",
+      "role": "",
+      "billing": "",
+      "crew": false,
+      "notes": "",
+      "active": true,
+      "ensembleIds": [],
+      "meas": {
+        "height": "5'9\"",
+        "chest": "38",
+        "waist": "34",
+        "inseam": "33"
+      },
+      "added": "2026-12-29T04:58:49.402Z",
+      "source": "mikast",
+      "mikastId": "smcp22",
+      "mikastProd": "smcrostermeadow",
+      "mikastLinks": [
+        "kmy88kexlouchr",
+        "kmy88khiibrr6v"
+      ],
+      "mikastFlag": "",
+      "mikastPart": "T1",
+      "mikastRole": "",
+      "mikastBilling": "",
+      "partManual": false,
+      "roleManual": false,
+      "billingManual": false,
+      "mikastShot": "C:\\MiKollection Sample\\Meadowlark Choirs 2026-27\\MiKast\\Meadowlark Choirs 2026-27\\headshots\\smcp22.jpg",
+      "mikastUnit": "in",
+      "measBase": {
+        "height": "5'9\"",
+        "chest": "38",
+        "waist": "34",
+        "inseam": "33"
+      },
+      "measPending": {},
+      "measFromMk": null
+    },
+    {
+      "id": "kmy88kfqypobgf",
+      "first": "Dario",
+      "last": "Fairbanks",
+      "pronouns": "he/him",
+      "part": "T1",
+      "role": "",
+      "billing": "",
+      "crew": false,
+      "notes": "",
+      "active": true,
+      "ensembleIds": [],
+      "meas": {
+        "height": "6'3\"",
+        "chest": "35",
+        "waist": "30",
+        "inseam": "31"
+      },
+      "added": "2026-12-29T04:58:49.402Z",
+      "source": "mikast",
+      "mikastId": "smcp23",
+      "mikastProd": "smcrostermeadow",
+      "mikastLinks": [
+        "kmy88kexlouchr"
+      ],
+      "mikastFlag": "",
+      "mikastPart": "T1",
+      "mikastRole": "",
+      "mikastBilling": "",
+      "partManual": false,
+      "roleManual": false,
+      "billingManual": false,
+      "mikastShot": "C:\\MiKollection Sample\\Meadowlark Choirs 2026-27\\MiKast\\Meadowlark Choirs 2026-27\\headshots\\smcp23.jpg",
+      "mikastUnit": "in",
+      "measBase": {
+        "height": "6'3\"",
+        "chest": "35",
+        "waist": "30",
+        "inseam": "31"
+      },
+      "measPending": {},
+      "measFromMk": null
+    },
+    {
+      "id": "kmy88kfqyrmewg",
+      "first": "Ezra",
+      "last": "Quintero",
+      "pronouns": "he/him",
+      "part": "T2",
+      "role": "",
+      "billing": "",
+      "crew": false,
+      "notes": "",
+      "active": true,
+      "ensembleIds": [],
+      "meas": {
+        "height": "5'10\"",
+        "chest": "34",
+        "waist": "27",
+        "inseam": "32"
+      },
+      "added": "2026-12-29T04:58:49.402Z",
+      "source": "mikast",
+      "mikastId": "smcp24",
+      "mikastProd": "smcrostermeadow",
+      "mikastLinks": [
+        "kmy88kexlouchr",
+        "kmy88khiibrr6v"
+      ],
+      "mikastFlag": "",
+      "mikastPart": "T2",
+      "mikastRole": "",
+      "mikastBilling": "",
+      "partManual": false,
+      "roleManual": false,
+      "billingManual": false,
+      "mikastShot": "C:\\MiKollection Sample\\Meadowlark Choirs 2026-27\\MiKast\\Meadowlark Choirs 2026-27\\headshots\\smcp24.jpg",
+      "mikastUnit": "in",
+      "measBase": {
+        "height": "5'10\"",
+        "chest": "34",
+        "waist": "27",
+        "inseam": "32"
+      },
+      "measPending": {},
+      "measFromMk": null
+    },
+    {
+      "id": "kmy88kfqynw7v0",
+      "first": "Finn",
+      "last": "Delacroix",
+      "pronouns": "he/him",
+      "part": "T2",
+      "role": "",
+      "billing": "",
+      "crew": false,
+      "notes": "",
+      "active": true,
+      "ensembleIds": [],
+      "meas": {
+        "height": "5'6\"",
+        "chest": "38",
+        "waist": "37",
+        "inseam": "33"
+      },
+      "added": "2026-12-29T04:58:49.402Z",
+      "source": "mikast",
+      "mikastId": "smcp25",
+      "mikastProd": "smcrostermeadow",
+      "mikastLinks": [
+        "kmy88kexlouchr"
+      ],
+      "mikastFlag": "",
+      "mikastPart": "T2",
+      "mikastRole": "",
+      "mikastBilling": "",
+      "partManual": false,
+      "roleManual": false,
+      "billingManual": false,
+      "mikastShot": "C:\\MiKollection Sample\\Meadowlark Choirs 2026-27\\MiKast\\Meadowlark Choirs 2026-27\\headshots\\smcp25.jpg",
+      "mikastUnit": "in",
+      "measBase": {
+        "height": "5'6\"",
+        "chest": "38",
+        "waist": "37",
+        "inseam": "33"
+      },
+      "measPending": {},
+      "measFromMk": null
+    },
+    {
+      "id": "kmy88kfqyaffpn",
+      "first": "Gideon",
+      "last": "Abernathy",
+      "pronouns": "he/him",
+      "part": "T2",
+      "role": "",
+      "billing": "",
+      "crew": false,
+      "notes": "",
+      "active": true,
+      "ensembleIds": [],
+      "meas": {
+        "height": "5'10\""
+      },
+      "added": "2026-12-29T04:58:49.402Z",
+      "source": "mikast",
+      "mikastId": "smcp26",
+      "mikastProd": "smcrostermeadow",
+      "mikastLinks": [
+        "kmy88kexlouchr",
+        "kmy88khiibrr6v"
+      ],
+      "mikastFlag": "",
+      "mikastPart": "T2",
+      "mikastRole": "",
+      "mikastBilling": "",
+      "partManual": false,
+      "roleManual": false,
+      "billingManual": false,
+      "mikastShot": "C:\\MiKollection Sample\\Meadowlark Choirs 2026-27\\MiKast\\Meadowlark Choirs 2026-27\\headshots\\smcp26.jpg",
+      "mikastUnit": "in",
+      "measBase": {
+        "height": "5'10\""
+      },
+      "measPending": {},
+      "measFromMk": null
+    },
+    {
+      "id": "kmy88kfqyn1dg9",
+      "first": "Hugo",
+      "last": "Gupta",
+      "pronouns": "he/him",
+      "part": "B1",
+      "role": "",
+      "billing": "",
+      "crew": false,
+      "notes": "",
+      "active": true,
+      "ensembleIds": [],
+      "meas": {
+        "height": "5'10\"",
+        "chest": "35",
+        "waist": "36",
+        "inseam": "30"
+      },
+      "added": "2026-12-29T04:58:49.402Z",
+      "source": "mikast",
+      "mikastId": "smcp27",
+      "mikastProd": "smcrostermeadow",
+      "mikastLinks": [
+        "kmy88kexlouchr",
+        "kmy88khiibrr6v"
+      ],
+      "mikastFlag": "",
+      "mikastPart": "B1",
+      "mikastRole": "",
+      "mikastBilling": "",
+      "partManual": false,
+      "roleManual": false,
+      "billingManual": false,
+      "mikastShot": "C:\\MiKollection Sample\\Meadowlark Choirs 2026-27\\MiKast\\Meadowlark Choirs 2026-27\\headshots\\smcp27.jpg",
+      "mikastUnit": "in",
+      "measBase": {
+        "height": "5'10\"",
+        "chest": "35",
+        "waist": "36",
+        "inseam": "30"
+      },
+      "measPending": {},
+      "measFromMk": null
+    },
+    {
+      "id": "kmy88kfqyg8711",
+      "first": "Isaac",
+      "last": "Grantham",
+      "pronouns": "he/him",
+      "part": "B1",
+      "role": "",
+      "billing": "",
+      "crew": false,
+      "notes": "",
+      "active": true,
+      "ensembleIds": [],
+      "meas": {
+        "height": "5'8\"",
+        "chest": "42",
+        "waist": "29",
+        "inseam": "30"
+      },
+      "added": "2026-12-29T04:58:49.402Z",
+      "source": "mikast",
+      "mikastId": "smcp28",
+      "mikastProd": "smcrostermeadow",
+      "mikastLinks": [
+        "kmy88kexlouchr"
+      ],
+      "mikastFlag": "",
+      "mikastPart": "B1",
+      "mikastRole": "",
+      "mikastBilling": "",
+      "partManual": false,
+      "roleManual": false,
+      "billingManual": false,
+      "mikastShot": "C:\\MiKollection Sample\\Meadowlark Choirs 2026-27\\MiKast\\Meadowlark Choirs 2026-27\\headshots\\smcp28.jpg",
+      "mikastUnit": "in",
+      "measBase": {
+        "height": "5'8\"",
+        "chest": "42",
+        "waist": "29",
+        "inseam": "30"
+      },
+      "measPending": {},
+      "measFromMk": null
+    },
+    {
+      "id": "kmy88kfqy47i2y",
+      "first": "Jasper",
+      "last": "Pemberton",
+      "pronouns": "he/him",
+      "part": "B1",
+      "role": "",
+      "billing": "",
+      "crew": false,
+      "notes": "",
+      "active": true,
+      "ensembleIds": [],
+      "meas": {
+        "height": "5'8\""
+      },
+      "added": "2026-12-29T04:58:49.402Z",
+      "source": "mikast",
+      "mikastId": "smcp29",
+      "mikastProd": "smcrostermeadow",
+      "mikastLinks": [
+        "kmy88kexlouchr",
+        "kmy88khiibrr6v"
+      ],
+      "mikastFlag": "",
+      "mikastPart": "B1",
+      "mikastRole": "",
+      "mikastBilling": "",
+      "partManual": false,
+      "roleManual": false,
+      "billingManual": false,
+      "mikastShot": "C:\\MiKollection Sample\\Meadowlark Choirs 2026-27\\MiKast\\Meadowlark Choirs 2026-27\\headshots\\smcp29.jpg",
+      "mikastUnit": "in",
+      "measBase": {
+        "height": "5'8\""
+      },
+      "measPending": {},
+      "measFromMk": null
+    },
+    {
+      "id": "kmy88kfqy5hy5n",
+      "first": "Kofi",
+      "last": "Jarvis",
+      "pronouns": "he/him",
+      "part": "B1",
+      "role": "",
+      "billing": "",
+      "crew": false,
+      "notes": "",
+      "active": true,
+      "ensembleIds": [],
+      "meas": {
+        "height": "5'7\"",
+        "chest": "34",
+        "waist": "36",
+        "inseam": "32"
+      },
+      "added": "2026-12-29T04:58:49.402Z",
+      "source": "mikast",
+      "mikastId": "smcp30",
+      "mikastProd": "smcrostermeadow",
+      "mikastLinks": [
+        "kmy88kexlouchr"
+      ],
+      "mikastFlag": "",
+      "mikastPart": "B1",
+      "mikastRole": "",
+      "mikastBilling": "",
+      "partManual": false,
+      "roleManual": false,
+      "billingManual": false,
+      "mikastShot": "C:\\MiKollection Sample\\Meadowlark Choirs 2026-27\\MiKast\\Meadowlark Choirs 2026-27\\headshots\\smcp30.jpg",
+      "mikastUnit": "in",
+      "measBase": {
+        "height": "5'7\"",
+        "chest": "34",
+        "waist": "36",
+        "inseam": "32"
+      },
+      "measPending": {},
+      "measFromMk": null
+    },
+    {
+      "id": "kmy88kfqypsfps",
+      "first": "Lorenzo",
+      "last": "Underhill",
+      "pronouns": "he/him",
+      "part": "B2",
+      "role": "",
+      "billing": "",
+      "crew": false,
+      "notes": "",
+      "active": true,
+      "ensembleIds": [],
+      "meas": {
+        "height": "5'10\"",
+        "chest": "43",
+        "waist": "30",
+        "inseam": "33"
+      },
+      "added": "2026-12-29T04:58:49.402Z",
+      "source": "mikast",
+      "mikastId": "smcp31",
+      "mikastProd": "smcrostermeadow",
+      "mikastLinks": [
+        "kmy88kexlouchr",
+        "kmy88khiibrr6v"
+      ],
+      "mikastFlag": "",
+      "mikastPart": "B2",
+      "mikastRole": "",
+      "mikastBilling": "",
+      "partManual": false,
+      "roleManual": false,
+      "billingManual": false,
+      "mikastShot": "C:\\MiKollection Sample\\Meadowlark Choirs 2026-27\\MiKast\\Meadowlark Choirs 2026-27\\headshots\\smcp31.jpg",
+      "mikastUnit": "in",
+      "measBase": {
+        "height": "5'10\"",
+        "chest": "43",
+        "waist": "30",
+        "inseam": "33"
+      },
+      "measPending": {},
+      "measFromMk": null
+    },
+    {
+      "id": "kmy88kfqy36let",
+      "first": "Magnus",
+      "last": "Hathaway",
+      "pronouns": "he/him",
+      "part": "B2",
+      "role": "",
+      "billing": "",
+      "crew": false,
+      "notes": "",
+      "active": true,
+      "ensembleIds": [],
+      "meas": {
+        "height": "5'9\"",
+        "chest": "38",
+        "waist": "33",
+        "inseam": "31"
+      },
+      "added": "2026-12-29T04:58:49.402Z",
+      "source": "mikast",
+      "mikastId": "smcp32",
+      "mikastProd": "smcrostermeadow",
+      "mikastLinks": [
+        "kmy88kexlouchr"
+      ],
+      "mikastFlag": "",
+      "mikastPart": "B2",
+      "mikastRole": "",
+      "mikastBilling": "",
+      "partManual": false,
+      "roleManual": false,
+      "billingManual": false,
+      "mikastShot": "C:\\MiKollection Sample\\Meadowlark Choirs 2026-27\\MiKast\\Meadowlark Choirs 2026-27\\headshots\\smcp32.jpg",
+      "mikastUnit": "in",
+      "measBase": {
+        "height": "5'9\"",
+        "chest": "38",
+        "waist": "33",
+        "inseam": "31"
+      },
+      "measPending": {},
+      "measFromMk": null
+    },
+    {
+      "id": "kmy88kfqy6dngj",
+      "first": "Nikhil",
+      "last": "Brightwell",
+      "pronouns": "he/him",
+      "part": "B2",
+      "role": "",
+      "billing": "",
+      "crew": false,
+      "notes": "",
+      "active": true,
+      "ensembleIds": [],
+      "meas": {
+        "height": "6'0\"",
+        "chest": "42",
+        "waist": "30",
+        "inseam": "33"
+      },
+      "added": "2026-12-29T04:58:49.402Z",
+      "source": "mikast",
+      "mikastId": "smcp33",
+      "mikastProd": "smcrostermeadow",
+      "mikastLinks": [
+        "kmy88kexlouchr",
+        "kmy88khiibrr6v"
+      ],
+      "mikastFlag": "",
+      "mikastPart": "B2",
+      "mikastRole": "",
+      "mikastBilling": "",
+      "partManual": false,
+      "roleManual": false,
+      "billingManual": false,
+      "mikastShot": "C:\\MiKollection Sample\\Meadowlark Choirs 2026-27\\MiKast\\Meadowlark Choirs 2026-27\\headshots\\smcp33.jpg",
+      "mikastUnit": "in",
+      "measBase": {
+        "height": "6'0\"",
+        "chest": "42",
+        "waist": "30",
+        "inseam": "33"
+      },
+      "measPending": {},
+      "measFromMk": null
+    },
+    {
+      "id": "kmy88kfqyl4lyo",
+      "first": "Otis",
+      "last": "Kettering",
+      "pronouns": "he/him",
+      "part": "B2",
+      "role": "",
+      "billing": "",
+      "crew": false,
+      "notes": "",
+      "active": true,
+      "ensembleIds": [],
+      "meas": {
+        "height": "5'6\"",
+        "chest": "41",
+        "waist": "30",
+        "inseam": "28"
+      },
+      "added": "2026-12-29T04:58:49.402Z",
+      "source": "mikast",
+      "mikastId": "smcp34",
+      "mikastProd": "smcrostermeadow",
+      "mikastLinks": [
+        "kmy88kexlouchr"
+      ],
+      "mikastFlag": "",
+      "mikastPart": "B2",
+      "mikastRole": "",
+      "mikastBilling": "",
+      "partManual": false,
+      "roleManual": false,
+      "billingManual": false,
+      "mikastShot": "C:\\MiKollection Sample\\Meadowlark Choirs 2026-27\\MiKast\\Meadowlark Choirs 2026-27\\headshots\\smcp34.jpg",
+      "mikastUnit": "in",
+      "measBase": {
+        "height": "5'6\"",
+        "chest": "41",
+        "waist": "30",
+        "inseam": "28"
+      },
+      "measPending": {},
+      "measFromMk": null
+    }
+  ],
+  "wearTypes": [
+    "Robe",
+    "Stole",
+    "Concert dress",
+    "Tux jacket",
+    "Tux pants",
+    "Vest",
+    "Bow tie",
+    "Cummerbund",
+    "Shirt",
+    "Other"
+  ],
+  "wear": [
+    {
+      "id": "smcwR4-1",
+      "type": "Robe",
+      "number": "1",
+      "size": "Small",
+      "length": "",
+      "desc": "Black, gold stole",
+      "condition": "Good",
+      "kitId": null,
+      "notes": "",
+      "added": "2026-08-20T12:00:00.000Z",
+      "assign": {
+        "personId": "kmy88kfqyaffpn",
+        "date": "2026-09-08",
+        "by": "",
+        "note": ""
+      },
+      "out": {
+        "personId": "kmy88kfqyaffpn",
+        "date": "2026-10-20",
+        "by": "",
+        "note": ""
+      },
+      "log": [],
+      "photo": null
+    },
+    {
+      "id": "smcwR4-2",
+      "type": "Robe",
+      "number": "2",
+      "size": "Medium",
+      "length": "",
+      "desc": "Black, gold stole",
+      "condition": "Good",
+      "kitId": null,
+      "notes": "",
+      "added": "2026-08-20T12:00:00.000Z",
+      "assign": {
+        "personId": "kmy88kfqyx0jkr",
+        "date": "2026-09-08",
+        "by": "",
+        "note": ""
+      },
+      "out": {
+        "personId": "kmy88kfqyx0jkr",
+        "date": "2026-10-20",
+        "by": "",
+        "note": ""
+      },
+      "log": [],
+      "photo": null
+    },
+    {
+      "id": "smcwR4-3",
+      "type": "Robe",
+      "number": "3",
+      "size": "Large",
+      "length": "",
+      "desc": "Black, gold stole",
+      "condition": "Good",
+      "kitId": null,
+      "notes": "",
+      "added": "2026-08-20T12:00:00.000Z",
+      "assign": {
+        "personId": "kmy88kfqy5w7yr",
+        "date": "2026-09-08",
+        "by": "",
+        "note": ""
+      },
+      "out": {
+        "personId": "kmy88kfqy5w7yr",
+        "date": "2026-10-20",
+        "by": "",
+        "note": ""
+      },
+      "log": [],
+      "photo": null
+    },
+    {
+      "id": "smcwR4-4",
+      "type": "Robe",
+      "number": "4",
+      "size": "X-Large",
+      "length": "",
+      "desc": "Black, gold stole",
+      "condition": "Good",
+      "kitId": null,
+      "notes": "",
+      "added": "2026-08-20T12:00:00.000Z",
+      "assign": {
+        "personId": "kmy88kfqy6dngj",
+        "date": "2026-09-08",
+        "by": "",
+        "note": ""
+      },
+      "out": {
+        "personId": "kmy88kfqy6dngj",
+        "date": "2026-10-20",
+        "by": "",
+        "note": ""
+      },
+      "log": [],
+      "photo": null
+    },
+    {
+      "id": "smcwR4-5",
+      "type": "Robe",
+      "number": "5",
+      "size": "Small",
+      "length": "",
+      "desc": "Black, gold stole",
+      "condition": "Good",
+      "kitId": null,
+      "notes": "",
+      "added": "2026-08-20T12:00:00.000Z",
+      "assign": {
+        "personId": "kmy88kfqycxr7a",
+        "date": "2026-09-08",
+        "by": "",
+        "note": ""
+      },
+      "out": {
+        "personId": "kmy88kfqycxr7a",
+        "date": "2026-10-20",
+        "by": "",
+        "note": ""
+      },
+      "log": [],
+      "photo": null
+    },
+    {
+      "id": "smcwR4-6",
+      "type": "Robe",
+      "number": "6",
+      "size": "Medium",
+      "length": "",
+      "desc": "Black, gold stole",
+      "condition": "Good",
+      "kitId": null,
+      "notes": "",
+      "added": "2026-08-20T12:00:00.000Z",
+      "assign": {
+        "personId": "kmy88kfqyko1xm",
+        "date": "2026-09-08",
+        "by": "",
+        "note": ""
+      },
+      "out": {
+        "personId": "kmy88kfqyko1xm",
+        "date": "2026-10-20",
+        "by": "",
+        "note": ""
+      },
+      "log": [],
+      "photo": null
+    },
+    {
+      "id": "smcwR4-7",
+      "type": "Robe",
+      "number": "7",
+      "size": "Large",
+      "length": "",
+      "desc": "Black, gold stole",
+      "condition": "Good",
+      "kitId": null,
+      "notes": "",
+      "added": "2026-08-20T12:00:00.000Z",
+      "assign": {
+        "personId": "kmy88kfqyrvq2a",
+        "date": "2026-09-08",
+        "by": "",
+        "note": ""
+      },
+      "out": {
+        "personId": "kmy88kfqyrvq2a",
+        "date": "2026-10-20",
+        "by": "",
+        "note": ""
+      },
+      "log": [],
+      "photo": null
+    },
+    {
+      "id": "smcwR4-8",
+      "type": "Robe",
+      "number": "8",
+      "size": "X-Large",
+      "length": "",
+      "desc": "Black, gold stole",
+      "condition": "Good",
+      "kitId": null,
+      "notes": "",
+      "added": "2026-08-20T12:00:00.000Z",
+      "assign": {
+        "personId": "kmy88kfqynw7v0",
+        "date": "2026-09-08",
+        "by": "",
+        "note": ""
+      },
+      "out": {
+        "personId": "kmy88kfqynw7v0",
+        "date": "2026-10-20",
+        "by": "",
+        "note": ""
+      },
+      "log": [],
+      "photo": null
+    },
+    {
+      "id": "smcwR4-9",
+      "type": "Robe",
+      "number": "9",
+      "size": "Small",
+      "length": "",
+      "desc": "Black, gold stole",
+      "condition": "Good",
+      "kitId": null,
+      "notes": "",
+      "added": "2026-08-20T12:00:00.000Z",
+      "assign": {
+        "personId": "kmy88kfqy2uqwf",
+        "date": "2026-09-08",
+        "by": "",
+        "note": ""
+      },
+      "out": {
+        "personId": "kmy88kfqy2uqwf",
+        "date": "2026-10-20",
+        "by": "",
+        "note": ""
+      },
+      "log": [],
+      "photo": null
+    },
+    {
+      "id": "smcwR4-10",
+      "type": "Robe",
+      "number": "10",
+      "size": "Medium",
+      "length": "",
+      "desc": "Black, gold stole",
+      "condition": "Good",
+      "kitId": null,
+      "notes": "",
+      "added": "2026-08-20T12:00:00.000Z",
+      "assign": {
+        "personId": "kmy88kfqyra0n6",
+        "date": "2026-09-08",
+        "by": "",
+        "note": ""
+      },
+      "out": {
+        "personId": "kmy88kfqyra0n6",
+        "date": "2026-10-20",
+        "by": "",
+        "note": ""
+      },
+      "log": [],
+      "photo": null
+    },
+    {
+      "id": "smcwR4-11",
+      "type": "Robe",
+      "number": "11",
+      "size": "Large",
+      "length": "",
+      "desc": "Black, gold stole",
+      "condition": "Fair",
+      "kitId": null,
+      "notes": "",
+      "added": "2026-08-20T12:00:00.000Z",
+      "assign": {
+        "personId": "kmy88kfqypobgf",
+        "date": "2026-09-08",
+        "by": "",
+        "note": ""
+      },
+      "out": {
+        "personId": "kmy88kfqypobgf",
+        "date": "2026-10-20",
+        "by": "",
+        "note": ""
+      },
+      "log": [],
+      "photo": null
+    },
+    {
+      "id": "smcwR4-12",
+      "type": "Robe",
+      "number": "12",
+      "size": "X-Large",
+      "length": "",
+      "desc": "Black, gold stole",
+      "condition": "Good",
+      "kitId": null,
+      "notes": "",
+      "added": "2026-08-20T12:00:00.000Z",
+      "assign": {
+        "personId": "kmy88kfqynkuuy",
+        "date": "2026-09-08",
+        "by": "",
+        "note": ""
+      },
+      "out": {
+        "personId": "kmy88kfqynkuuy",
+        "date": "2026-10-20",
+        "by": "",
+        "note": ""
+      },
+      "log": [],
+      "photo": null
+    },
+    {
+      "id": "smcwR4-13",
+      "type": "Robe",
+      "number": "13",
+      "size": "Small",
+      "length": "",
+      "desc": "Black, gold stole",
+      "condition": "Good",
+      "kitId": null,
+      "notes": "",
+      "added": "2026-08-20T12:00:00.000Z",
+      "assign": {
+        "personId": "kmy88kfqyg8711",
+        "date": "2026-09-08",
+        "by": "",
+        "note": ""
+      },
+      "out": {
+        "personId": "kmy88kfqyg8711",
+        "date": "2026-10-20",
+        "by": "",
+        "note": ""
+      },
+      "log": [],
+      "photo": null
+    },
+    {
+      "id": "smcwR4-14",
+      "type": "Robe",
+      "number": "14",
+      "size": "Medium",
+      "length": "",
+      "desc": "Black, gold stole",
+      "condition": "Good",
+      "kitId": null,
+      "notes": "",
+      "added": "2026-08-20T12:00:00.000Z",
+      "assign": {
+        "personId": "kmy88kfqyn1dg9",
+        "date": "2026-09-08",
+        "by": "",
+        "note": ""
+      },
+      "out": {
+        "personId": "kmy88kfqyn1dg9",
+        "date": "2026-10-20",
+        "by": "",
+        "note": ""
+      },
+      "log": [],
+      "photo": null
+    },
+    {
+      "id": "smcwR4-15",
+      "type": "Robe",
+      "number": "15",
+      "size": "Large",
+      "length": "",
+      "desc": "Black, gold stole",
+      "condition": "Good",
+      "kitId": null,
+      "notes": "",
+      "added": "2026-08-20T12:00:00.000Z",
+      "assign": {
+        "personId": "kmy88kfqy36let",
+        "date": "2026-09-08",
+        "by": "",
+        "note": ""
+      },
+      "out": {
+        "personId": "kmy88kfqy36let",
+        "date": "2026-10-20",
+        "by": "",
+        "note": ""
+      },
+      "log": [],
+      "photo": null
+    },
+    {
+      "id": "smcwR4-16",
+      "type": "Robe",
+      "number": "16",
+      "size": "X-Large",
+      "length": "",
+      "desc": "Black, gold stole",
+      "condition": "Good",
+      "kitId": null,
+      "notes": "",
+      "added": "2026-08-20T12:00:00.000Z",
+      "assign": {
+        "personId": "kmy88kfqy894ps",
+        "date": "2026-09-08",
+        "by": "",
+        "note": ""
+      },
+      "out": {
+        "personId": "kmy88kfqy894ps",
+        "date": "2026-10-20",
+        "by": "",
+        "note": ""
+      },
+      "log": [],
+      "photo": null
+    },
+    {
+      "id": "smcwR4-17",
+      "type": "Robe",
+      "number": "17",
+      "size": "Small",
+      "length": "",
+      "desc": "Black, gold stole",
+      "condition": "Good",
+      "kitId": null,
+      "notes": "",
+      "added": "2026-08-20T12:00:00.000Z",
+      "assign": {
+        "personId": "kmy88kfqyhiz96",
+        "date": "2026-09-08",
+        "by": "",
+        "note": ""
+      },
+      "out": {
+        "personId": "kmy88kfqyhiz96",
+        "date": "2026-10-20",
+        "by": "",
+        "note": ""
+      },
+      "log": [],
+      "photo": null
+    },
+    {
+      "id": "smcwR4-18",
+      "type": "Robe",
+      "number": "18",
+      "size": "Medium",
+      "length": "",
+      "desc": "Black, gold stole",
+      "condition": "Good",
+      "kitId": null,
+      "notes": "",
+      "added": "2026-08-20T12:00:00.000Z",
+      "assign": {
+        "personId": "kmy88kfqywk1yl",
+        "date": "2026-09-08",
+        "by": "",
+        "note": ""
+      },
+      "out": {
+        "personId": "kmy88kfqywk1yl",
+        "date": "2026-10-20",
+        "by": "",
+        "note": ""
+      },
+      "log": [],
+      "photo": null
+    },
+    {
+      "id": "smcwR4-19",
+      "type": "Robe",
+      "number": "19",
+      "size": "Large",
+      "length": "",
+      "desc": "Black, gold stole",
+      "condition": "Good",
+      "kitId": null,
+      "notes": "",
+      "added": "2026-08-20T12:00:00.000Z",
+      "assign": {
+        "personId": "kmy88kfqy5hy5n",
+        "date": "2026-09-08",
+        "by": "",
+        "note": ""
+      },
+      "out": {
+        "personId": "kmy88kfqy5hy5n",
+        "date": "2026-10-20",
+        "by": "",
+        "note": ""
+      },
+      "log": [],
+      "photo": null
+    },
+    {
+      "id": "smcwR4-20",
+      "type": "Robe",
+      "number": "20",
+      "size": "X-Large",
+      "length": "",
+      "desc": "Black, gold stole",
+      "condition": "Good",
+      "kitId": null,
+      "notes": "",
+      "added": "2026-08-20T12:00:00.000Z",
+      "assign": {
+        "personId": "kmy88kfqyl4lyo",
+        "date": "2026-09-08",
+        "by": "",
+        "note": ""
+      },
+      "out": {
+        "personId": "kmy88kfqyl4lyo",
+        "date": "2026-10-20",
+        "by": "",
+        "note": ""
+      },
+      "log": [],
+      "photo": null
+    },
+    {
+      "id": "smcwR4-21",
+      "type": "Robe",
+      "number": "21",
+      "size": "Small",
+      "length": "",
+      "desc": "Black, gold stole",
+      "condition": "Good",
+      "kitId": null,
+      "notes": "",
+      "added": "2026-08-20T12:00:00.000Z",
+      "assign": {
+        "personId": "kmy88kfqyvi3h8",
+        "date": "2026-09-08",
+        "by": "",
+        "note": ""
+      },
+      "out": {
+        "personId": "kmy88kfqyvi3h8",
+        "date": "2026-10-20",
+        "by": "",
+        "note": ""
+      },
+      "log": [],
+      "photo": null
+    },
+    {
+      "id": "smcwR4-22",
+      "type": "Robe",
+      "number": "22",
+      "size": "Medium",
+      "length": "",
+      "desc": "Black, gold stole",
+      "condition": "Fair",
+      "kitId": null,
+      "notes": "",
+      "added": "2026-08-20T12:00:00.000Z",
+      "assign": {
+        "personId": "kmy88kfqysg6vr",
+        "date": "2026-09-08",
+        "by": "",
+        "note": ""
+      },
+      "out": {
+        "personId": "kmy88kfqysg6vr",
+        "date": "2026-10-20",
+        "by": "",
+        "note": ""
+      },
+      "log": [],
+      "photo": null
+    },
+    {
+      "id": "smcwR4-23",
+      "type": "Robe",
+      "number": "23",
+      "size": "Large",
+      "length": "",
+      "desc": "Black, gold stole",
+      "condition": "Good",
+      "kitId": null,
+      "notes": "",
+      "added": "2026-08-20T12:00:00.000Z",
+      "assign": {
+        "personId": "kmy88kfqybfuwq",
+        "date": "2026-09-08",
+        "by": "",
+        "note": ""
+      },
+      "out": {
+        "personId": "kmy88kfqybfuwq",
+        "date": "2026-10-20",
+        "by": "",
+        "note": ""
+      },
+      "log": [],
+      "photo": null
+    },
+    {
+      "id": "smcwR4-24",
+      "type": "Robe",
+      "number": "24",
+      "size": "X-Large",
+      "length": "",
+      "desc": "Black, gold stole",
+      "condition": "Good",
+      "kitId": null,
+      "notes": "",
+      "added": "2026-08-20T12:00:00.000Z",
+      "assign": {
+        "personId": "kmy88kfqym8fnx",
+        "date": "2026-09-08",
+        "by": "",
+        "note": ""
+      },
+      "out": {
+        "personId": "kmy88kfqym8fnx",
+        "date": "2026-10-20",
+        "by": "",
+        "note": ""
+      },
+      "log": [],
+      "photo": null
+    },
+    {
+      "id": "smcwR4-25",
+      "type": "Robe",
+      "number": "25",
+      "size": "Small",
+      "length": "",
+      "desc": "Black, gold stole",
+      "condition": "Good",
+      "kitId": null,
+      "notes": "",
+      "added": "2026-08-20T12:00:00.000Z",
+      "assign": {
+        "personId": "kmy88kfqy47i2y",
+        "date": "2026-09-08",
+        "by": "",
+        "note": ""
+      },
+      "out": {
+        "personId": "kmy88kfqy47i2y",
+        "date": "2026-10-20",
+        "by": "",
+        "note": ""
+      },
+      "log": [],
+      "photo": null
+    },
+    {
+      "id": "smcwR4-26",
+      "type": "Robe",
+      "number": "26",
+      "size": "Medium",
+      "length": "",
+      "desc": "Black, gold stole",
+      "condition": "Good",
+      "kitId": null,
+      "notes": "",
+      "added": "2026-08-20T12:00:00.000Z",
+      "assign": {
+        "personId": "kmy88kfqyrmewg",
+        "date": "2026-09-08",
+        "by": "",
+        "note": ""
+      },
+      "out": {
+        "personId": "kmy88kfqyrmewg",
+        "date": "2026-10-20",
+        "by": "",
+        "note": ""
+      },
+      "log": [],
+      "photo": null
+    },
+    {
+      "id": "smcwR4-27",
+      "type": "Robe",
+      "number": "27",
+      "size": "Large",
+      "length": "",
+      "desc": "Black, gold stole",
+      "condition": "Good",
+      "kitId": null,
+      "notes": "",
+      "added": "2026-08-20T12:00:00.000Z",
+      "assign": {
+        "personId": "kmy88kfqyl6qke",
+        "date": "2026-09-08",
+        "by": "",
+        "note": ""
+      },
+      "out": {
+        "personId": "kmy88kfqyl6qke",
+        "date": "2026-10-20",
+        "by": "",
+        "note": ""
+      },
+      "log": [],
+      "photo": null
+    },
+    {
+      "id": "smcwR4-28",
+      "type": "Robe",
+      "number": "28",
+      "size": "X-Large",
+      "length": "",
+      "desc": "Black, gold stole",
+      "condition": "Good",
+      "kitId": null,
+      "notes": "",
+      "added": "2026-08-20T12:00:00.000Z",
+      "assign": {
+        "personId": "kmy88kfqy9yfs2",
+        "date": "2026-09-08",
+        "by": "",
+        "note": ""
+      },
+      "out": {
+        "personId": "kmy88kfqy9yfs2",
+        "date": "2026-10-20",
+        "by": "",
+        "note": ""
+      },
+      "log": [],
+      "photo": null
+    },
+    {
+      "id": "smcwR4-29",
+      "type": "Robe",
+      "number": "29",
+      "size": "Small",
+      "length": "",
+      "desc": "Black, gold stole",
+      "condition": "Good",
+      "kitId": null,
+      "notes": "",
+      "added": "2026-08-20T12:00:00.000Z",
+      "assign": {
+        "personId": "kmy88kfqxkjx44",
+        "date": "2026-09-08",
+        "by": "",
+        "note": ""
+      },
+      "out": {
+        "personId": "kmy88kfqxkjx44",
+        "date": "2026-10-20",
+        "by": "",
+        "note": ""
+      },
+      "log": [],
+      "photo": null
+    },
+    {
+      "id": "smcwR4-30",
+      "type": "Robe",
+      "number": "30",
+      "size": "Medium",
+      "length": "",
+      "desc": "Black, gold stole",
+      "condition": "Good",
+      "kitId": null,
+      "notes": "",
+      "added": "2026-08-20T12:00:00.000Z",
+      "assign": {
+        "personId": "kmy88kfqypsfps",
+        "date": "2026-09-08",
+        "by": "",
+        "note": ""
+      },
+      "out": {
+        "personId": "kmy88kfqypsfps",
+        "date": "2026-10-20",
+        "by": "",
+        "note": ""
+      },
+      "log": [],
+      "photo": null
+    },
+    {
+      "id": "smcwR4-31",
+      "type": "Robe",
+      "number": "31",
+      "size": "Large",
+      "length": "",
+      "desc": "Black, gold stole",
+      "condition": "Good",
+      "kitId": null,
+      "notes": "",
+      "added": "2026-08-20T12:00:00.000Z",
+      "assign": {
+        "personId": "kmy88kfqyaehc5",
+        "date": "2026-09-08",
+        "by": "",
+        "note": ""
+      },
+      "out": null,
+      "log": [],
+      "photo": null
+    },
+    {
+      "id": "smcwR4-32",
+      "type": "Robe",
+      "number": "32",
+      "size": "X-Large",
+      "length": "",
+      "desc": "Black, gold stole",
+      "condition": "Good",
+      "kitId": null,
+      "notes": "",
+      "added": "2026-08-20T12:00:00.000Z",
+      "assign": {
+        "personId": "kmy88kfqyf387r",
+        "date": "2026-09-08",
+        "by": "",
+        "note": ""
+      },
+      "out": null,
+      "log": [],
+      "photo": null
+    },
+    {
+      "id": "smcwR4-33",
+      "type": "Robe",
+      "number": "33",
+      "size": "Small",
+      "length": "",
+      "desc": "Black, gold stole",
+      "condition": "Fair",
+      "kitId": null,
+      "notes": "",
+      "added": "2026-08-20T12:00:00.000Z",
+      "assign": {
+        "personId": "kmy88kfqy6j9y5",
+        "date": "2026-09-08",
+        "by": "",
+        "note": ""
+      },
+      "out": null,
+      "log": [],
+      "photo": null
+    },
+    {
+      "id": "smcwR4-34",
+      "type": "Robe",
+      "number": "34",
+      "size": "Medium",
+      "length": "",
+      "desc": "Black, gold stole",
+      "condition": "Good",
+      "kitId": null,
+      "notes": "",
+      "added": "2026-08-20T12:00:00.000Z",
+      "assign": {
+        "personId": "kmy88kfqyavxwp",
+        "date": "2026-09-08",
+        "by": "",
+        "note": ""
+      },
+      "out": null,
+      "log": [],
+      "photo": null
+    },
+    {
+      "id": "smcwR4-35",
+      "type": "Robe",
+      "number": "35",
+      "size": "Medium",
+      "length": "",
+      "desc": "Black, gold stole",
+      "condition": "Good",
+      "kitId": null,
+      "notes": "",
+      "added": "2026-08-20T12:00:00.000Z",
+      "assign": null,
+      "out": null,
+      "log": [],
+      "photo": null
+    },
+    {
+      "id": "smcwR4-36",
+      "type": "Robe",
+      "number": "36",
+      "size": "Medium",
+      "length": "",
+      "desc": "Black, gold stole",
+      "condition": "Good",
+      "kitId": null,
+      "notes": "",
+      "added": "2026-08-20T12:00:00.000Z",
+      "assign": null,
+      "out": null,
+      "log": [],
+      "photo": null
+    },
+    {
+      "id": "smcwR4-37",
+      "type": "Robe",
+      "number": "37",
+      "size": "Medium",
+      "length": "",
+      "desc": "Black, gold stole",
+      "condition": "Good",
+      "kitId": null,
+      "notes": "",
+      "added": "2026-08-20T12:00:00.000Z",
+      "assign": null,
+      "out": null,
+      "log": [],
+      "photo": null
+    },
+    {
+      "id": "smcwR4-38",
+      "type": "Robe",
+      "number": "38",
+      "size": "Medium",
+      "length": "",
+      "desc": "Black, gold stole",
+      "condition": "Good",
+      "kitId": null,
+      "notes": "",
+      "added": "2026-08-20T12:00:00.000Z",
+      "assign": null,
+      "out": null,
+      "log": [],
+      "photo": null
+    },
+    {
+      "id": "smcwR4-39",
+      "type": "Robe",
+      "number": "39",
+      "size": "Medium",
+      "length": "",
+      "desc": "Black, gold stole",
+      "condition": "Good",
+      "kitId": null,
+      "notes": "",
+      "added": "2026-08-20T12:00:00.000Z",
+      "assign": null,
+      "out": null,
+      "log": [],
+      "photo": null
+    },
+    {
+      "id": "smcwR4-40",
+      "type": "Robe",
+      "number": "40",
+      "size": "Medium",
+      "length": "",
+      "desc": "Black, gold stole",
+      "condition": "Good",
+      "kitId": null,
+      "notes": "",
+      "added": "2026-08-20T12:00:00.000Z",
+      "assign": null,
+      "out": null,
+      "log": [],
+      "photo": null
+    },
+    {
+      "id": "smcwC13-1",
+      "type": "Concert dress",
+      "number": "1",
+      "size": "6",
+      "length": "",
+      "desc": "Long, burgundy",
+      "condition": "Good",
+      "kitId": null,
+      "notes": "",
+      "added": "2026-08-20T12:00:00.000Z",
+      "assign": {
+        "personId": "kmy88kfqxkjx44",
+        "date": "2026-09-08",
+        "by": "",
+        "note": ""
+      },
+      "out": null,
+      "log": [],
+      "photo": null
+    },
+    {
+      "id": "smcwC13-2",
+      "type": "Concert dress",
+      "number": "2",
+      "size": "8",
+      "length": "",
+      "desc": "Long, burgundy",
+      "condition": "Good",
+      "kitId": null,
+      "notes": "",
+      "added": "2026-08-20T12:00:00.000Z",
+      "assign": {
+        "personId": "kmy88kfqyf387r",
+        "date": "2026-09-08",
+        "by": "",
+        "note": ""
+      },
+      "out": null,
+      "log": [],
+      "photo": null
+    },
+    {
+      "id": "smcwC13-3",
+      "type": "Concert dress",
+      "number": "3",
+      "size": "10",
+      "length": "",
+      "desc": "Long, burgundy",
+      "condition": "Good",
+      "kitId": null,
+      "notes": "",
+      "added": "2026-08-20T12:00:00.000Z",
+      "assign": {
+        "personId": "kmy88kfqyra0n6",
+        "date": "2026-09-08",
+        "by": "",
+        "note": ""
+      },
+      "out": null,
+      "log": [],
+      "photo": null
+    },
+    {
+      "id": "smcwC13-4",
+      "type": "Concert dress",
+      "number": "4",
+      "size": "12",
+      "length": "",
+      "desc": "Long, burgundy",
+      "condition": "Good",
+      "kitId": null,
+      "notes": "",
+      "added": "2026-08-20T12:00:00.000Z",
+      "assign": {
+        "personId": "kmy88kfqy2uqwf",
+        "date": "2026-09-08",
+        "by": "",
+        "note": ""
+      },
+      "out": null,
+      "log": [],
+      "photo": null
+    },
+    {
+      "id": "smcwC13-5",
+      "type": "Concert dress",
+      "number": "5",
+      "size": "14",
+      "length": "",
+      "desc": "Long, burgundy",
+      "condition": "Good",
+      "kitId": null,
+      "notes": "",
+      "added": "2026-08-20T12:00:00.000Z",
+      "assign": {
+        "personId": "kmy88kfqynkuuy",
+        "date": "2026-09-08",
+        "by": "",
+        "note": ""
+      },
+      "out": null,
+      "log": [],
+      "photo": null
+    },
+    {
+      "id": "smcwC13-6",
+      "type": "Concert dress",
+      "number": "6",
+      "size": "4",
+      "length": "",
+      "desc": "Long, burgundy",
+      "condition": "Good",
+      "kitId": null,
+      "notes": "",
+      "added": "2026-08-20T12:00:00.000Z",
+      "assign": {
+        "personId": "kmy88kfqysg6vr",
+        "date": "2026-09-08",
+        "by": "",
+        "note": ""
+      },
+      "out": null,
+      "log": [],
+      "photo": null
+    },
+    {
+      "id": "smcwC13-7",
+      "type": "Concert dress",
+      "number": "7",
+      "size": "6",
+      "length": "",
+      "desc": "Long, burgundy",
+      "condition": "Good",
+      "kitId": null,
+      "notes": "",
+      "added": "2026-08-20T12:00:00.000Z",
+      "assign": {
+        "personId": "kmy88kfqy5w7yr",
+        "date": "2026-09-08",
+        "by": "",
+        "note": ""
+      },
+      "out": null,
+      "log": [],
+      "photo": null
+    },
+    {
+      "id": "smcwC13-8",
+      "type": "Concert dress",
+      "number": "8",
+      "size": "8",
+      "length": "",
+      "desc": "Long, burgundy",
+      "condition": "Good",
+      "kitId": null,
+      "notes": "",
+      "added": "2026-08-20T12:00:00.000Z",
+      "assign": {
+        "personId": "kmy88kfqyvi3h8",
+        "date": "2026-09-08",
+        "by": "",
+        "note": ""
+      },
+      "out": null,
+      "log": [],
+      "photo": null
+    },
+    {
+      "id": "smcwT10-1",
+      "type": "Tux jacket",
+      "number": "1",
+      "size": "38R",
+      "length": "",
+      "desc": "Black, shawl lapel",
+      "condition": "Good",
+      "kitId": null,
+      "notes": "",
+      "added": "2026-08-20T12:00:00.000Z",
+      "assign": {
+        "personId": "kmy88kfqy894ps",
+        "date": "2026-09-08",
+        "by": "",
+        "note": ""
+      },
+      "out": null,
+      "log": [],
+      "photo": null
+    },
+    {
+      "id": "smcwT10-2",
+      "type": "Tux jacket",
+      "number": "2",
+      "size": "40R",
+      "length": "",
+      "desc": "Black, shawl lapel",
+      "condition": "Good",
+      "kitId": null,
+      "notes": "",
+      "added": "2026-08-20T12:00:00.000Z",
+      "assign": {
+        "personId": "kmy88kfqy6j9y5",
+        "date": "2026-09-08",
+        "by": "",
+        "note": ""
+      },
+      "out": null,
+      "log": [],
+      "photo": null
+    },
+    {
+      "id": "smcwT10-3",
+      "type": "Tux jacket",
+      "number": "3",
+      "size": "42R",
+      "length": "",
+      "desc": "Black, shawl lapel",
+      "condition": "Good",
+      "kitId": null,
+      "notes": "",
+      "added": "2026-08-20T12:00:00.000Z",
+      "assign": {
+        "personId": "kmy88kfqyrmewg",
+        "date": "2026-09-08",
+        "by": "",
+        "note": ""
+      },
+      "out": null,
+      "log": [],
+      "photo": null
+    },
+    {
+      "id": "smcwT10-4",
+      "type": "Tux jacket",
+      "number": "4",
+      "size": "44R",
+      "length": "",
+      "desc": "Black, shawl lapel",
+      "condition": "Good",
+      "kitId": null,
+      "notes": "",
+      "added": "2026-08-20T12:00:00.000Z",
+      "assign": {
+        "personId": "kmy88kfqyaffpn",
+        "date": "2026-09-08",
+        "by": "",
+        "note": ""
+      },
+      "out": null,
+      "log": [],
+      "photo": null
+    },
+    {
+      "id": "smcwT10-5",
+      "type": "Tux jacket",
+      "number": "5",
+      "size": "36R",
+      "length": "",
+      "desc": "Black, shawl lapel",
+      "condition": "Good",
+      "kitId": null,
+      "notes": "",
+      "added": "2026-08-20T12:00:00.000Z",
+      "assign": {
+        "personId": "kmy88kfqyn1dg9",
+        "date": "2026-09-08",
+        "by": "",
+        "note": ""
+      },
+      "out": null,
+      "log": [],
+      "photo": null
+    },
+    {
+      "id": "smcwT10-6",
+      "type": "Tux jacket",
+      "number": "6",
+      "size": "38R",
+      "length": "",
+      "desc": "Black, shawl lapel",
+      "condition": "Good",
+      "kitId": null,
+      "notes": "",
+      "added": "2026-08-20T12:00:00.000Z",
+      "assign": {
+        "personId": "kmy88kfqy47i2y",
+        "date": "2026-09-08",
+        "by": "",
+        "note": ""
+      },
+      "out": null,
+      "log": [],
+      "photo": null
+    },
+    {
+      "id": "smcwT10-7",
+      "type": "Tux jacket",
+      "number": "7",
+      "size": "40R",
+      "length": "",
+      "desc": "Black, shawl lapel",
+      "condition": "Good",
+      "kitId": null,
+      "notes": "",
+      "added": "2026-08-20T12:00:00.000Z",
+      "assign": {
+        "personId": "kmy88kfqypsfps",
+        "date": "2026-09-08",
+        "by": "",
+        "note": ""
+      },
+      "out": null,
+      "log": [],
+      "photo": null
+    },
+    {
+      "id": "smcwT10-8",
+      "type": "Tux jacket",
+      "number": "8",
+      "size": "42R",
+      "length": "",
+      "desc": "Black, shawl lapel",
+      "condition": "Good",
+      "kitId": null,
+      "notes": "",
+      "added": "2026-08-20T12:00:00.000Z",
+      "assign": {
+        "personId": "kmy88kfqy6dngj",
+        "date": "2026-09-08",
+        "by": "",
+        "note": ""
+      },
+      "out": null,
+      "log": [],
+      "photo": null
+    }
+  ],
+  "kits": [],
+  "wearNote": "",
+  "scenes": [],
+  "tracks": [],
+  "looks": [],
+  "pieces": [],
+  "plot": {},
+  "mistageLink": null,
+  "pieceTypes": [
+    "Garment",
+    "Shoes",
+    "Hat / headpiece",
+    "Wig / hair",
+    "Accessory",
+    "Jewelry",
+    "Undergarment / foundation",
+    "Mask",
+    "Other"
+  ],
+  "fittings": [],
+  "todos": [],
+  "savedAt": "2026-12-29T04:58:53.345Z"
+}

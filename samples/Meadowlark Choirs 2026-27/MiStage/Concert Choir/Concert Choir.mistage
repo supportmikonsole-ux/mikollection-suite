@@ -1,0 +1,2335 @@
+{
+  "format": "mistage",
+  "version": 1,
+  "id": "kmy88jnqip5zih",
+  "kind": "choir",
+  "name": "Untitled Ensemble",
+  "parts": [
+    {
+      "id": "kmy88jnqi4luri",
+      "name": "S1",
+      "color": "#d93a3f"
+    },
+    {
+      "id": "kmy88jnqi7iua7",
+      "name": "S2",
+      "color": "#f2959a"
+    },
+    {
+      "id": "kmy88jnqiq66fy",
+      "name": "A1",
+      "color": "#e39a1a"
+    },
+    {
+      "id": "kmy88jnqi18bpk",
+      "name": "A2",
+      "color": "#f6d46b"
+    },
+    {
+      "id": "kmy88jnqii9e7v",
+      "name": "T1",
+      "color": "#2f9e5b"
+    },
+    {
+      "id": "kmy88jnqilatfh",
+      "name": "T2",
+      "color": "#93d3a2"
+    },
+    {
+      "id": "kmy88jnqi62c0u",
+      "name": "B1",
+      "color": "#2f6fd0"
+    },
+    {
+      "id": "kmy88jnqil0jv7",
+      "name": "B2",
+      "color": "#8db6f2"
+    }
+  ],
+  "mikastLinks": [
+    {
+      "id": "kmy88jp2atqy3q",
+      "path": "C:\\MiKollection Sample\\Meadowlark Choirs 2026-27\\MiKast\\Meadowlark Choirs 2026-27\\Meadowlark Choirs 2026-27.mikast",
+      "prodId": "smcrostermeadow",
+      "prodName": "Meadowlark Choirs 2026-27",
+      "groupId": "smcgconc",
+      "groupName": "Concert Choir",
+      "savedAt": "2026-12-29T04:58:04.872Z",
+      "lastSync": "2026-12-29T04:58:16.022Z"
+    }
+  ],
+  "mikastLeftOut": [],
+  "members": [
+    {
+      "id": "kmy88jpzndqcmb",
+      "first": "Adeline",
+      "last": "Tremaine",
+      "label": "",
+      "role": "",
+      "part": "kmy88jnqi4luri",
+      "age": "teen",
+      "notes": "",
+      "active": true,
+      "source": "mikast",
+      "mikastId": "smcp01",
+      "mikastProd": "smcrostermeadow",
+      "mikastLinks": [
+        "kmy88jp2atqy3q"
+      ],
+      "mikastSection": "S1",
+      "mikastRole": "",
+      "mikastBilling": "",
+      "roleManual": false,
+      "mikastFlag": "",
+      "partManual": false,
+      "height": null,
+      "mikastHeight": 62,
+      "mikastHeightRaw": "5'2\"",
+      "added": "2026-12-29T04:58:16.019Z"
+    },
+    {
+      "id": "kmy88jpznzvrvn",
+      "first": "Bianca",
+      "last": "Okonkwo",
+      "label": "",
+      "role": "",
+      "part": "kmy88jnqi4luri",
+      "age": "teen",
+      "notes": "",
+      "active": true,
+      "source": "mikast",
+      "mikastId": "smcp02",
+      "mikastProd": "smcrostermeadow",
+      "mikastLinks": [
+        "kmy88jp2atqy3q"
+      ],
+      "mikastSection": "S1",
+      "mikastRole": "",
+      "mikastBilling": "",
+      "roleManual": false,
+      "mikastFlag": "",
+      "partManual": false,
+      "height": null,
+      "mikastHeight": 62,
+      "mikastHeightRaw": "5'2\"",
+      "added": "2026-12-29T04:58:16.019Z"
+    },
+    {
+      "id": "kmy88jpzn1549z",
+      "first": "Chloe",
+      "last": "Winslow",
+      "label": "",
+      "role": "",
+      "part": "kmy88jnqi4luri",
+      "age": "teen",
+      "notes": "",
+      "active": true,
+      "source": "mikast",
+      "mikastId": "smcp03",
+      "mikastProd": "smcrostermeadow",
+      "mikastLinks": [
+        "kmy88jp2atqy3q"
+      ],
+      "mikastSection": "S1",
+      "mikastRole": "",
+      "mikastBilling": "",
+      "roleManual": false,
+      "mikastFlag": "",
+      "partManual": false,
+      "height": null,
+      "mikastHeight": 66,
+      "mikastHeightRaw": "5'6\"",
+      "added": "2026-12-29T04:58:16.019Z"
+    },
+    {
+      "id": "kmy88jpzn4lbdd",
+      "first": "Daphne",
+      "last": "Zielinski",
+      "label": "",
+      "role": "",
+      "part": "kmy88jnqi4luri",
+      "age": "teen",
+      "notes": "",
+      "active": true,
+      "source": "mikast",
+      "mikastId": "smcp04",
+      "mikastProd": "smcrostermeadow",
+      "mikastLinks": [
+        "kmy88jp2atqy3q"
+      ],
+      "mikastSection": "S1",
+      "mikastRole": "",
+      "mikastBilling": "",
+      "roleManual": false,
+      "mikastFlag": "",
+      "partManual": false,
+      "height": null,
+      "mikastHeight": 61,
+      "mikastHeightRaw": "5'1\"",
+      "added": "2026-12-29T04:58:16.019Z"
+    },
+    {
+      "id": "kmy88jpznqx5gd",
+      "first": "Elise",
+      "last": "Ellery",
+      "label": "",
+      "role": "",
+      "part": "kmy88jnqi4luri",
+      "age": "teen",
+      "notes": "",
+      "active": true,
+      "source": "mikast",
+      "mikastId": "smcp05",
+      "mikastProd": "smcrostermeadow",
+      "mikastLinks": [
+        "kmy88jp2atqy3q"
+      ],
+      "mikastSection": "S1",
+      "mikastRole": "",
+      "mikastBilling": "",
+      "roleManual": false,
+      "mikastFlag": "",
+      "partManual": false,
+      "height": null,
+      "mikastHeight": 64,
+      "mikastHeightRaw": "5'4\"",
+      "added": "2026-12-29T04:58:16.019Z"
+    },
+    {
+      "id": "kmy88jpznfjjzf",
+      "first": "Freya",
+      "last": "Ingram",
+      "label": "",
+      "role": "",
+      "part": "kmy88jnqi7iua7",
+      "age": "teen",
+      "notes": "",
+      "active": true,
+      "source": "mikast",
+      "mikastId": "smcp06",
+      "mikastProd": "smcrostermeadow",
+      "mikastLinks": [
+        "kmy88jp2atqy3q"
+      ],
+      "mikastSection": "S2",
+      "mikastRole": "",
+      "mikastBilling": "",
+      "roleManual": false,
+      "mikastFlag": "",
+      "partManual": false,
+      "height": null,
+      "mikastHeight": 67,
+      "mikastHeightRaw": "5'7\"",
+      "added": "2026-12-29T04:58:16.019Z"
+    },
+    {
+      "id": "kmy88jpzn4siac",
+      "first": "Greta",
+      "last": "Eastman",
+      "label": "",
+      "role": "",
+      "part": "kmy88jnqi7iua7",
+      "age": "teen",
+      "notes": "",
+      "active": true,
+      "source": "mikast",
+      "mikastId": "smcp07",
+      "mikastProd": "smcrostermeadow",
+      "mikastLinks": [
+        "kmy88jp2atqy3q"
+      ],
+      "mikastSection": "S2",
+      "mikastRole": "",
+      "mikastBilling": "",
+      "roleManual": false,
+      "mikastFlag": "",
+      "partManual": false,
+      "height": null,
+      "mikastHeight": 67,
+      "mikastHeightRaw": "5'7\"",
+      "added": "2026-12-29T04:58:16.019Z"
+    },
+    {
+      "id": "kmy88jpznswf6m",
+      "first": "Imogen",
+      "last": "Iwasaki",
+      "label": "",
+      "role": "",
+      "part": "kmy88jnqi7iua7",
+      "age": "teen",
+      "notes": "",
+      "active": true,
+      "source": "mikast",
+      "mikastId": "smcp08",
+      "mikastProd": "smcrostermeadow",
+      "mikastLinks": [
+        "kmy88jp2atqy3q"
+      ],
+      "mikastSection": "S2",
+      "mikastRole": "",
+      "mikastBilling": "",
+      "roleManual": false,
+      "mikastFlag": "",
+      "partManual": false,
+      "height": null,
+      "mikastHeight": 67,
+      "mikastHeightRaw": "5'7\"",
+      "added": "2026-12-29T04:58:16.019Z"
+    },
+    {
+      "id": "kmy88jpzosmqs9",
+      "first": "Jocelyn",
+      "last": "Cordova",
+      "label": "",
+      "role": "",
+      "part": "kmy88jnqi7iua7",
+      "age": "teen",
+      "notes": "",
+      "active": true,
+      "source": "mikast",
+      "mikastId": "smcp09",
+      "mikastProd": "smcrostermeadow",
+      "mikastLinks": [
+        "kmy88jp2atqy3q"
+      ],
+      "mikastSection": "S2",
+      "mikastRole": "",
+      "mikastBilling": "",
+      "roleManual": false,
+      "mikastFlag": "",
+      "partManual": false,
+      "height": null,
+      "mikastHeight": 61,
+      "mikastHeightRaw": "5'1\"",
+      "added": "2026-12-29T04:58:16.020Z"
+    },
+    {
+      "id": "kmy88jpzo11xfh",
+      "first": "Keiko",
+      "last": "Rosewood",
+      "label": "",
+      "role": "",
+      "part": "kmy88jnqi7iua7",
+      "age": "teen",
+      "notes": "",
+      "active": true,
+      "source": "mikast",
+      "mikastId": "smcp10",
+      "mikastProd": "smcrostermeadow",
+      "mikastLinks": [
+        "kmy88jp2atqy3q"
+      ],
+      "mikastSection": "S2",
+      "mikastRole": "",
+      "mikastBilling": "",
+      "roleManual": false,
+      "mikastFlag": "",
+      "partManual": false,
+      "height": null,
+      "mikastHeight": 68,
+      "mikastHeightRaw": "5'8\"",
+      "added": "2026-12-29T04:58:16.020Z"
+    },
+    {
+      "id": "kmy88jpzof2ros",
+      "first": "Leila",
+      "last": "Farnsworth",
+      "label": "",
+      "role": "",
+      "part": "kmy88jnqiq66fy",
+      "age": "teen",
+      "notes": "",
+      "active": true,
+      "source": "mikast",
+      "mikastId": "smcp11",
+      "mikastProd": "smcrostermeadow",
+      "mikastLinks": [
+        "kmy88jp2atqy3q"
+      ],
+      "mikastSection": "A1",
+      "mikastRole": "",
+      "mikastBilling": "",
+      "roleManual": false,
+      "mikastFlag": "",
+      "partManual": false,
+      "height": null,
+      "mikastHeight": 62,
+      "mikastHeightRaw": "5'2\"",
+      "added": "2026-12-29T04:58:16.020Z"
+    },
+    {
+      "id": "kmy88jpzo3zg93",
+      "first": "Maren",
+      "last": "Dalgaard",
+      "label": "",
+      "role": "",
+      "part": "kmy88jnqiq66fy",
+      "age": "teen",
+      "notes": "",
+      "active": true,
+      "source": "mikast",
+      "mikastId": "smcp12",
+      "mikastProd": "smcrostermeadow",
+      "mikastLinks": [
+        "kmy88jp2atqy3q"
+      ],
+      "mikastSection": "A1",
+      "mikastRole": "",
+      "mikastBilling": "",
+      "roleManual": false,
+      "mikastFlag": "",
+      "partManual": false,
+      "height": null,
+      "mikastHeight": 66,
+      "mikastHeightRaw": "5'6\"",
+      "added": "2026-12-29T04:58:16.020Z"
+    },
+    {
+      "id": "kmy88jpzotluj3",
+      "first": "Noemi",
+      "last": "Mbeki",
+      "label": "",
+      "role": "",
+      "part": "kmy88jnqiq66fy",
+      "age": "teen",
+      "notes": "",
+      "active": true,
+      "source": "mikast",
+      "mikastId": "smcp13",
+      "mikastProd": "smcrostermeadow",
+      "mikastLinks": [
+        "kmy88jp2atqy3q"
+      ],
+      "mikastSection": "A1",
+      "mikastRole": "",
+      "mikastBilling": "",
+      "roleManual": false,
+      "mikastFlag": "",
+      "partManual": false,
+      "height": null,
+      "mikastHeight": 62,
+      "mikastHeightRaw": "5'2\"",
+      "added": "2026-12-29T04:58:16.020Z"
+    },
+    {
+      "id": "kmy88jpzop6cx9",
+      "first": "Opal",
+      "last": "Castillo",
+      "label": "",
+      "role": "",
+      "part": "kmy88jnqiq66fy",
+      "age": "teen",
+      "notes": "",
+      "active": true,
+      "source": "mikast",
+      "mikastId": "smcp14",
+      "mikastProd": "smcrostermeadow",
+      "mikastLinks": [
+        "kmy88jp2atqy3q"
+      ],
+      "mikastSection": "A1",
+      "mikastRole": "",
+      "mikastBilling": "",
+      "roleManual": false,
+      "mikastFlag": "",
+      "partManual": false,
+      "height": null,
+      "mikastHeight": 61,
+      "mikastHeightRaw": "5'1\"",
+      "added": "2026-12-29T04:58:16.020Z"
+    },
+    {
+      "id": "kmy88jpzoa96c5",
+      "first": "Paige",
+      "last": "Bellamy",
+      "label": "",
+      "role": "",
+      "part": "kmy88jnqiq66fy",
+      "age": "teen",
+      "notes": "",
+      "active": true,
+      "source": "mikast",
+      "mikastId": "smcp15",
+      "mikastProd": "smcrostermeadow",
+      "mikastLinks": [
+        "kmy88jp2atqy3q"
+      ],
+      "mikastSection": "A1",
+      "mikastRole": "",
+      "mikastBilling": "",
+      "roleManual": false,
+      "mikastFlag": "",
+      "partManual": false,
+      "height": null,
+      "mikastHeight": 61,
+      "mikastHeightRaw": "5'1\"",
+      "added": "2026-12-29T04:58:16.020Z"
+    },
+    {
+      "id": "kmy88jpzokf75i",
+      "first": "Renata",
+      "last": "Northcott",
+      "label": "",
+      "role": "",
+      "part": "kmy88jnqi18bpk",
+      "age": "teen",
+      "notes": "",
+      "active": true,
+      "source": "mikast",
+      "mikastId": "smcp16",
+      "mikastProd": "smcrostermeadow",
+      "mikastLinks": [
+        "kmy88jp2atqy3q"
+      ],
+      "mikastSection": "A2",
+      "mikastRole": "",
+      "mikastBilling": "",
+      "roleManual": false,
+      "mikastFlag": "",
+      "partManual": false,
+      "height": null,
+      "mikastHeight": 64,
+      "mikastHeightRaw": "5'4\"",
+      "added": "2026-12-29T04:58:16.020Z"
+    },
+    {
+      "id": "kmy88jpzotcz3z",
+      "first": "Selah",
+      "last": "Lindholm",
+      "label": "",
+      "role": "",
+      "part": "kmy88jnqi18bpk",
+      "age": "teen",
+      "notes": "",
+      "active": true,
+      "source": "mikast",
+      "mikastId": "smcp17",
+      "mikastProd": "smcrostermeadow",
+      "mikastLinks": [
+        "kmy88jp2atqy3q"
+      ],
+      "mikastSection": "A2",
+      "mikastRole": "",
+      "mikastBilling": "",
+      "roleManual": false,
+      "mikastFlag": "",
+      "partManual": false,
+      "height": null,
+      "mikastHeight": 67,
+      "mikastHeightRaw": "5'7\"",
+      "added": "2026-12-29T04:58:16.020Z"
+    },
+    {
+      "id": "kmy88jpzof539i",
+      "first": "Tamsin",
+      "last": "Sandoval",
+      "label": "",
+      "role": "",
+      "part": "kmy88jnqi18bpk",
+      "age": "teen",
+      "notes": "",
+      "active": true,
+      "source": "mikast",
+      "mikastId": "smcp18",
+      "mikastProd": "smcrostermeadow",
+      "mikastLinks": [
+        "kmy88jp2atqy3q"
+      ],
+      "mikastSection": "A2",
+      "mikastRole": "",
+      "mikastBilling": "",
+      "roleManual": false,
+      "mikastFlag": "",
+      "partManual": false,
+      "height": null,
+      "mikastHeight": 65,
+      "mikastHeightRaw": "5'5\"",
+      "added": "2026-12-29T04:58:16.020Z"
+    },
+    {
+      "id": "kmy88jpzqre6fz",
+      "first": "Una",
+      "last": "Ashworth",
+      "label": "",
+      "role": "",
+      "part": "kmy88jnqi18bpk",
+      "age": "teen",
+      "notes": "",
+      "active": true,
+      "source": "mikast",
+      "mikastId": "smcp19",
+      "mikastProd": "smcrostermeadow",
+      "mikastLinks": [
+        "kmy88jp2atqy3q"
+      ],
+      "mikastSection": "A2",
+      "mikastRole": "",
+      "mikastBilling": "",
+      "roleManual": false,
+      "mikastFlag": "",
+      "partManual": false,
+      "height": null,
+      "mikastHeight": 63,
+      "mikastHeightRaw": "5'3\"",
+      "added": "2026-12-29T04:58:16.022Z"
+    },
+    {
+      "id": "kmy88jpzq7b6br",
+      "first": "Anders",
+      "last": "Hollis",
+      "label": "",
+      "role": "",
+      "part": "kmy88jnqii9e7v",
+      "age": "teen",
+      "notes": "",
+      "active": true,
+      "source": "mikast",
+      "mikastId": "smcp20",
+      "mikastProd": "smcrostermeadow",
+      "mikastLinks": [
+        "kmy88jp2atqy3q"
+      ],
+      "mikastSection": "T1",
+      "mikastRole": "",
+      "mikastBilling": "",
+      "roleManual": false,
+      "mikastFlag": "",
+      "partManual": false,
+      "height": null,
+      "mikastHeight": 68,
+      "mikastHeightRaw": "5'8\"",
+      "added": "2026-12-29T04:58:16.022Z"
+    },
+    {
+      "id": "kmy88jpzqrbn9e",
+      "first": "Benedict",
+      "last": "Valencia",
+      "label": "",
+      "role": "",
+      "part": "kmy88jnqii9e7v",
+      "age": "teen",
+      "notes": "",
+      "active": true,
+      "source": "mikast",
+      "mikastId": "smcp21",
+      "mikastProd": "smcrostermeadow",
+      "mikastLinks": [
+        "kmy88jp2atqy3q"
+      ],
+      "mikastSection": "T1",
+      "mikastRole": "",
+      "mikastBilling": "",
+      "roleManual": false,
+      "mikastFlag": "",
+      "partManual": false,
+      "height": null,
+      "mikastHeight": 70,
+      "mikastHeightRaw": "5'10\"",
+      "added": "2026-12-29T04:58:16.022Z"
+    },
+    {
+      "id": "kmy88jpzq7pat0",
+      "first": "Caleb",
+      "last": "Yamada",
+      "label": "",
+      "role": "",
+      "part": "kmy88jnqii9e7v",
+      "age": "teen",
+      "notes": "",
+      "active": true,
+      "source": "mikast",
+      "mikastId": "smcp22",
+      "mikastProd": "smcrostermeadow",
+      "mikastLinks": [
+        "kmy88jp2atqy3q"
+      ],
+      "mikastSection": "T1",
+      "mikastRole": "",
+      "mikastBilling": "",
+      "roleManual": false,
+      "mikastFlag": "",
+      "partManual": false,
+      "height": null,
+      "mikastHeight": 69,
+      "mikastHeightRaw": "5'9\"",
+      "added": "2026-12-29T04:58:16.022Z"
+    },
+    {
+      "id": "kmy88jpzqk85m4",
+      "first": "Dario",
+      "last": "Fairbanks",
+      "label": "",
+      "role": "",
+      "part": "kmy88jnqii9e7v",
+      "age": "teen",
+      "notes": "",
+      "active": true,
+      "source": "mikast",
+      "mikastId": "smcp23",
+      "mikastProd": "smcrostermeadow",
+      "mikastLinks": [
+        "kmy88jp2atqy3q"
+      ],
+      "mikastSection": "T1",
+      "mikastRole": "",
+      "mikastBilling": "",
+      "roleManual": false,
+      "mikastFlag": "",
+      "partManual": false,
+      "height": null,
+      "mikastHeight": 75,
+      "mikastHeightRaw": "6'3\"",
+      "added": "2026-12-29T04:58:16.022Z"
+    },
+    {
+      "id": "kmy88jpzqq0cs0",
+      "first": "Ezra",
+      "last": "Quintero",
+      "label": "",
+      "role": "",
+      "part": "kmy88jnqilatfh",
+      "age": "teen",
+      "notes": "",
+      "active": true,
+      "source": "mikast",
+      "mikastId": "smcp24",
+      "mikastProd": "smcrostermeadow",
+      "mikastLinks": [
+        "kmy88jp2atqy3q"
+      ],
+      "mikastSection": "T2",
+      "mikastRole": "",
+      "mikastBilling": "",
+      "roleManual": false,
+      "mikastFlag": "",
+      "partManual": false,
+      "height": null,
+      "mikastHeight": 70,
+      "mikastHeightRaw": "5'10\"",
+      "added": "2026-12-29T04:58:16.022Z"
+    },
+    {
+      "id": "kmy88jpzquvwb3",
+      "first": "Finn",
+      "last": "Delacroix",
+      "label": "",
+      "role": "",
+      "part": "kmy88jnqilatfh",
+      "age": "teen",
+      "notes": "",
+      "active": true,
+      "source": "mikast",
+      "mikastId": "smcp25",
+      "mikastProd": "smcrostermeadow",
+      "mikastLinks": [
+        "kmy88jp2atqy3q"
+      ],
+      "mikastSection": "T2",
+      "mikastRole": "",
+      "mikastBilling": "",
+      "roleManual": false,
+      "mikastFlag": "",
+      "partManual": false,
+      "height": null,
+      "mikastHeight": 66,
+      "mikastHeightRaw": "5'6\"",
+      "added": "2026-12-29T04:58:16.022Z"
+    },
+    {
+      "id": "kmy88jpzqrlpry",
+      "first": "Gideon",
+      "last": "Abernathy",
+      "label": "",
+      "role": "",
+      "part": "kmy88jnqilatfh",
+      "age": "teen",
+      "notes": "",
+      "active": true,
+      "source": "mikast",
+      "mikastId": "smcp26",
+      "mikastProd": "smcrostermeadow",
+      "mikastLinks": [
+        "kmy88jp2atqy3q"
+      ],
+      "mikastSection": "T2",
+      "mikastRole": "",
+      "mikastBilling": "",
+      "roleManual": false,
+      "mikastFlag": "",
+      "partManual": false,
+      "height": null,
+      "mikastHeight": 70,
+      "mikastHeightRaw": "5'10\"",
+      "added": "2026-12-29T04:58:16.022Z"
+    },
+    {
+      "id": "kmy88jpzqycnk8",
+      "first": "Hugo",
+      "last": "Gupta",
+      "label": "",
+      "role": "",
+      "part": "kmy88jnqi62c0u",
+      "age": "teen",
+      "notes": "",
+      "active": true,
+      "source": "mikast",
+      "mikastId": "smcp27",
+      "mikastProd": "smcrostermeadow",
+      "mikastLinks": [
+        "kmy88jp2atqy3q"
+      ],
+      "mikastSection": "B1",
+      "mikastRole": "",
+      "mikastBilling": "",
+      "roleManual": false,
+      "mikastFlag": "",
+      "partManual": false,
+      "height": null,
+      "mikastHeight": 70,
+      "mikastHeightRaw": "5'10\"",
+      "added": "2026-12-29T04:58:16.022Z"
+    },
+    {
+      "id": "kmy88jpzqbu7pv",
+      "first": "Isaac",
+      "last": "Grantham",
+      "label": "",
+      "role": "",
+      "part": "kmy88jnqi62c0u",
+      "age": "teen",
+      "notes": "",
+      "active": true,
+      "source": "mikast",
+      "mikastId": "smcp28",
+      "mikastProd": "smcrostermeadow",
+      "mikastLinks": [
+        "kmy88jp2atqy3q"
+      ],
+      "mikastSection": "B1",
+      "mikastRole": "",
+      "mikastBilling": "",
+      "roleManual": false,
+      "mikastFlag": "",
+      "partManual": false,
+      "height": null,
+      "mikastHeight": 68,
+      "mikastHeightRaw": "5'8\"",
+      "added": "2026-12-29T04:58:16.022Z"
+    },
+    {
+      "id": "kmy88jpzqizvxa",
+      "first": "Jasper",
+      "last": "Pemberton",
+      "label": "",
+      "role": "",
+      "part": "kmy88jnqi62c0u",
+      "age": "teen",
+      "notes": "",
+      "active": true,
+      "source": "mikast",
+      "mikastId": "smcp29",
+      "mikastProd": "smcrostermeadow",
+      "mikastLinks": [
+        "kmy88jp2atqy3q"
+      ],
+      "mikastSection": "B1",
+      "mikastRole": "",
+      "mikastBilling": "",
+      "roleManual": false,
+      "mikastFlag": "",
+      "partManual": false,
+      "height": null,
+      "mikastHeight": 68,
+      "mikastHeightRaw": "5'8\"",
+      "added": "2026-12-29T04:58:16.022Z"
+    },
+    {
+      "id": "kmy88jpzqt0f1p",
+      "first": "Kofi",
+      "last": "Jarvis",
+      "label": "",
+      "role": "",
+      "part": "kmy88jnqi62c0u",
+      "age": "teen",
+      "notes": "",
+      "active": true,
+      "source": "mikast",
+      "mikastId": "smcp30",
+      "mikastProd": "smcrostermeadow",
+      "mikastLinks": [
+        "kmy88jp2atqy3q"
+      ],
+      "mikastSection": "B1",
+      "mikastRole": "",
+      "mikastBilling": "",
+      "roleManual": false,
+      "mikastFlag": "",
+      "partManual": false,
+      "height": null,
+      "mikastHeight": 67,
+      "mikastHeightRaw": "5'7\"",
+      "added": "2026-12-29T04:58:16.022Z"
+    },
+    {
+      "id": "kmy88jpzqiw6d7",
+      "first": "Lorenzo",
+      "last": "Underhill",
+      "label": "",
+      "role": "",
+      "part": "kmy88jnqil0jv7",
+      "age": "teen",
+      "notes": "",
+      "active": true,
+      "source": "mikast",
+      "mikastId": "smcp31",
+      "mikastProd": "smcrostermeadow",
+      "mikastLinks": [
+        "kmy88jp2atqy3q"
+      ],
+      "mikastSection": "B2",
+      "mikastRole": "",
+      "mikastBilling": "",
+      "roleManual": false,
+      "mikastFlag": "",
+      "partManual": false,
+      "height": null,
+      "mikastHeight": 70,
+      "mikastHeightRaw": "5'10\"",
+      "added": "2026-12-29T04:58:16.022Z"
+    },
+    {
+      "id": "kmy88jpzqg1jbj",
+      "first": "Magnus",
+      "last": "Hathaway",
+      "label": "",
+      "role": "",
+      "part": "kmy88jnqil0jv7",
+      "age": "teen",
+      "notes": "",
+      "active": true,
+      "source": "mikast",
+      "mikastId": "smcp32",
+      "mikastProd": "smcrostermeadow",
+      "mikastLinks": [
+        "kmy88jp2atqy3q"
+      ],
+      "mikastSection": "B2",
+      "mikastRole": "",
+      "mikastBilling": "",
+      "roleManual": false,
+      "mikastFlag": "",
+      "partManual": false,
+      "height": null,
+      "mikastHeight": 69,
+      "mikastHeightRaw": "5'9\"",
+      "added": "2026-12-29T04:58:16.022Z"
+    },
+    {
+      "id": "kmy88jpzq0nktk",
+      "first": "Nikhil",
+      "last": "Brightwell",
+      "label": "",
+      "role": "",
+      "part": "kmy88jnqil0jv7",
+      "age": "teen",
+      "notes": "",
+      "active": true,
+      "source": "mikast",
+      "mikastId": "smcp33",
+      "mikastProd": "smcrostermeadow",
+      "mikastLinks": [
+        "kmy88jp2atqy3q"
+      ],
+      "mikastSection": "B2",
+      "mikastRole": "",
+      "mikastBilling": "",
+      "roleManual": false,
+      "mikastFlag": "",
+      "partManual": false,
+      "height": null,
+      "mikastHeight": 72,
+      "mikastHeightRaw": "6'0\"",
+      "added": "2026-12-29T04:58:16.022Z"
+    },
+    {
+      "id": "kmy88jpzqsh3d4",
+      "first": "Otis",
+      "last": "Kettering",
+      "label": "",
+      "role": "",
+      "part": "kmy88jnqil0jv7",
+      "age": "teen",
+      "notes": "",
+      "active": true,
+      "source": "mikast",
+      "mikastId": "smcp34",
+      "mikastProd": "smcrostermeadow",
+      "mikastLinks": [
+        "kmy88jp2atqy3q"
+      ],
+      "mikastSection": "B2",
+      "mikastRole": "",
+      "mikastBilling": "",
+      "roleManual": false,
+      "mikastFlag": "",
+      "partManual": false,
+      "height": null,
+      "mikastHeight": 66,
+      "mikastHeightRaw": "5'6\"",
+      "added": "2026-12-29T04:58:16.022Z"
+    }
+  ],
+  "performances": [
+    {
+      "id": "kmy88jrz48e2id",
+      "name": "Spring Concert: Rivers and Roads",
+      "date": "2027-04-22",
+      "notes": "Venue: Meadowlark High School Auditorium",
+      "share": null,
+      "seating": false,
+      "setups": [
+        {
+          "id": "kmy88jrz4d52mg",
+          "name": "How Can I Keep from Singing",
+          "tag": "Concert Choir",
+          "layoutType": "risers",
+          "view": "director",
+          "layout": {
+            "model": "choral",
+            "steps": 3,
+            "units": [
+              {
+                "flipped": false
+              },
+              {
+                "flipped": false
+              },
+              {
+                "flipped": false
+              },
+              {
+                "flipped": false
+              },
+              {
+                "flipped": false
+              }
+            ],
+            "floor": "none",
+            "floor2": "none",
+            "names": true,
+            "markers": [
+              {
+                "id": "kmy88jspdtu5h1",
+                "type": "director",
+                "x": 0,
+                "y": 5,
+                "rot": 0,
+                "text": ""
+              }
+            ],
+            "v": 1
+          },
+          "placements": [
+            {
+              "memberId": "kmy88jpznqx5gd",
+              "unit": 0,
+              "step": 2,
+              "u": 0.19230769230769232
+            },
+            {
+              "memberId": "kmy88jpznzvrvn",
+              "unit": 0,
+              "step": 1,
+              "u": 0.2272727272727273
+            },
+            {
+              "memberId": "kmy88jpzndqcmb",
+              "unit": 0,
+              "step": 1,
+              "u": 0.6818181818181819
+            },
+            {
+              "memberId": "kmy88jpzn1549z",
+              "unit": 0,
+              "step": 2,
+              "u": 0.576923076923077
+            },
+            {
+              "memberId": "kmy88jpzn4lbdd",
+              "unit": 0,
+              "step": 0,
+              "u": 0.25
+            },
+            {
+              "memberId": "kmy88jpzosmqs9",
+              "unit": 0,
+              "step": 0,
+              "u": 0.75
+            },
+            {
+              "memberId": "kmy88jpzn4siac",
+              "unit": 1,
+              "step": 0,
+              "u": 0.25000000000000006
+            },
+            {
+              "memberId": "kmy88jpznfjjzf",
+              "unit": 1,
+              "step": 1,
+              "u": 0.1363636363636364
+            },
+            {
+              "memberId": "kmy88jpznswf6m",
+              "unit": 0,
+              "step": 2,
+              "u": 0.9615384615384616
+            },
+            {
+              "memberId": "kmy88jpzo11xfh",
+              "unit": 1,
+              "step": 2,
+              "u": 0.3461538461538462
+            },
+            {
+              "memberId": "kmy88jpzoa96c5",
+              "unit": 1,
+              "step": 0,
+              "u": 0.7500000000000001
+            },
+            {
+              "memberId": "kmy88jpzop6cx9",
+              "unit": 1,
+              "step": 1,
+              "u": 0.590909090909091
+            },
+            {
+              "memberId": "kmy88jpzo3zg93",
+              "unit": 1,
+              "step": 2,
+              "u": 0.7307692307692307
+            },
+            {
+              "memberId": "kmy88jpzof2ros",
+              "unit": 2,
+              "step": 1,
+              "u": 0.04545454545454559
+            },
+            {
+              "memberId": "kmy88jpzotluj3",
+              "unit": 2,
+              "step": 2,
+              "u": 0.11538461538461531
+            },
+            {
+              "memberId": "kmy88jpzqre6fz",
+              "unit": 2,
+              "step": 0,
+              "u": 0.24999999999999986
+            },
+            {
+              "memberId": "kmy88jpzotcz3z",
+              "unit": 2,
+              "step": 2,
+              "u": 0.5000000000000001
+            },
+            {
+              "memberId": "kmy88jpzokf75i",
+              "unit": 2,
+              "step": 0,
+              "u": 0.75
+            },
+            {
+              "memberId": "kmy88jpzof539i",
+              "unit": 2,
+              "step": 1,
+              "u": 0.5000000000000001
+            },
+            {
+              "memberId": "kmy88jpzqk85m4",
+              "unit": 2,
+              "step": 2,
+              "u": 0.8846153846153844
+            },
+            {
+              "memberId": "kmy88jpzq7b6br",
+              "unit": 3,
+              "step": 0,
+              "u": 0.2500000000000002
+            },
+            {
+              "memberId": "kmy88jpzqrbn9e",
+              "unit": 3,
+              "step": 2,
+              "u": 0.2692307692307692
+            },
+            {
+              "memberId": "kmy88jpzq7pat0",
+              "unit": 2,
+              "step": 1,
+              "u": 0.9545454545454549
+            },
+            {
+              "memberId": "kmy88jpzqrlpry",
+              "unit": 3,
+              "step": 1,
+              "u": 0.4090909090909096
+            },
+            {
+              "memberId": "kmy88jpzquvwb3",
+              "unit": 3,
+              "step": 0,
+              "u": 0.7500000000000003
+            },
+            {
+              "memberId": "kmy88jpzqq0cs0",
+              "unit": 3,
+              "step": 2,
+              "u": 0.6538461538461537
+            },
+            {
+              "memberId": "kmy88jpzqbu7pv",
+              "unit": 3,
+              "step": 1,
+              "u": 0.8636363636363641
+            },
+            {
+              "memberId": "kmy88jpzqycnk8",
+              "unit": 4,
+              "step": 2,
+              "u": 0.038461538461538644
+            },
+            {
+              "memberId": "kmy88jpzqt0f1p",
+              "unit": 4,
+              "step": 0,
+              "u": 0.24999999999999986
+            },
+            {
+              "memberId": "kmy88jpzqizvxa",
+              "unit": 4,
+              "step": 1,
+              "u": 0.3181818181818184
+            },
+            {
+              "memberId": "kmy88jpzq0nktk",
+              "unit": 4,
+              "step": 2,
+              "u": 0.4230769230769232
+            },
+            {
+              "memberId": "kmy88jpzqg1jbj",
+              "unit": 4,
+              "step": 1,
+              "u": 0.7727272727272729
+            },
+            {
+              "memberId": "kmy88jpzqsh3d4",
+              "unit": 4,
+              "step": 0,
+              "u": 0.7500000000000003
+            },
+            {
+              "memberId": "kmy88jpzqiw6d7",
+              "unit": 4,
+              "step": 2,
+              "u": 0.8076923076923077
+            }
+          ],
+          "partOverrides": {},
+          "notes": "",
+          "kh": {
+            "item": "smci2",
+            "name": "How Can I Keep from Singing",
+            "tag": "Concert Choir",
+            "gone": false
+          }
+        },
+        {
+          "id": "kmy88jrz48561r",
+          "name": "Shenandoah",
+          "tag": "Concert Choir",
+          "layoutType": "risers",
+          "view": "director",
+          "layout": {
+            "model": "choral",
+            "steps": 3,
+            "units": [
+              {
+                "flipped": false
+              },
+              {
+                "flipped": false
+              },
+              {
+                "flipped": false
+              },
+              {
+                "flipped": false
+              },
+              {
+                "flipped": false
+              }
+            ],
+            "floor": "none",
+            "floor2": "none",
+            "names": true,
+            "markers": [
+              {
+                "id": "kmy88jstrmscb0",
+                "type": "director",
+                "x": 0,
+                "y": 5,
+                "rot": 0,
+                "text": ""
+              }
+            ],
+            "v": 1
+          },
+          "placements": [
+            {
+              "memberId": "kmy88jpznfjjzf",
+              "unit": 0,
+              "step": 1,
+              "u": 0.2272727272727273
+            },
+            {
+              "memberId": "kmy88jpznswf6m",
+              "unit": 0,
+              "step": 2,
+              "u": 0.19230769230769232
+            },
+            {
+              "memberId": "kmy88jpzo11xfh",
+              "unit": 2,
+              "step": 2,
+              "u": 0.11538461538461531
+            },
+            {
+              "memberId": "kmy88jpzokf75i",
+              "unit": 4,
+              "step": 1,
+              "u": 0.7727272727272729
+            },
+            {
+              "memberId": "kmy88jpzof539i",
+              "unit": 2,
+              "step": 2,
+              "u": 0.5000000000000001
+            },
+            {
+              "memberId": "kmy88jpzqiw6d7",
+              "unit": 4,
+              "step": 2,
+              "u": 0.8076923076923077
+            },
+            {
+              "memberId": "kmy88jpznqx5gd",
+              "unit": 1,
+              "step": 1,
+              "u": 0.590909090909091
+            },
+            {
+              "memberId": "kmy88jpzoa96c5",
+              "unit": 1,
+              "step": 0,
+              "u": 0.25000000000000006
+            },
+            {
+              "memberId": "kmy88jpzqk85m4",
+              "unit": 0,
+              "step": 1,
+              "u": 0.6818181818181819
+            },
+            {
+              "memberId": "kmy88jpzqbu7pv",
+              "unit": 2,
+              "step": 0,
+              "u": 0.24999999999999986
+            },
+            {
+              "memberId": "kmy88jpznzvrvn",
+              "unit": 0,
+              "step": 0,
+              "u": 0.75
+            },
+            {
+              "memberId": "kmy88jpzop6cx9",
+              "unit": 3,
+              "step": 0,
+              "u": 0.2500000000000002
+            },
+            {
+              "memberId": "kmy88jpzq7b6br",
+              "unit": 1,
+              "step": 0,
+              "u": 0.7500000000000001
+            },
+            {
+              "memberId": "kmy88jpzqycnk8",
+              "unit": 1,
+              "step": 1,
+              "u": 0.1363636363636364
+            },
+            {
+              "memberId": "kmy88jpzqrbn9e",
+              "unit": 2,
+              "step": 1,
+              "u": 0.5000000000000001
+            },
+            {
+              "memberId": "kmy88jpzqt0f1p",
+              "unit": 4,
+              "step": 0,
+              "u": 0.24999999999999986
+            },
+            {
+              "memberId": "kmy88jpzndqcmb",
+              "unit": 3,
+              "step": 1,
+              "u": 0.4090909090909096
+            },
+            {
+              "memberId": "kmy88jpzo3zg93",
+              "unit": 0,
+              "step": 2,
+              "u": 0.9615384615384616
+            },
+            {
+              "memberId": "kmy88jpzq7pat0",
+              "unit": 3,
+              "step": 0,
+              "u": 0.7500000000000003
+            },
+            {
+              "memberId": "kmy88jpzqizvxa",
+              "unit": 2,
+              "step": 1,
+              "u": 0.9545454545454549
+            },
+            {
+              "memberId": "kmy88jpzn1549z",
+              "unit": 0,
+              "step": 2,
+              "u": 0.576923076923077
+            },
+            {
+              "memberId": "kmy88jpzof2ros",
+              "unit": 2,
+              "step": 1,
+              "u": 0.04545454545454559
+            },
+            {
+              "memberId": "kmy88jpzqrlpry",
+              "unit": 1,
+              "step": 2,
+              "u": 0.3461538461538462
+            },
+            {
+              "memberId": "kmy88jpzn4lbdd",
+              "unit": 2,
+              "step": 0,
+              "u": 0.75
+            },
+            {
+              "memberId": "kmy88jpzotluj3",
+              "unit": 3,
+              "step": 1,
+              "u": 0.8636363636363641
+            },
+            {
+              "memberId": "kmy88jpzquvwb3",
+              "unit": 4,
+              "step": 1,
+              "u": 0.3181818181818184
+            },
+            {
+              "memberId": "kmy88jpzq0nktk",
+              "unit": 1,
+              "step": 2,
+              "u": 0.7307692307692307
+            },
+            {
+              "memberId": "kmy88jpzosmqs9",
+              "unit": 0,
+              "step": 0,
+              "u": 0.25
+            },
+            {
+              "memberId": "kmy88jpzqre6fz",
+              "unit": 4,
+              "step": 0,
+              "u": 0.7500000000000003
+            },
+            {
+              "memberId": "kmy88jpzqq0cs0",
+              "unit": 2,
+              "step": 2,
+              "u": 0.8846153846153844
+            },
+            {
+              "memberId": "kmy88jpzqg1jbj",
+              "unit": 3,
+              "step": 2,
+              "u": 0.2692307692307692
+            },
+            {
+              "memberId": "kmy88jpzn4siac",
+              "unit": 3,
+              "step": 2,
+              "u": 0.6538461538461537
+            },
+            {
+              "memberId": "kmy88jpzotcz3z",
+              "unit": 4,
+              "step": 2,
+              "u": 0.038461538461538644
+            },
+            {
+              "memberId": "kmy88jpzqsh3d4",
+              "unit": 4,
+              "step": 2,
+              "u": 0.4230769230769232
+            }
+          ],
+          "partOverrides": {},
+          "notes": "",
+          "kh": {
+            "item": "smci3",
+            "name": "Shenandoah",
+            "tag": "Concert Choir",
+            "gone": false
+          }
+        },
+        {
+          "id": "kmy88jrz4k557i",
+          "name": "Locus iste",
+          "tag": "Concert Choir",
+          "layoutType": "risers",
+          "view": "director",
+          "layout": {
+            "model": "choral",
+            "steps": 3,
+            "units": [
+              {
+                "flipped": false
+              },
+              {
+                "flipped": false
+              },
+              {
+                "flipped": false
+              },
+              {
+                "flipped": false
+              },
+              {
+                "flipped": false
+              }
+            ],
+            "floor": "none",
+            "floor2": "none",
+            "names": true,
+            "markers": [
+              {
+                "id": "kmy88jsy5h7wr1",
+                "type": "director",
+                "x": 0,
+                "y": 5,
+                "rot": 0,
+                "text": ""
+              }
+            ],
+            "v": 1
+          },
+          "placements": [
+            {
+              "memberId": "kmy88jpznfjjzf",
+              "unit": 0,
+              "step": 1,
+              "u": 0.2272727272727273
+            },
+            {
+              "memberId": "kmy88jpznswf6m",
+              "unit": 0,
+              "step": 2,
+              "u": 0.19230769230769232
+            },
+            {
+              "memberId": "kmy88jpzo11xfh",
+              "unit": 2,
+              "step": 2,
+              "u": 0.11538461538461531
+            },
+            {
+              "memberId": "kmy88jpzokf75i",
+              "unit": 4,
+              "step": 1,
+              "u": 0.7727272727272729
+            },
+            {
+              "memberId": "kmy88jpzof539i",
+              "unit": 2,
+              "step": 2,
+              "u": 0.5000000000000001
+            },
+            {
+              "memberId": "kmy88jpzqiw6d7",
+              "unit": 4,
+              "step": 2,
+              "u": 0.8076923076923077
+            },
+            {
+              "memberId": "kmy88jpznqx5gd",
+              "unit": 1,
+              "step": 1,
+              "u": 0.590909090909091
+            },
+            {
+              "memberId": "kmy88jpzoa96c5",
+              "unit": 1,
+              "step": 0,
+              "u": 0.25000000000000006
+            },
+            {
+              "memberId": "kmy88jpzqk85m4",
+              "unit": 0,
+              "step": 1,
+              "u": 0.6818181818181819
+            },
+            {
+              "memberId": "kmy88jpzqbu7pv",
+              "unit": 2,
+              "step": 0,
+              "u": 0.24999999999999986
+            },
+            {
+              "memberId": "kmy88jpznzvrvn",
+              "unit": 0,
+              "step": 0,
+              "u": 0.75
+            },
+            {
+              "memberId": "kmy88jpzop6cx9",
+              "unit": 3,
+              "step": 0,
+              "u": 0.2500000000000002
+            },
+            {
+              "memberId": "kmy88jpzq7b6br",
+              "unit": 1,
+              "step": 0,
+              "u": 0.7500000000000001
+            },
+            {
+              "memberId": "kmy88jpzqycnk8",
+              "unit": 1,
+              "step": 1,
+              "u": 0.1363636363636364
+            },
+            {
+              "memberId": "kmy88jpzqrbn9e",
+              "unit": 2,
+              "step": 1,
+              "u": 0.5000000000000001
+            },
+            {
+              "memberId": "kmy88jpzqt0f1p",
+              "unit": 4,
+              "step": 0,
+              "u": 0.24999999999999986
+            },
+            {
+              "memberId": "kmy88jpzndqcmb",
+              "unit": 3,
+              "step": 1,
+              "u": 0.4090909090909096
+            },
+            {
+              "memberId": "kmy88jpzo3zg93",
+              "unit": 0,
+              "step": 2,
+              "u": 0.9615384615384616
+            },
+            {
+              "memberId": "kmy88jpzq7pat0",
+              "unit": 3,
+              "step": 0,
+              "u": 0.7500000000000003
+            },
+            {
+              "memberId": "kmy88jpzqizvxa",
+              "unit": 2,
+              "step": 1,
+              "u": 0.9545454545454549
+            },
+            {
+              "memberId": "kmy88jpzn1549z",
+              "unit": 0,
+              "step": 2,
+              "u": 0.576923076923077
+            },
+            {
+              "memberId": "kmy88jpzof2ros",
+              "unit": 2,
+              "step": 1,
+              "u": 0.04545454545454559
+            },
+            {
+              "memberId": "kmy88jpzqrlpry",
+              "unit": 1,
+              "step": 2,
+              "u": 0.3461538461538462
+            },
+            {
+              "memberId": "kmy88jpzn4lbdd",
+              "unit": 2,
+              "step": 0,
+              "u": 0.75
+            },
+            {
+              "memberId": "kmy88jpzotluj3",
+              "unit": 3,
+              "step": 1,
+              "u": 0.8636363636363641
+            },
+            {
+              "memberId": "kmy88jpzquvwb3",
+              "unit": 4,
+              "step": 1,
+              "u": 0.3181818181818184
+            },
+            {
+              "memberId": "kmy88jpzq0nktk",
+              "unit": 1,
+              "step": 2,
+              "u": 0.7307692307692307
+            },
+            {
+              "memberId": "kmy88jpzosmqs9",
+              "unit": 0,
+              "step": 0,
+              "u": 0.25
+            },
+            {
+              "memberId": "kmy88jpzqre6fz",
+              "unit": 4,
+              "step": 0,
+              "u": 0.7500000000000003
+            },
+            {
+              "memberId": "kmy88jpzqq0cs0",
+              "unit": 2,
+              "step": 2,
+              "u": 0.8846153846153844
+            },
+            {
+              "memberId": "kmy88jpzqg1jbj",
+              "unit": 3,
+              "step": 2,
+              "u": 0.2692307692307692
+            },
+            {
+              "memberId": "kmy88jpzn4siac",
+              "unit": 3,
+              "step": 2,
+              "u": 0.6538461538461537
+            },
+            {
+              "memberId": "kmy88jpzotcz3z",
+              "unit": 4,
+              "step": 2,
+              "u": 0.038461538461538644
+            },
+            {
+              "memberId": "kmy88jpzqsh3d4",
+              "unit": 4,
+              "step": 2,
+              "u": 0.4230769230769232
+            }
+          ],
+          "partOverrides": {},
+          "notes": "",
+          "kh": {
+            "item": "smci4",
+            "name": "Locus iste",
+            "tag": "Concert Choir",
+            "gone": false
+          }
+        },
+        {
+          "id": "kmy88jrz4hr176",
+          "name": "Sing We and Chant It",
+          "tag": "Chamber Choir",
+          "layoutType": "risers",
+          "view": "director",
+          "layout": {},
+          "placements": [],
+          "partOverrides": {},
+          "notes": "",
+          "kh": {
+            "item": "smci6",
+            "name": "Sing We and Chant It",
+            "tag": "Chamber Choir",
+            "gone": false
+          }
+        },
+        {
+          "id": "kmy88jrz4897xe",
+          "name": "Fair Phyllis",
+          "tag": "Chamber Choir",
+          "layoutType": "risers",
+          "view": "director",
+          "layout": {},
+          "placements": [],
+          "partOverrides": {},
+          "notes": "",
+          "kh": {
+            "item": "smci7",
+            "name": "Fair Phyllis",
+            "tag": "Chamber Choir",
+            "gone": false
+          }
+        },
+        {
+          "id": "kmy88jrz48dw7n",
+          "name": "Now Is the Month of Maying",
+          "tag": "Chamber Choir",
+          "layoutType": "risers",
+          "view": "director",
+          "layout": {},
+          "placements": [],
+          "partOverrides": {},
+          "notes": "",
+          "kh": {
+            "item": "smci8",
+            "name": "Now Is the Month of Maying",
+            "tag": "Chamber Choir",
+            "gone": false
+          }
+        },
+        {
+          "id": "kmy88jrz4623t2",
+          "name": "Deep River",
+          "tag": "Concert Choir",
+          "layoutType": "risers",
+          "view": "director",
+          "layout": {
+            "model": "choral",
+            "steps": 3,
+            "units": [
+              {
+                "flipped": false
+              },
+              {
+                "flipped": false
+              },
+              {
+                "flipped": false
+              },
+              {
+                "flipped": false
+              },
+              {
+                "flipped": false
+              }
+            ],
+            "floor": "none",
+            "floor2": "none",
+            "names": true,
+            "markers": [
+              {
+                "id": "kmy88jt21b9r83",
+                "type": "director",
+                "x": 0,
+                "y": 5,
+                "rot": 0,
+                "text": ""
+              }
+            ],
+            "v": 1
+          },
+          "placements": [
+            {
+              "memberId": "kmy88jpznqx5gd",
+              "unit": 0,
+              "step": 2,
+              "u": 0.19230769230769232
+            },
+            {
+              "memberId": "kmy88jpznzvrvn",
+              "unit": 0,
+              "step": 1,
+              "u": 0.2272727272727273
+            },
+            {
+              "memberId": "kmy88jpzndqcmb",
+              "unit": 0,
+              "step": 1,
+              "u": 0.6818181818181819
+            },
+            {
+              "memberId": "kmy88jpzn1549z",
+              "unit": 0,
+              "step": 2,
+              "u": 0.576923076923077
+            },
+            {
+              "memberId": "kmy88jpzn4lbdd",
+              "unit": 0,
+              "step": 0,
+              "u": 0.25
+            },
+            {
+              "memberId": "kmy88jpzosmqs9",
+              "unit": 0,
+              "step": 0,
+              "u": 0.75
+            },
+            {
+              "memberId": "kmy88jpzn4siac",
+              "unit": 1,
+              "step": 0,
+              "u": 0.25000000000000006
+            },
+            {
+              "memberId": "kmy88jpznfjjzf",
+              "unit": 1,
+              "step": 1,
+              "u": 0.1363636363636364
+            },
+            {
+              "memberId": "kmy88jpznswf6m",
+              "unit": 0,
+              "step": 2,
+              "u": 0.9615384615384616
+            },
+            {
+              "memberId": "kmy88jpzo11xfh",
+              "unit": 1,
+              "step": 2,
+              "u": 0.3461538461538462
+            },
+            {
+              "memberId": "kmy88jpzoa96c5",
+              "unit": 1,
+              "step": 0,
+              "u": 0.7500000000000001
+            },
+            {
+              "memberId": "kmy88jpzop6cx9",
+              "unit": 1,
+              "step": 1,
+              "u": 0.590909090909091
+            },
+            {
+              "memberId": "kmy88jpzo3zg93",
+              "unit": 1,
+              "step": 2,
+              "u": 0.7307692307692307
+            },
+            {
+              "memberId": "kmy88jpzof2ros",
+              "unit": 2,
+              "step": 1,
+              "u": 0.04545454545454559
+            },
+            {
+              "memberId": "kmy88jpzotluj3",
+              "unit": 2,
+              "step": 2,
+              "u": 0.11538461538461531
+            },
+            {
+              "memberId": "kmy88jpzqre6fz",
+              "unit": 2,
+              "step": 0,
+              "u": 0.24999999999999986
+            },
+            {
+              "memberId": "kmy88jpzotcz3z",
+              "unit": 2,
+              "step": 2,
+              "u": 0.5000000000000001
+            },
+            {
+              "memberId": "kmy88jpzokf75i",
+              "unit": 2,
+              "step": 0,
+              "u": 0.75
+            },
+            {
+              "memberId": "kmy88jpzof539i",
+              "unit": 2,
+              "step": 1,
+              "u": 0.5000000000000001
+            },
+            {
+              "memberId": "kmy88jpzqk85m4",
+              "unit": 2,
+              "step": 2,
+              "u": 0.8846153846153844
+            },
+            {
+              "memberId": "kmy88jpzq7b6br",
+              "unit": 3,
+              "step": 0,
+              "u": 0.2500000000000002
+            },
+            {
+              "memberId": "kmy88jpzqrbn9e",
+              "unit": 3,
+              "step": 2,
+              "u": 0.2692307692307692
+            },
+            {
+              "memberId": "kmy88jpzq7pat0",
+              "unit": 2,
+              "step": 1,
+              "u": 0.9545454545454549
+            },
+            {
+              "memberId": "kmy88jpzqrlpry",
+              "unit": 3,
+              "step": 1,
+              "u": 0.4090909090909096
+            },
+            {
+              "memberId": "kmy88jpzquvwb3",
+              "unit": 3,
+              "step": 0,
+              "u": 0.7500000000000003
+            },
+            {
+              "memberId": "kmy88jpzqq0cs0",
+              "unit": 3,
+              "step": 2,
+              "u": 0.6538461538461537
+            },
+            {
+              "memberId": "kmy88jpzqbu7pv",
+              "unit": 3,
+              "step": 1,
+              "u": 0.8636363636363641
+            },
+            {
+              "memberId": "kmy88jpzqycnk8",
+              "unit": 4,
+              "step": 2,
+              "u": 0.038461538461538644
+            },
+            {
+              "memberId": "kmy88jpzqt0f1p",
+              "unit": 4,
+              "step": 0,
+              "u": 0.24999999999999986
+            },
+            {
+              "memberId": "kmy88jpzqizvxa",
+              "unit": 4,
+              "step": 1,
+              "u": 0.3181818181818184
+            },
+            {
+              "memberId": "kmy88jpzq0nktk",
+              "unit": 4,
+              "step": 2,
+              "u": 0.4230769230769232
+            },
+            {
+              "memberId": "kmy88jpzqg1jbj",
+              "unit": 4,
+              "step": 1,
+              "u": 0.7727272727272729
+            },
+            {
+              "memberId": "kmy88jpzqsh3d4",
+              "unit": 4,
+              "step": 0,
+              "u": 0.7500000000000003
+            },
+            {
+              "memberId": "kmy88jpzqiw6d7",
+              "unit": 4,
+              "step": 2,
+              "u": 0.8076923076923077
+            }
+          ],
+          "partOverrides": {},
+          "notes": "",
+          "kh": {
+            "item": "smci10",
+            "name": "Deep River",
+            "tag": "Concert Choir",
+            "gone": false
+          }
+        },
+        {
+          "id": "kmy88jrz4sd9ch",
+          "name": "Loch Lomond",
+          "tag": "Concert Choir",
+          "layoutType": "risers",
+          "view": "director",
+          "layout": {
+            "model": "choral",
+            "steps": 3,
+            "units": [
+              {
+                "flipped": false
+              },
+              {
+                "flipped": false
+              },
+              {
+                "flipped": false
+              },
+              {
+                "flipped": false
+              },
+              {
+                "flipped": false
+              }
+            ],
+            "floor": "none",
+            "floor2": "none",
+            "names": true,
+            "markers": [
+              {
+                "id": "kmy88jt5z0mzso",
+                "type": "director",
+                "x": 0,
+                "y": 5,
+                "rot": 0,
+                "text": ""
+              }
+            ],
+            "v": 1
+          },
+          "placements": [
+            {
+              "memberId": "kmy88jpznqx5gd",
+              "unit": 0,
+              "step": 2,
+              "u": 0.19230769230769232
+            },
+            {
+              "memberId": "kmy88jpznzvrvn",
+              "unit": 0,
+              "step": 1,
+              "u": 0.2272727272727273
+            },
+            {
+              "memberId": "kmy88jpzndqcmb",
+              "unit": 0,
+              "step": 1,
+              "u": 0.6818181818181819
+            },
+            {
+              "memberId": "kmy88jpzn1549z",
+              "unit": 0,
+              "step": 2,
+              "u": 0.576923076923077
+            },
+            {
+              "memberId": "kmy88jpzn4lbdd",
+              "unit": 0,
+              "step": 0,
+              "u": 0.25
+            },
+            {
+              "memberId": "kmy88jpzosmqs9",
+              "unit": 0,
+              "step": 0,
+              "u": 0.75
+            },
+            {
+              "memberId": "kmy88jpzn4siac",
+              "unit": 1,
+              "step": 0,
+              "u": 0.25000000000000006
+            },
+            {
+              "memberId": "kmy88jpznfjjzf",
+              "unit": 1,
+              "step": 1,
+              "u": 0.1363636363636364
+            },
+            {
+              "memberId": "kmy88jpznswf6m",
+              "unit": 0,
+              "step": 2,
+              "u": 0.9615384615384616
+            },
+            {
+              "memberId": "kmy88jpzo11xfh",
+              "unit": 1,
+              "step": 2,
+              "u": 0.3461538461538462
+            },
+            {
+              "memberId": "kmy88jpzoa96c5",
+              "unit": 1,
+              "step": 0,
+              "u": 0.7500000000000001
+            },
+            {
+              "memberId": "kmy88jpzop6cx9",
+              "unit": 1,
+              "step": 1,
+              "u": 0.590909090909091
+            },
+            {
+              "memberId": "kmy88jpzo3zg93",
+              "unit": 1,
+              "step": 2,
+              "u": 0.7307692307692307
+            },
+            {
+              "memberId": "kmy88jpzof2ros",
+              "unit": 2,
+              "step": 1,
+              "u": 0.04545454545454559
+            },
+            {
+              "memberId": "kmy88jpzotluj3",
+              "unit": 2,
+              "step": 2,
+              "u": 0.11538461538461531
+            },
+            {
+              "memberId": "kmy88jpzqre6fz",
+              "unit": 2,
+              "step": 0,
+              "u": 0.24999999999999986
+            },
+            {
+              "memberId": "kmy88jpzotcz3z",
+              "unit": 2,
+              "step": 2,
+              "u": 0.5000000000000001
+            },
+            {
+              "memberId": "kmy88jpzokf75i",
+              "unit": 2,
+              "step": 0,
+              "u": 0.75
+            },
+            {
+              "memberId": "kmy88jpzof539i",
+              "unit": 2,
+              "step": 1,
+              "u": 0.5000000000000001
+            },
+            {
+              "memberId": "kmy88jpzqk85m4",
+              "unit": 2,
+              "step": 2,
+              "u": 0.8846153846153844
+            },
+            {
+              "memberId": "kmy88jpzq7b6br",
+              "unit": 3,
+              "step": 0,
+              "u": 0.2500000000000002
+            },
+            {
+              "memberId": "kmy88jpzqrbn9e",
+              "unit": 3,
+              "step": 2,
+              "u": 0.2692307692307692
+            },
+            {
+              "memberId": "kmy88jpzq7pat0",
+              "unit": 2,
+              "step": 1,
+              "u": 0.9545454545454549
+            },
+            {
+              "memberId": "kmy88jpzqrlpry",
+              "unit": 3,
+              "step": 1,
+              "u": 0.4090909090909096
+            },
+            {
+              "memberId": "kmy88jpzquvwb3",
+              "unit": 3,
+              "step": 0,
+              "u": 0.7500000000000003
+            },
+            {
+              "memberId": "kmy88jpzqq0cs0",
+              "unit": 3,
+              "step": 2,
+              "u": 0.6538461538461537
+            },
+            {
+              "memberId": "kmy88jpzqbu7pv",
+              "unit": 3,
+              "step": 1,
+              "u": 0.8636363636363641
+            },
+            {
+              "memberId": "kmy88jpzqycnk8",
+              "unit": 4,
+              "step": 2,
+              "u": 0.038461538461538644
+            },
+            {
+              "memberId": "kmy88jpzqt0f1p",
+              "unit": 4,
+              "step": 0,
+              "u": 0.24999999999999986
+            },
+            {
+              "memberId": "kmy88jpzqizvxa",
+              "unit": 4,
+              "step": 1,
+              "u": 0.3181818181818184
+            },
+            {
+              "memberId": "kmy88jpzq0nktk",
+              "unit": 4,
+              "step": 2,
+              "u": 0.4230769230769232
+            },
+            {
+              "memberId": "kmy88jpzqg1jbj",
+              "unit": 4,
+              "step": 1,
+              "u": 0.7727272727272729
+            },
+            {
+              "memberId": "kmy88jpzqsh3d4",
+              "unit": 4,
+              "step": 0,
+              "u": 0.7500000000000003
+            },
+            {
+              "memberId": "kmy88jpzqiw6d7",
+              "unit": 4,
+              "step": 2,
+              "u": 0.8076923076923077
+            }
+          ],
+          "partOverrides": {},
+          "notes": "",
+          "kh": {
+            "item": "smci11",
+            "name": "Loch Lomond",
+            "tag": "Concert Choir",
+            "gone": false
+          }
+        }
+      ],
+      "mikhoral": {
+        "path": "C:\\MiKollection Sample\\Meadowlark Choral Library\\Meadowlark Choral Library.mikhoral",
+        "rel": "",
+        "libraryId": "hmy88jaoxfoicp",
+        "programId": "smcpspring",
+        "programName": "Spring Concert: Rivers and Roads",
+        "syncedAt": "2026-12-29T04:58:18.593Z"
+      }
+    }
+  ],
+  "tags": [],
+  "savedAt": "2026-12-29T04:58:20.804Z"
+}

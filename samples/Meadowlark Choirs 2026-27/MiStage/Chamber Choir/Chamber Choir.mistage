@@ -1,0 +1,1029 @@
+{
+  "format": "mistage",
+  "version": 1,
+  "id": "kmy88jv2wuykgv",
+  "kind": "choir",
+  "name": "Untitled Ensemble",
+  "parts": [
+    {
+      "id": "kmy88jv2wqqet9",
+      "name": "S1",
+      "color": "#d93a3f"
+    },
+    {
+      "id": "kmy88jv2wg2ya1",
+      "name": "S2",
+      "color": "#f2959a"
+    },
+    {
+      "id": "kmy88jv2w0fuls",
+      "name": "A1",
+      "color": "#e39a1a"
+    },
+    {
+      "id": "kmy88jv2wnwsao",
+      "name": "A2",
+      "color": "#f6d46b"
+    },
+    {
+      "id": "kmy88jv2x321vc",
+      "name": "T1",
+      "color": "#2f9e5b"
+    },
+    {
+      "id": "kmy88jv2x2air7",
+      "name": "T2",
+      "color": "#93d3a2"
+    },
+    {
+      "id": "kmy88jv2xe9vbo",
+      "name": "B1",
+      "color": "#2f6fd0"
+    },
+    {
+      "id": "kmy88jv2xcggfh",
+      "name": "B2",
+      "color": "#8db6f2"
+    }
+  ],
+  "mikastLinks": [
+    {
+      "id": "kmy88jw0qi909u",
+      "path": "C:\\MiKollection Sample\\Meadowlark Choirs 2026-27\\MiKast\\Meadowlark Choirs 2026-27\\Meadowlark Choirs 2026-27.mikast",
+      "prodId": "smcrostermeadow",
+      "prodName": "Meadowlark Choirs 2026-27",
+      "groupId": "smcgcham",
+      "groupName": "Chamber Choir",
+      "savedAt": "2026-12-29T04:58:04.872Z",
+      "lastSync": "2026-12-29T04:58:24.822Z"
+    }
+  ],
+  "mikastLeftOut": [],
+  "members": [
+    {
+      "id": "kmy88jws69tkrh",
+      "first": "Adeline",
+      "last": "Tremaine",
+      "label": "",
+      "role": "",
+      "part": "kmy88jv2wqqet9",
+      "age": "teen",
+      "notes": "",
+      "active": true,
+      "source": "mikast",
+      "mikastId": "smcp01",
+      "mikastProd": "smcrostermeadow",
+      "mikastLinks": [
+        "kmy88jw0qi909u"
+      ],
+      "mikastSection": "S1",
+      "mikastRole": "",
+      "mikastBilling": "",
+      "roleManual": false,
+      "mikastFlag": "",
+      "partManual": false,
+      "height": null,
+      "mikastHeight": 62,
+      "mikastHeightRaw": "5'2\"",
+      "added": "2026-12-29T04:58:24.822Z"
+    },
+    {
+      "id": "kmy88jws6vlcnp",
+      "first": "Chloe",
+      "last": "Winslow",
+      "label": "",
+      "role": "",
+      "part": "kmy88jv2wqqet9",
+      "age": "teen",
+      "notes": "",
+      "active": true,
+      "source": "mikast",
+      "mikastId": "smcp03",
+      "mikastProd": "smcrostermeadow",
+      "mikastLinks": [
+        "kmy88jw0qi909u"
+      ],
+      "mikastSection": "S1",
+      "mikastRole": "",
+      "mikastBilling": "",
+      "roleManual": false,
+      "mikastFlag": "",
+      "partManual": false,
+      "height": null,
+      "mikastHeight": 66,
+      "mikastHeightRaw": "5'6\"",
+      "added": "2026-12-29T04:58:24.822Z"
+    },
+    {
+      "id": "kmy88jws6atsdo",
+      "first": "Elise",
+      "last": "Ellery",
+      "label": "",
+      "role": "",
+      "part": "kmy88jv2wqqet9",
+      "age": "teen",
+      "notes": "",
+      "active": true,
+      "source": "mikast",
+      "mikastId": "smcp05",
+      "mikastProd": "smcrostermeadow",
+      "mikastLinks": [
+        "kmy88jw0qi909u"
+      ],
+      "mikastSection": "S1",
+      "mikastRole": "",
+      "mikastBilling": "",
+      "roleManual": false,
+      "mikastFlag": "",
+      "partManual": false,
+      "height": null,
+      "mikastHeight": 64,
+      "mikastHeightRaw": "5'4\"",
+      "added": "2026-12-29T04:58:24.822Z"
+    },
+    {
+      "id": "kmy88jws62ckx0",
+      "first": "Greta",
+      "last": "Eastman",
+      "label": "",
+      "role": "",
+      "part": "kmy88jv2wg2ya1",
+      "age": "teen",
+      "notes": "",
+      "active": true,
+      "source": "mikast",
+      "mikastId": "smcp07",
+      "mikastProd": "smcrostermeadow",
+      "mikastLinks": [
+        "kmy88jw0qi909u"
+      ],
+      "mikastSection": "S2",
+      "mikastRole": "",
+      "mikastBilling": "",
+      "roleManual": false,
+      "mikastFlag": "",
+      "partManual": false,
+      "height": null,
+      "mikastHeight": 67,
+      "mikastHeightRaw": "5'7\"",
+      "added": "2026-12-29T04:58:24.822Z"
+    },
+    {
+      "id": "kmy88jws6cjth0",
+      "first": "Leila",
+      "last": "Farnsworth",
+      "label": "",
+      "role": "",
+      "part": "kmy88jv2w0fuls",
+      "age": "teen",
+      "notes": "",
+      "active": true,
+      "source": "mikast",
+      "mikastId": "smcp11",
+      "mikastProd": "smcrostermeadow",
+      "mikastLinks": [
+        "kmy88jw0qi909u"
+      ],
+      "mikastSection": "A1",
+      "mikastRole": "",
+      "mikastBilling": "",
+      "roleManual": false,
+      "mikastFlag": "",
+      "partManual": false,
+      "height": null,
+      "mikastHeight": 62,
+      "mikastHeightRaw": "5'2\"",
+      "added": "2026-12-29T04:58:24.822Z"
+    },
+    {
+      "id": "kmy88jws68es6k",
+      "first": "Noemi",
+      "last": "Mbeki",
+      "label": "",
+      "role": "",
+      "part": "kmy88jv2w0fuls",
+      "age": "teen",
+      "notes": "",
+      "active": true,
+      "source": "mikast",
+      "mikastId": "smcp13",
+      "mikastProd": "smcrostermeadow",
+      "mikastLinks": [
+        "kmy88jw0qi909u"
+      ],
+      "mikastSection": "A1",
+      "mikastRole": "",
+      "mikastBilling": "",
+      "roleManual": false,
+      "mikastFlag": "",
+      "partManual": false,
+      "height": null,
+      "mikastHeight": 62,
+      "mikastHeightRaw": "5'2\"",
+      "added": "2026-12-29T04:58:24.822Z"
+    },
+    {
+      "id": "kmy88jws6ieqbw",
+      "first": "Paige",
+      "last": "Bellamy",
+      "label": "",
+      "role": "",
+      "part": "kmy88jv2w0fuls",
+      "age": "teen",
+      "notes": "",
+      "active": true,
+      "source": "mikast",
+      "mikastId": "smcp15",
+      "mikastProd": "smcrostermeadow",
+      "mikastLinks": [
+        "kmy88jw0qi909u"
+      ],
+      "mikastSection": "A1",
+      "mikastRole": "",
+      "mikastBilling": "",
+      "roleManual": false,
+      "mikastFlag": "",
+      "partManual": false,
+      "height": null,
+      "mikastHeight": 61,
+      "mikastHeightRaw": "5'1\"",
+      "added": "2026-12-29T04:58:24.822Z"
+    },
+    {
+      "id": "kmy88jws6g7qtw",
+      "first": "Selah",
+      "last": "Lindholm",
+      "label": "",
+      "role": "",
+      "part": "kmy88jv2wnwsao",
+      "age": "teen",
+      "notes": "",
+      "active": true,
+      "source": "mikast",
+      "mikastId": "smcp17",
+      "mikastProd": "smcrostermeadow",
+      "mikastLinks": [
+        "kmy88jw0qi909u"
+      ],
+      "mikastSection": "A2",
+      "mikastRole": "",
+      "mikastBilling": "",
+      "roleManual": false,
+      "mikastFlag": "",
+      "partManual": false,
+      "height": null,
+      "mikastHeight": 67,
+      "mikastHeightRaw": "5'7\"",
+      "added": "2026-12-29T04:58:24.822Z"
+    },
+    {
+      "id": "kmy88jws698lus",
+      "first": "Anders",
+      "last": "Hollis",
+      "label": "",
+      "role": "",
+      "part": "kmy88jv2x321vc",
+      "age": "teen",
+      "notes": "",
+      "active": true,
+      "source": "mikast",
+      "mikastId": "smcp20",
+      "mikastProd": "smcrostermeadow",
+      "mikastLinks": [
+        "kmy88jw0qi909u"
+      ],
+      "mikastSection": "T1",
+      "mikastRole": "",
+      "mikastBilling": "",
+      "roleManual": false,
+      "mikastFlag": "",
+      "partManual": false,
+      "height": null,
+      "mikastHeight": 68,
+      "mikastHeightRaw": "5'8\"",
+      "added": "2026-12-29T04:58:24.822Z"
+    },
+    {
+      "id": "kmy88jws6pjqz4",
+      "first": "Caleb",
+      "last": "Yamada",
+      "label": "",
+      "role": "",
+      "part": "kmy88jv2x321vc",
+      "age": "teen",
+      "notes": "",
+      "active": true,
+      "source": "mikast",
+      "mikastId": "smcp22",
+      "mikastProd": "smcrostermeadow",
+      "mikastLinks": [
+        "kmy88jw0qi909u"
+      ],
+      "mikastSection": "T1",
+      "mikastRole": "",
+      "mikastBilling": "",
+      "roleManual": false,
+      "mikastFlag": "",
+      "partManual": false,
+      "height": null,
+      "mikastHeight": 69,
+      "mikastHeightRaw": "5'9\"",
+      "added": "2026-12-29T04:58:24.822Z"
+    },
+    {
+      "id": "kmy88jws6egjq0",
+      "first": "Ezra",
+      "last": "Quintero",
+      "label": "",
+      "role": "",
+      "part": "kmy88jv2x2air7",
+      "age": "teen",
+      "notes": "",
+      "active": true,
+      "source": "mikast",
+      "mikastId": "smcp24",
+      "mikastProd": "smcrostermeadow",
+      "mikastLinks": [
+        "kmy88jw0qi909u"
+      ],
+      "mikastSection": "T2",
+      "mikastRole": "",
+      "mikastBilling": "",
+      "roleManual": false,
+      "mikastFlag": "",
+      "partManual": false,
+      "height": null,
+      "mikastHeight": 70,
+      "mikastHeightRaw": "5'10\"",
+      "added": "2026-12-29T04:58:24.822Z"
+    },
+    {
+      "id": "kmy88jws67gh45",
+      "first": "Gideon",
+      "last": "Abernathy",
+      "label": "",
+      "role": "",
+      "part": "kmy88jv2x2air7",
+      "age": "teen",
+      "notes": "",
+      "active": true,
+      "source": "mikast",
+      "mikastId": "smcp26",
+      "mikastProd": "smcrostermeadow",
+      "mikastLinks": [
+        "kmy88jw0qi909u"
+      ],
+      "mikastSection": "T2",
+      "mikastRole": "",
+      "mikastBilling": "",
+      "roleManual": false,
+      "mikastFlag": "",
+      "partManual": false,
+      "height": null,
+      "mikastHeight": 70,
+      "mikastHeightRaw": "5'10\"",
+      "added": "2026-12-29T04:58:24.822Z"
+    },
+    {
+      "id": "kmy88jws68lv1e",
+      "first": "Hugo",
+      "last": "Gupta",
+      "label": "",
+      "role": "",
+      "part": "kmy88jv2xe9vbo",
+      "age": "teen",
+      "notes": "",
+      "active": true,
+      "source": "mikast",
+      "mikastId": "smcp27",
+      "mikastProd": "smcrostermeadow",
+      "mikastLinks": [
+        "kmy88jw0qi909u"
+      ],
+      "mikastSection": "B1",
+      "mikastRole": "",
+      "mikastBilling": "",
+      "roleManual": false,
+      "mikastFlag": "",
+      "partManual": false,
+      "height": null,
+      "mikastHeight": 70,
+      "mikastHeightRaw": "5'10\"",
+      "added": "2026-12-29T04:58:24.822Z"
+    },
+    {
+      "id": "kmy88jws6gnjf2",
+      "first": "Jasper",
+      "last": "Pemberton",
+      "label": "",
+      "role": "",
+      "part": "kmy88jv2xe9vbo",
+      "age": "teen",
+      "notes": "",
+      "active": true,
+      "source": "mikast",
+      "mikastId": "smcp29",
+      "mikastProd": "smcrostermeadow",
+      "mikastLinks": [
+        "kmy88jw0qi909u"
+      ],
+      "mikastSection": "B1",
+      "mikastRole": "",
+      "mikastBilling": "",
+      "roleManual": false,
+      "mikastFlag": "",
+      "partManual": false,
+      "height": null,
+      "mikastHeight": 68,
+      "mikastHeightRaw": "5'8\"",
+      "added": "2026-12-29T04:58:24.822Z"
+    },
+    {
+      "id": "kmy88jws61jkbf",
+      "first": "Lorenzo",
+      "last": "Underhill",
+      "label": "",
+      "role": "",
+      "part": "kmy88jv2xcggfh",
+      "age": "teen",
+      "notes": "",
+      "active": true,
+      "source": "mikast",
+      "mikastId": "smcp31",
+      "mikastProd": "smcrostermeadow",
+      "mikastLinks": [
+        "kmy88jw0qi909u"
+      ],
+      "mikastSection": "B2",
+      "mikastRole": "",
+      "mikastBilling": "",
+      "roleManual": false,
+      "mikastFlag": "",
+      "partManual": false,
+      "height": null,
+      "mikastHeight": 70,
+      "mikastHeightRaw": "5'10\"",
+      "added": "2026-12-29T04:58:24.822Z"
+    },
+    {
+      "id": "kmy88jws643ry2",
+      "first": "Nikhil",
+      "last": "Brightwell",
+      "label": "",
+      "role": "",
+      "part": "kmy88jv2xcggfh",
+      "age": "teen",
+      "notes": "",
+      "active": true,
+      "source": "mikast",
+      "mikastId": "smcp33",
+      "mikastProd": "smcrostermeadow",
+      "mikastLinks": [
+        "kmy88jw0qi909u"
+      ],
+      "mikastSection": "B2",
+      "mikastRole": "",
+      "mikastBilling": "",
+      "roleManual": false,
+      "mikastFlag": "",
+      "partManual": false,
+      "height": null,
+      "mikastHeight": 72,
+      "mikastHeightRaw": "6'0\"",
+      "added": "2026-12-29T04:58:24.822Z"
+    }
+  ],
+  "performances": [
+    {
+      "id": "kmy88jykzoutmm",
+      "name": "Spring Concert: Rivers and Roads",
+      "date": "2027-04-22",
+      "notes": "Venue: Meadowlark High School Auditorium",
+      "share": null,
+      "seating": false,
+      "setups": [
+        {
+          "id": "kmy88jykzvsxai",
+          "name": "How Can I Keep from Singing",
+          "tag": "Concert Choir",
+          "layoutType": "risers",
+          "view": "director",
+          "layout": {},
+          "placements": [],
+          "partOverrides": {},
+          "notes": "",
+          "kh": {
+            "item": "smci2",
+            "name": "How Can I Keep from Singing",
+            "tag": "Concert Choir",
+            "gone": false
+          }
+        },
+        {
+          "id": "kmy88jykzb1sv7",
+          "name": "Shenandoah",
+          "tag": "Concert Choir",
+          "layoutType": "risers",
+          "view": "director",
+          "layout": {},
+          "placements": [],
+          "partOverrides": {},
+          "notes": "",
+          "kh": {
+            "item": "smci3",
+            "name": "Shenandoah",
+            "tag": "Concert Choir",
+            "gone": false
+          }
+        },
+        {
+          "id": "kmy88jykz6lzhi",
+          "name": "Locus iste",
+          "tag": "Concert Choir",
+          "layoutType": "risers",
+          "view": "director",
+          "layout": {},
+          "placements": [],
+          "partOverrides": {},
+          "notes": "",
+          "kh": {
+            "item": "smci4",
+            "name": "Locus iste",
+            "tag": "Concert Choir",
+            "gone": false
+          }
+        },
+        {
+          "id": "kmy88jykz63l4r",
+          "name": "Sing We and Chant It",
+          "tag": "Chamber Choir",
+          "layoutType": "risers",
+          "view": "director",
+          "layout": {
+            "model": "choral",
+            "steps": 3,
+            "units": [
+              {
+                "flipped": false
+              },
+              {
+                "flipped": false
+              },
+              {
+                "flipped": false
+              }
+            ],
+            "floor": "none",
+            "floor2": "none",
+            "names": true,
+            "markers": [
+              {
+                "id": "kmy88jzae9irog",
+                "type": "director",
+                "x": 0,
+                "y": 5,
+                "rot": 0,
+                "text": ""
+              }
+            ],
+            "v": 1
+          },
+          "placements": [
+            {
+              "memberId": "kmy88jws6atsdo",
+              "unit": 0,
+              "step": 1,
+              "u": 0.3
+            },
+            {
+              "memberId": "kmy88jws69tkrh",
+              "unit": 0,
+              "step": 0,
+              "u": 0.3
+            },
+            {
+              "memberId": "kmy88jws6vlcnp",
+              "unit": 0,
+              "step": 2,
+              "u": 0.25000000000000006
+            },
+            {
+              "memberId": "kmy88jws62ckx0",
+              "unit": 0,
+              "step": 2,
+              "u": 0.7500000000000001
+            },
+            {
+              "memberId": "kmy88jws6ieqbw",
+              "unit": 0,
+              "step": 0,
+              "u": 0.8999999999999999
+            },
+            {
+              "memberId": "kmy88jws6cjth0",
+              "unit": 0,
+              "step": 1,
+              "u": 0.8999999999999998
+            },
+            {
+              "memberId": "kmy88jws68es6k",
+              "unit": 1,
+              "step": 2,
+              "u": 0.2500000000000002
+            },
+            {
+              "memberId": "kmy88jws6g7qtw",
+              "unit": 1,
+              "step": 1,
+              "u": 0.4999999999999999
+            },
+            {
+              "memberId": "kmy88jws698lus",
+              "unit": 1,
+              "step": 0,
+              "u": 0.4999999999999999
+            },
+            {
+              "memberId": "kmy88jws6pjqz4",
+              "unit": 1,
+              "step": 2,
+              "u": 0.7500000000000004
+            },
+            {
+              "memberId": "kmy88jws67gh45",
+              "unit": 2,
+              "step": 0,
+              "u": 0.09999999999999995
+            },
+            {
+              "memberId": "kmy88jws6egjq0",
+              "unit": 2,
+              "step": 1,
+              "u": 0.09999999999999967
+            },
+            {
+              "memberId": "kmy88jws68lv1e",
+              "unit": 2,
+              "step": 2,
+              "u": 0.2500000000000002
+            },
+            {
+              "memberId": "kmy88jws6gnjf2",
+              "unit": 2,
+              "step": 0,
+              "u": 0.6999999999999996
+            },
+            {
+              "memberId": "kmy88jws643ry2",
+              "unit": 2,
+              "step": 2,
+              "u": 0.7500000000000004
+            },
+            {
+              "memberId": "kmy88jws61jkbf",
+              "unit": 2,
+              "step": 1,
+              "u": 0.6999999999999997
+            }
+          ],
+          "partOverrides": {},
+          "notes": "",
+          "kh": {
+            "item": "smci6",
+            "name": "Sing We and Chant It",
+            "tag": "Chamber Choir",
+            "gone": false
+          }
+        },
+        {
+          "id": "kmy88jykzw57tz",
+          "name": "Fair Phyllis",
+          "tag": "Chamber Choir",
+          "layoutType": "risers",
+          "view": "director",
+          "layout": {
+            "model": "choral",
+            "steps": 3,
+            "units": [
+              {
+                "flipped": false
+              },
+              {
+                "flipped": false
+              },
+              {
+                "flipped": false
+              }
+            ],
+            "floor": "none",
+            "floor2": "none",
+            "names": true,
+            "markers": [
+              {
+                "id": "kmy88jze3wvsqu",
+                "type": "director",
+                "x": 0,
+                "y": 5,
+                "rot": 0,
+                "text": ""
+              }
+            ],
+            "v": 1
+          },
+          "placements": [
+            {
+              "memberId": "kmy88jws6atsdo",
+              "unit": 0,
+              "step": 1,
+              "u": 0.3
+            },
+            {
+              "memberId": "kmy88jws69tkrh",
+              "unit": 0,
+              "step": 0,
+              "u": 0.3
+            },
+            {
+              "memberId": "kmy88jws6vlcnp",
+              "unit": 0,
+              "step": 2,
+              "u": 0.25000000000000006
+            },
+            {
+              "memberId": "kmy88jws62ckx0",
+              "unit": 0,
+              "step": 2,
+              "u": 0.7500000000000001
+            },
+            {
+              "memberId": "kmy88jws6ieqbw",
+              "unit": 0,
+              "step": 0,
+              "u": 0.8999999999999999
+            },
+            {
+              "memberId": "kmy88jws6cjth0",
+              "unit": 0,
+              "step": 1,
+              "u": 0.8999999999999998
+            },
+            {
+              "memberId": "kmy88jws68es6k",
+              "unit": 1,
+              "step": 2,
+              "u": 0.2500000000000002
+            },
+            {
+              "memberId": "kmy88jws6g7qtw",
+              "unit": 1,
+              "step": 1,
+              "u": 0.4999999999999999
+            },
+            {
+              "memberId": "kmy88jws698lus",
+              "unit": 1,
+              "step": 0,
+              "u": 0.4999999999999999
+            },
+            {
+              "memberId": "kmy88jws6pjqz4",
+              "unit": 1,
+              "step": 2,
+              "u": 0.7500000000000004
+            },
+            {
+              "memberId": "kmy88jws67gh45",
+              "unit": 2,
+              "step": 0,
+              "u": 0.09999999999999995
+            },
+            {
+              "memberId": "kmy88jws6egjq0",
+              "unit": 2,
+              "step": 1,
+              "u": 0.09999999999999967
+            },
+            {
+              "memberId": "kmy88jws68lv1e",
+              "unit": 2,
+              "step": 2,
+              "u": 0.2500000000000002
+            },
+            {
+              "memberId": "kmy88jws6gnjf2",
+              "unit": 2,
+              "step": 0,
+              "u": 0.6999999999999996
+            },
+            {
+              "memberId": "kmy88jws643ry2",
+              "unit": 2,
+              "step": 2,
+              "u": 0.7500000000000004
+            },
+            {
+              "memberId": "kmy88jws61jkbf",
+              "unit": 2,
+              "step": 1,
+              "u": 0.6999999999999997
+            }
+          ],
+          "partOverrides": {},
+          "notes": "",
+          "kh": {
+            "item": "smci7",
+            "name": "Fair Phyllis",
+            "tag": "Chamber Choir",
+            "gone": false
+          }
+        },
+        {
+          "id": "kmy88jykzm501y",
+          "name": "Now Is the Month of Maying",
+          "tag": "Chamber Choir",
+          "layoutType": "risers",
+          "view": "director",
+          "layout": {
+            "model": "choral",
+            "steps": 3,
+            "units": [
+              {
+                "flipped": false
+              },
+              {
+                "flipped": false
+              },
+              {
+                "flipped": false
+              }
+            ],
+            "floor": "none",
+            "floor2": "none",
+            "names": true,
+            "markers": [
+              {
+                "id": "kmy88jzhqgofx5",
+                "type": "director",
+                "x": 0,
+                "y": 5,
+                "rot": 0,
+                "text": ""
+              }
+            ],
+            "v": 1
+          },
+          "placements": [
+            {
+              "memberId": "kmy88jws6atsdo",
+              "unit": 0,
+              "step": 1,
+              "u": 0.3
+            },
+            {
+              "memberId": "kmy88jws69tkrh",
+              "unit": 0,
+              "step": 0,
+              "u": 0.3
+            },
+            {
+              "memberId": "kmy88jws6vlcnp",
+              "unit": 0,
+              "step": 2,
+              "u": 0.25000000000000006
+            },
+            {
+              "memberId": "kmy88jws62ckx0",
+              "unit": 0,
+              "step": 2,
+              "u": 0.7500000000000001
+            },
+            {
+              "memberId": "kmy88jws6ieqbw",
+              "unit": 0,
+              "step": 0,
+              "u": 0.8999999999999999
+            },
+            {
+              "memberId": "kmy88jws6cjth0",
+              "unit": 0,
+              "step": 1,
+              "u": 0.8999999999999998
+            },
+            {
+              "memberId": "kmy88jws68es6k",
+              "unit": 1,
+              "step": 2,
+              "u": 0.2500000000000002
+            },
+            {
+              "memberId": "kmy88jws6g7qtw",
+              "unit": 1,
+              "step": 1,
+              "u": 0.4999999999999999
+            },
+            {
+              "memberId": "kmy88jws698lus",
+              "unit": 1,
+              "step": 0,
+              "u": 0.4999999999999999
+            },
+            {
+              "memberId": "kmy88jws6pjqz4",
+              "unit": 1,
+              "step": 2,
+              "u": 0.7500000000000004
+            },
+            {
+              "memberId": "kmy88jws67gh45",
+              "unit": 2,
+              "step": 0,
+              "u": 0.09999999999999995
+            },
+            {
+              "memberId": "kmy88jws6egjq0",
+              "unit": 2,
+              "step": 1,
+              "u": 0.09999999999999967
+            },
+            {
+              "memberId": "kmy88jws68lv1e",
+              "unit": 2,
+              "step": 2,
+              "u": 0.2500000000000002
+            },
+            {
+              "memberId": "kmy88jws6gnjf2",
+              "unit": 2,
+              "step": 0,
+              "u": 0.6999999999999996
+            },
+            {
+              "memberId": "kmy88jws643ry2",
+              "unit": 2,
+              "step": 2,
+              "u": 0.7500000000000004
+            },
+            {
+              "memberId": "kmy88jws61jkbf",
+              "unit": 2,
+              "step": 1,
+              "u": 0.6999999999999997
+            }
+          ],
+          "partOverrides": {},
+          "notes": "",
+          "kh": {
+            "item": "smci8",
+            "name": "Now Is the Month of Maying",
+            "tag": "Chamber Choir",
+            "gone": false
+          }
+        },
+        {
+          "id": "kmy88jykzgw81o",
+          "name": "Deep River",
+          "tag": "Concert Choir",
+          "layoutType": "risers",
+          "view": "director",
+          "layout": {},
+          "placements": [],
+          "partOverrides": {},
+          "notes": "",
+          "kh": {
+            "item": "smci10",
+            "name": "Deep River",
+            "tag": "Concert Choir",
+            "gone": false
+          }
+        },
+        {
+          "id": "kmy88jykzybcv2",
+          "name": "Loch Lomond",
+          "tag": "Concert Choir",
+          "layoutType": "risers",
+          "view": "director",
+          "layout": {},
+          "placements": [],
+          "partOverrides": {},
+          "notes": "",
+          "kh": {
+            "item": "smci11",
+            "name": "Loch Lomond",
+            "tag": "Concert Choir",
+            "gone": false
+          }
+        }
+      ],
+      "mikhoral": {
+        "path": "C:\\MiKollection Sample\\Meadowlark Choral Library\\Meadowlark Choral Library.mikhoral",
+        "rel": "",
+        "libraryId": "hmy88jaoxfoicp",
+        "programId": "smcpspring",
+        "programName": "Spring Concert: Rivers and Roads",
+        "syncedAt": "2026-12-29T04:58:27.155Z"
+      }
+    }
+  ],
+  "tags": [],
+  "savedAt": "2026-12-29T04:58:28.990Z"
+}

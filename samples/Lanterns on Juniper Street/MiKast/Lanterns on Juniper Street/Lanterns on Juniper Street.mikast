@@ -1,0 +1,1641 @@
+{
+  "format": "mikast",
+  "version": 1,
+  "id": "smpprodjuniper",
+  "name": "Lanterns on Juniper Street",
+  "measUnit": "in",
+  "numbers": {
+    "mode": "random"
+  },
+  "groups": [
+    {
+      "id": "smpgcast",
+      "name": "Cast"
+    },
+    {
+      "id": "smpgdance",
+      "name": "Dancers"
+    },
+    {
+      "id": "smpgcrew",
+      "name": "Crew"
+    },
+    {
+      "id": "smpgteam",
+      "name": "Creative Team"
+    }
+  ],
+  "people": [
+    {
+      "id": "smpp01",
+      "first": "Nora",
+      "last": "Whitlock",
+      "display": "",
+      "pronouns": "she/her",
+      "number": "52445",
+      "role": "June Abbott",
+      "section": "Soprano",
+      "billing": "principal",
+      "groups": [
+        "smpgcast"
+      ],
+      "phone": "(573)555-0110",
+      "email": "nora.whitlock@example.com",
+      "notes": "",
+      "active": true,
+      "headshot": {
+        "path": "headshots/smpp01.jpg"
+      },
+      "meas": {
+        "height": "5'5\"",
+        "chest": "39",
+        "waist": "32",
+        "head": "21.5",
+        "inseam": "30",
+        "shoe": "11",
+        "measDate": "2027-01-09",
+        "measBy": "Rosalind"
+      },
+      "added": "2026-12-01T10:00:00.000Z"
+    },
+    {
+      "id": "smpp02",
+      "first": "Elliot",
+      "last": "Farrow",
+      "display": "",
+      "pronouns": "he/him",
+      "number": "29772",
+      "role": "Theo Marsh",
+      "section": "Tenor",
+      "billing": "principal",
+      "groups": [
+        "smpgcast"
+      ],
+      "phone": "(573)555-0111",
+      "email": "elliot.farrow@example.com",
+      "notes": "",
+      "active": true,
+      "headshot": {
+        "path": "headshots/smpp02.jpg"
+      },
+      "meas": {
+        "height": "5'11\"",
+        "chest": "35",
+        "waist": "35",
+        "head": "21.5",
+        "inseam": "30",
+        "shoe": "7",
+        "measDate": "2027-01-09",
+        "measBy": "Rosalind"
+      },
+      "added": "2026-12-01T10:01:00.000Z"
+    },
+    {
+      "id": "smpp03",
+      "first": "Marguerite",
+      "last": "Sloan",
+      "display": "",
+      "pronouns": "she/her",
+      "number": "61750",
+      "role": "Mrs. Ogilvie",
+      "section": "Alto",
+      "billing": "principal",
+      "groups": [
+        "smpgcast"
+      ],
+      "phone": "(573)555-0112",
+      "email": "marguerite.sloan@example.com",
+      "notes": "Allergic to peanuts.",
+      "active": true,
+      "headshot": {
+        "path": "headshots/smpp03.jpg"
+      },
+      "meas": {
+        "height": "5'4\"",
+        "chest": "33",
+        "waist": "27",
+        "head": "21.5",
+        "inseam": "30",
+        "shoe": "8",
+        "measDate": "2027-01-09",
+        "measBy": "Rosalind"
+      },
+      "added": "2026-12-01T10:02:00.000Z"
+    },
+    {
+      "id": "smpp04",
+      "first": "Desmond",
+      "last": "Achebe",
+      "display": "",
+      "pronouns": "he/him",
+      "number": "95319",
+      "role": "Old Silas",
+      "section": "Baritone",
+      "billing": "principal",
+      "groups": [
+        "smpgcast"
+      ],
+      "phone": "(573)555-0113",
+      "email": "desmond.achebe@example.com",
+      "notes": "",
+      "active": true,
+      "headshot": {
+        "path": "headshots/smpp04.jpg"
+      },
+      "meas": {
+        "height": "6'0\"",
+        "chest": "36",
+        "waist": "35",
+        "head": "22",
+        "inseam": "30",
+        "shoe": "11",
+        "measDate": "2027-01-09",
+        "measBy": "Rosalind"
+      },
+      "added": "2026-12-01T10:03:00.000Z"
+    },
+    {
+      "id": "smpp05",
+      "first": "Harold",
+      "last": "Pinkney",
+      "display": "",
+      "pronouns": "he/him",
+      "number": "16328",
+      "role": "Mayor Pettibone",
+      "section": "Baritone",
+      "billing": "supporting",
+      "groups": [
+        "smpgcast"
+      ],
+      "phone": "(573)555-0114",
+      "email": "harold.pinkney@example.com",
+      "notes": "",
+      "active": true,
+      "headshot": {
+        "path": "headshots/smpp05.jpg"
+      },
+      "meas": {
+        "height": "5'9\"",
+        "chest": "36",
+        "waist": "30",
+        "head": "21.5",
+        "inseam": "33",
+        "shoe": "10",
+        "measDate": "2027-01-09",
+        "measBy": "Rosalind"
+      },
+      "added": "2026-12-01T10:04:00.000Z"
+    },
+    {
+      "id": "smpp06",
+      "first": "Priya",
+      "last": "Raman",
+      "display": "",
+      "pronouns": "she/her",
+      "number": "19494",
+      "role": "Clara Vane",
+      "section": "Soprano",
+      "billing": "supporting",
+      "groups": [
+        "smpgcast",
+        "smpgdance"
+      ],
+      "phone": "(573)555-0115",
+      "email": "priya.raman@example.com",
+      "notes": "",
+      "active": true,
+      "headshot": {
+        "path": "headshots/smpp06.jpg"
+      },
+      "meas": {
+        "height": "5'6\"",
+        "chest": "42",
+        "waist": "30",
+        "head": "22.5",
+        "inseam": "34",
+        "shoe": "11",
+        "measDate": "2027-01-09",
+        "measBy": "Rosalind"
+      },
+      "added": "2026-12-01T10:05:00.000Z"
+    },
+    {
+      "id": "smpp07",
+      "first": "Tobias",
+      "last": "Lindqvist",
+      "display": "",
+      "pronouns": "he/him",
+      "number": "80239",
+      "role": "Officer Finch",
+      "section": "Tenor",
+      "billing": "supporting",
+      "groups": [
+        "smpgcast"
+      ],
+      "phone": "(573)555-0116",
+      "email": "tobias.lindqvist@example.com",
+      "notes": "",
+      "active": true,
+      "headshot": {
+        "path": "headshots/smpp07.jpg"
+      },
+      "meas": {
+        "height": "6'1\"",
+        "chest": "42",
+        "waist": "27",
+        "head": "23",
+        "inseam": "34",
+        "shoe": "9",
+        "measDate": "2027-01-09",
+        "measBy": "Rosalind"
+      },
+      "added": "2026-12-01T10:06:00.000Z"
+    },
+    {
+      "id": "smpp08",
+      "first": "Lucia",
+      "last": "Marrero",
+      "display": "",
+      "pronouns": "she/her",
+      "number": "22337",
+      "role": "Dot",
+      "section": "Alto",
+      "billing": "supporting",
+      "groups": [
+        "smpgcast",
+        "smpgdance"
+      ],
+      "phone": "(573)555-0117",
+      "email": "lucia.marrero@example.com",
+      "notes": "Rides with Mateo.",
+      "active": true,
+      "headshot": {
+        "path": "headshots/smpp08.jpg"
+      },
+      "meas": {
+        "height": "5'2\"",
+        "chest": "38",
+        "waist": "28",
+        "head": "23",
+        "inseam": "33",
+        "shoe": "7",
+        "measDate": "2027-01-09",
+        "measBy": "Rosalind"
+      },
+      "added": "2026-12-01T10:07:00.000Z"
+    },
+    {
+      "id": "smpp09",
+      "first": "Mateo",
+      "last": "Marrero",
+      "display": "",
+      "pronouns": "he/him",
+      "number": "57931",
+      "role": "Dash",
+      "section": "Tenor",
+      "billing": "supporting",
+      "groups": [
+        "smpgcast",
+        "smpgdance"
+      ],
+      "phone": "(573)555-0118",
+      "email": "mateo.marrero@example.com",
+      "notes": "",
+      "active": true,
+      "headshot": {
+        "path": "headshots/smpp09.jpg"
+      },
+      "meas": {
+        "height": "5'3\"",
+        "chest": "36",
+        "waist": "31",
+        "head": "23",
+        "inseam": "29",
+        "shoe": "8",
+        "measDate": "2027-01-09",
+        "measBy": "Rosalind"
+      },
+      "added": "2026-12-01T10:08:00.000Z"
+    },
+    {
+      "id": "smpp10",
+      "first": "Wren",
+      "last": "Castellano",
+      "display": "",
+      "pronouns": "they/them",
+      "number": "86387",
+      "role": "Newsie / Ensemble",
+      "section": "Alto",
+      "billing": "chorus",
+      "groups": [
+        "smpgcast",
+        "smpgdance"
+      ],
+      "phone": "(573)555-0119",
+      "email": "wren.castellano@example.com",
+      "notes": "",
+      "active": true,
+      "headshot": {
+        "path": "headshots/smpp10.jpg"
+      },
+      "meas": {
+        "height": "5'4\"",
+        "chest": "40",
+        "waist": "35",
+        "head": "22.5",
+        "inseam": "30",
+        "shoe": "8",
+        "measDate": "2027-01-09",
+        "measBy": "Rosalind"
+      },
+      "added": "2026-12-01T10:09:00.000Z"
+    },
+    {
+      "id": "smpp11",
+      "first": "Grace",
+      "last": "Okafor",
+      "display": "",
+      "pronouns": "she/her",
+      "number": "17602",
+      "role": "Lamplighter / Ensemble",
+      "section": "Soprano",
+      "billing": "chorus",
+      "groups": [
+        "smpgcast",
+        "smpgdance"
+      ],
+      "phone": "(573)555-0120",
+      "email": "grace.okafor@example.com",
+      "notes": "",
+      "active": true,
+      "headshot": {
+        "path": "headshots/smpp11.jpg"
+      },
+      "meas": {
+        "height": "5'7\"",
+        "chest": "42",
+        "waist": "26",
+        "head": "23",
+        "inseam": "31",
+        "shoe": "11",
+        "measDate": "2027-01-09",
+        "measBy": "Rosalind"
+      },
+      "added": "2026-12-01T10:10:00.000Z"
+    },
+    {
+      "id": "smpp12",
+      "first": "Simon",
+      "last": "Beckett",
+      "display": "",
+      "pronouns": "he/him",
+      "number": "76510",
+      "role": "Baker / Ensemble",
+      "section": "Baritone",
+      "billing": "chorus",
+      "groups": [
+        "smpgcast"
+      ],
+      "phone": "(573)555-0121",
+      "email": "simon.beckett@example.com",
+      "notes": "",
+      "active": true,
+      "headshot": {
+        "path": "headshots/smpp12.jpg"
+      },
+      "meas": {
+        "height": "5'10\"",
+        "chest": "40",
+        "waist": "34",
+        "head": "23",
+        "inseam": "31",
+        "shoe": "11",
+        "measDate": "2027-01-09",
+        "measBy": "Rosalind"
+      },
+      "added": "2026-12-01T10:11:00.000Z"
+    },
+    {
+      "id": "smpp13",
+      "first": "Hana",
+      "last": "Ishikawa",
+      "display": "",
+      "pronouns": "she/her",
+      "number": "38140",
+      "role": "Ensemble",
+      "section": "Soprano",
+      "billing": "chorus",
+      "groups": [
+        "smpgcast",
+        "smpgdance"
+      ],
+      "phone": "(573)555-0122",
+      "email": "hana.ishikawa@example.com",
+      "notes": "Leaves by 8:30 on Tuesdays.",
+      "active": true,
+      "headshot": {
+        "path": "headshots/smpp13.jpg"
+      },
+      "meas": {
+        "height": "5'3\"",
+        "chest": "40",
+        "waist": "30",
+        "head": "22.5",
+        "inseam": "29",
+        "shoe": "10",
+        "measDate": "2027-01-09",
+        "measBy": "Rosalind"
+      },
+      "added": "2026-12-01T10:12:00.000Z"
+    },
+    {
+      "id": "smpp14",
+      "first": "Peter",
+      "last": "Vandermeer",
+      "display": "",
+      "pronouns": "he/him",
+      "number": "14914",
+      "role": "Ensemble",
+      "section": "Tenor",
+      "billing": "chorus",
+      "groups": [
+        "smpgcast"
+      ],
+      "phone": "(573)555-0123",
+      "email": "peter.vandermeer@example.com",
+      "notes": "",
+      "active": true,
+      "headshot": {
+        "path": "headshots/smpp14.jpg"
+      },
+      "meas": {
+        "height": "6'2\""
+      },
+      "added": "2026-12-01T10:13:00.000Z"
+    },
+    {
+      "id": "smpp15",
+      "first": "Alma",
+      "last": "Reyes",
+      "display": "",
+      "pronouns": "she/her",
+      "number": "21265",
+      "role": "Ensemble",
+      "section": "Alto",
+      "billing": "chorus",
+      "groups": [
+        "smpgcast",
+        "smpgdance"
+      ],
+      "phone": "(573)555-0124",
+      "email": "alma.reyes@example.com",
+      "notes": "",
+      "active": true,
+      "headshot": {
+        "path": "headshots/smpp15.jpg"
+      },
+      "meas": {
+        "height": "5'5\"",
+        "chest": "34",
+        "waist": "35",
+        "head": "22",
+        "inseam": "30",
+        "shoe": "9",
+        "measDate": "2027-01-09",
+        "measBy": "Rosalind"
+      },
+      "added": "2026-12-01T10:14:00.000Z"
+    },
+    {
+      "id": "smpp16",
+      "first": "Calvin",
+      "last": "Tate",
+      "display": "",
+      "pronouns": "he/him",
+      "number": "66838",
+      "role": "Ensemble",
+      "section": "Baritone",
+      "billing": "chorus",
+      "groups": [
+        "smpgcast",
+        "smpgdance"
+      ],
+      "phone": "(573)555-0125",
+      "email": "calvin.tate@example.com",
+      "notes": "",
+      "active": true,
+      "headshot": {
+        "path": "headshots/smpp16.jpg"
+      },
+      "meas": {
+        "height": "5'8\"",
+        "chest": "36",
+        "waist": "26",
+        "head": "21.5",
+        "inseam": "29",
+        "shoe": "8",
+        "measDate": "2027-01-09",
+        "measBy": "Rosalind"
+      },
+      "added": "2026-12-01T10:15:00.000Z"
+    },
+    {
+      "id": "smpp17",
+      "first": "Ivy",
+      "last": "Thornbury",
+      "display": "",
+      "pronouns": "she/her",
+      "number": "64810",
+      "role": "Ensemble",
+      "section": "Soprano",
+      "billing": "chorus",
+      "groups": [
+        "smpgcast"
+      ],
+      "phone": "(573)555-0126",
+      "email": "ivy.thornbury@example.com",
+      "notes": "",
+      "active": true,
+      "headshot": {
+        "path": "headshots/smpp17.jpg"
+      },
+      "meas": {
+        "height": "5'6\""
+      },
+      "added": "2026-12-01T10:16:00.000Z"
+    },
+    {
+      "id": "smpp18",
+      "first": "Jonah",
+      "last": "Feldman",
+      "display": "",
+      "pronouns": "he/him",
+      "number": "19156",
+      "role": "Ensemble",
+      "section": "Tenor",
+      "billing": "chorus",
+      "groups": [
+        "smpgcast"
+      ],
+      "phone": "(573)555-0127",
+      "email": "jonah.feldman@example.com",
+      "notes": "",
+      "active": true,
+      "headshot": {
+        "path": "headshots/smpp18.jpg"
+      },
+      "meas": {
+        "height": "5'9\"",
+        "chest": "41",
+        "waist": "32",
+        "head": "22.5",
+        "inseam": "30",
+        "shoe": "9",
+        "measDate": "2027-01-09",
+        "measBy": "Rosalind"
+      },
+      "added": "2026-12-01T10:17:00.000Z"
+    },
+    {
+      "id": "smpp19",
+      "first": "Beatrice",
+      "last": "Quill",
+      "display": "",
+      "pronouns": "she/her",
+      "number": "41544",
+      "role": "Director",
+      "section": "",
+      "billing": "",
+      "groups": [
+        "smpgteam"
+      ],
+      "phone": "(573)555-0128",
+      "email": "beatrice.quill@example.com",
+      "notes": "",
+      "active": true,
+      "headshot": {
+        "path": "headshots/smpp19.jpg"
+      },
+      "meas": {},
+      "added": "2026-12-01T10:18:00.000Z"
+    },
+    {
+      "id": "smpp20",
+      "first": "Omar",
+      "last": "Haddad",
+      "display": "",
+      "pronouns": "he/him",
+      "number": "21889",
+      "role": "Music Director",
+      "section": "",
+      "billing": "",
+      "groups": [
+        "smpgteam"
+      ],
+      "phone": "(573)555-0129",
+      "email": "omar.haddad@example.com",
+      "notes": "",
+      "active": true,
+      "headshot": {
+        "path": "headshots/smpp20.jpg"
+      },
+      "meas": {},
+      "added": "2026-12-01T10:19:00.000Z"
+    },
+    {
+      "id": "smpp21",
+      "first": "Fiona",
+      "last": "Drummond",
+      "display": "",
+      "pronouns": "she/her",
+      "number": "82226",
+      "role": "Choreographer",
+      "section": "",
+      "billing": "",
+      "groups": [
+        "smpgteam"
+      ],
+      "phone": "(573)555-0130",
+      "email": "fiona.drummond@example.com",
+      "notes": "",
+      "active": true,
+      "headshot": {
+        "path": "headshots/smpp21.jpg"
+      },
+      "meas": {},
+      "added": "2026-12-01T10:20:00.000Z"
+    },
+    {
+      "id": "smpp22",
+      "first": "Rosalind",
+      "last": "Meeks",
+      "display": "",
+      "pronouns": "she/her",
+      "number": "65642",
+      "role": "Costume Designer",
+      "section": "",
+      "billing": "",
+      "groups": [
+        "smpgteam"
+      ],
+      "phone": "(573)555-0131",
+      "email": "rosalind.meeks@example.com",
+      "notes": "",
+      "active": true,
+      "headshot": {
+        "path": "headshots/smpp22.jpg"
+      },
+      "meas": {},
+      "added": "2026-12-01T10:21:00.000Z"
+    },
+    {
+      "id": "smpp23",
+      "first": "Dana",
+      "last": "Kowalski",
+      "display": "",
+      "pronouns": "she/her",
+      "number": "17747",
+      "role": "Stage Manager",
+      "section": "",
+      "billing": "",
+      "groups": [
+        "smpgcrew"
+      ],
+      "phone": "(573)555-0132",
+      "email": "dana.kowalski@example.com",
+      "notes": "",
+      "active": true,
+      "headshot": {
+        "path": "headshots/smpp23.jpg"
+      },
+      "meas": {},
+      "added": "2026-12-01T10:22:00.000Z"
+    },
+    {
+      "id": "smpp24",
+      "first": "Marcus",
+      "last": "Bell",
+      "display": "",
+      "pronouns": "he/him",
+      "number": "84115",
+      "role": "Light Operator",
+      "section": "",
+      "billing": "",
+      "groups": [
+        "smpgcrew"
+      ],
+      "phone": "(573)555-0133",
+      "email": "marcus.bell@example.com",
+      "notes": "",
+      "active": true,
+      "headshot": {
+        "path": "headshots/smpp24.jpg"
+      },
+      "meas": {},
+      "added": "2026-12-01T10:23:00.000Z"
+    },
+    {
+      "id": "smpp25",
+      "first": "Junie",
+      "last": "Park",
+      "display": "",
+      "pronouns": "she/her",
+      "number": "26226",
+      "role": "Sound Operator",
+      "section": "",
+      "billing": "",
+      "groups": [
+        "smpgcrew"
+      ],
+      "phone": "(573)555-0134",
+      "email": "junie.park@example.com",
+      "notes": "",
+      "active": true,
+      "headshot": {
+        "path": "headshots/smpp25.jpg"
+      },
+      "meas": {},
+      "added": "2026-12-01T10:24:00.000Z"
+    },
+    {
+      "id": "smpp26",
+      "first": "Theresa",
+      "last": "Lund",
+      "display": "",
+      "pronouns": "she/her",
+      "number": "39260",
+      "role": "Followspot",
+      "section": "",
+      "billing": "",
+      "groups": [
+        "smpgcrew"
+      ],
+      "phone": "(573)555-0135",
+      "email": "theresa.lund@example.com",
+      "notes": "",
+      "active": true,
+      "headshot": {
+        "path": "headshots/smpp26.jpg"
+      },
+      "meas": {},
+      "added": "2026-12-01T10:25:00.000Z"
+    },
+    {
+      "id": "smpp27",
+      "first": "Rafael",
+      "last": "Ortiz",
+      "display": "",
+      "pronouns": "he/him",
+      "number": "92657",
+      "role": "Deck Crew",
+      "section": "",
+      "billing": "",
+      "groups": [
+        "smpgcrew"
+      ],
+      "phone": "(573)555-0136",
+      "email": "rafael.ortiz@example.com",
+      "notes": "",
+      "active": true,
+      "headshot": {
+        "path": "headshots/smpp27.jpg"
+      },
+      "meas": {},
+      "added": "2026-12-01T10:26:00.000Z"
+    }
+  ],
+  "calls": [
+    {
+      "id": "smpc01",
+      "date": "2027-01-05",
+      "kind": "Rehearsal",
+      "start": "18:30",
+      "end": "21:00",
+      "show": "",
+      "place": "Rehearsal Hall",
+      "work": "Read-through",
+      "groups": [
+        "smpgcast",
+        "smpgteam"
+      ],
+      "people": [],
+      "notCalled": [],
+      "notes": "",
+      "absentAt": "18:15"
+    },
+    {
+      "id": "smpc02",
+      "date": "2027-01-07",
+      "kind": "Rehearsal",
+      "start": "18:30",
+      "end": "21:00",
+      "show": "",
+      "place": "Rehearsal Hall",
+      "work": "Music: Act I",
+      "groups": [
+        "smpgcast"
+      ],
+      "people": [],
+      "notCalled": [],
+      "notes": "",
+      "absentAt": "18:15"
+    },
+    {
+      "id": "smpc03",
+      "date": "2027-01-12",
+      "kind": "Rehearsal",
+      "start": "18:30",
+      "end": "21:00",
+      "show": "",
+      "place": "Main Stage",
+      "work": "Block Act I, scenes 1–2",
+      "groups": [
+        "smpgcast"
+      ],
+      "people": [],
+      "notCalled": [],
+      "notes": "",
+      "absentAt": "18:15"
+    },
+    {
+      "id": "smpc04",
+      "date": "2027-01-14",
+      "kind": "Rehearsal",
+      "start": "18:30",
+      "end": "21:00",
+      "show": "",
+      "place": "Studio B",
+      "work": "Dance: Lantern Parade",
+      "groups": [
+        "smpgdance"
+      ],
+      "people": [],
+      "notCalled": [],
+      "notes": "",
+      "absentAt": "18:15"
+    },
+    {
+      "id": "smpc05",
+      "date": "2027-01-19",
+      "kind": "Rehearsal",
+      "start": "18:30",
+      "end": "21:00",
+      "show": "",
+      "place": "Main Stage",
+      "work": "Block Act I, scenes 3–4",
+      "groups": [
+        "smpgcast"
+      ],
+      "people": [],
+      "notCalled": [],
+      "notes": "",
+      "absentAt": "18:15"
+    },
+    {
+      "id": "smpc06",
+      "date": "2027-01-21",
+      "kind": "Rehearsal",
+      "start": "18:30",
+      "end": "21:00",
+      "show": "",
+      "place": "Rehearsal Hall",
+      "work": "Music: Act II",
+      "groups": [
+        "smpgcast"
+      ],
+      "people": [],
+      "notCalled": [],
+      "notes": "",
+      "absentAt": "18:15"
+    },
+    {
+      "id": "smpc07",
+      "date": "2027-01-26",
+      "kind": "Rehearsal",
+      "start": "18:30",
+      "end": "21:00",
+      "show": "",
+      "place": "Main Stage",
+      "work": "Block Act II",
+      "groups": [
+        "smpgcast"
+      ],
+      "people": [],
+      "notCalled": [],
+      "notes": "",
+      "absentAt": "18:15"
+    },
+    {
+      "id": "smpc08",
+      "date": "2027-02-02",
+      "kind": "Rehearsal",
+      "start": "18:30",
+      "end": "21:00",
+      "show": "",
+      "place": "Main Stage",
+      "work": "Run Act I",
+      "groups": [
+        "smpgcast",
+        "smpgcrew"
+      ],
+      "people": [],
+      "notCalled": [],
+      "notes": "",
+      "absentAt": "18:15"
+    },
+    {
+      "id": "smpc09",
+      "date": "2027-02-09",
+      "kind": "Rehearsal",
+      "start": "18:30",
+      "end": "21:00",
+      "show": "",
+      "place": "Main Stage",
+      "work": "Run Act II",
+      "groups": [
+        "smpgcast",
+        "smpgcrew"
+      ],
+      "people": [],
+      "notCalled": [],
+      "notes": "",
+      "absentAt": "18:15"
+    },
+    {
+      "id": "smpc10",
+      "date": "2027-02-16",
+      "kind": "Rehearsal",
+      "start": "18:30",
+      "end": "21:00",
+      "show": "",
+      "place": "Main Stage",
+      "work": "Full run",
+      "groups": [
+        "smpgcast",
+        "smpgcrew"
+      ],
+      "people": [],
+      "notCalled": [],
+      "notes": "",
+      "absentAt": "18:15"
+    },
+    {
+      "id": "smpc11",
+      "date": "2027-02-20",
+      "kind": "Tech",
+      "start": "10:00",
+      "end": "18:00",
+      "show": "",
+      "place": "Main Stage",
+      "work": "Cue to cue",
+      "groups": [
+        "smpgcast",
+        "smpgcrew"
+      ],
+      "people": [],
+      "notCalled": [],
+      "notes": "",
+      "absentAt": "09:45"
+    },
+    {
+      "id": "smpc12",
+      "date": "2027-02-24",
+      "kind": "Dress",
+      "start": "18:00",
+      "end": "22:00",
+      "show": "",
+      "place": "Main Stage",
+      "work": "Dress rehearsal",
+      "groups": [
+        "smpgcast",
+        "smpgcrew"
+      ],
+      "people": [],
+      "notCalled": [],
+      "notes": "",
+      "absentAt": "17:45"
+    },
+    {
+      "id": "smpc13",
+      "date": "2027-02-26",
+      "kind": "Performance",
+      "start": "18:00",
+      "end": "22:00",
+      "show": "19:30",
+      "place": "Main Stage",
+      "work": "",
+      "groups": [
+        "smpgcast",
+        "smpgcrew"
+      ],
+      "people": [],
+      "notCalled": [],
+      "notes": "",
+      "absentAt": "19:00"
+    },
+    {
+      "id": "smpc14",
+      "date": "2027-02-27",
+      "kind": "Performance",
+      "start": "18:00",
+      "end": "22:00",
+      "show": "19:30",
+      "place": "Main Stage",
+      "work": "",
+      "groups": [
+        "smpgcast",
+        "smpgcrew"
+      ],
+      "people": [],
+      "notCalled": [],
+      "notes": "",
+      "absentAt": "19:00"
+    }
+  ],
+  "mics": {
+    "count": 16,
+    "plots": [
+      {
+        "id": "smpmain",
+        "name": "Main",
+        "rows": {
+          "1": {
+            "p": "smpp01",
+            "note": ""
+          },
+          "2": {
+            "p": "smpp02",
+            "note": ""
+          },
+          "3": {
+            "p": "smpp03",
+            "note": ""
+          },
+          "4": {
+            "p": "smpp04",
+            "note": ""
+          },
+          "5": {
+            "p": "smpp05",
+            "note": ""
+          },
+          "6": {
+            "p": "smpp06",
+            "note": ""
+          },
+          "7": {
+            "p": "smpp07",
+            "note": ""
+          },
+          "8": {
+            "p": "smpp08",
+            "note": ""
+          },
+          "9": {
+            "p": "smpp09",
+            "note": ""
+          },
+          "10": {
+            "p": "smpp10",
+            "note": ""
+          },
+          "11": {
+            "p": "smpp11",
+            "note": ""
+          },
+          "12": {
+            "p": "smpp12",
+            "note": ""
+          }
+        }
+      }
+    ]
+  },
+  "link": {
+    "v": 1,
+    "calls": [
+      {
+        "id": "smpc01",
+        "date": "2027-01-05",
+        "kind": "Rehearsal",
+        "start": "18:30",
+        "end": "21:00",
+        "show": "",
+        "place": "Rehearsal Hall",
+        "work": "Read-through",
+        "called": [
+          "smpp01",
+          "smpp02",
+          "smpp03",
+          "smpp04",
+          "smpp05",
+          "smpp06",
+          "smpp07",
+          "smpp08",
+          "smpp09",
+          "smpp10",
+          "smpp11",
+          "smpp12",
+          "smpp13",
+          "smpp14",
+          "smpp15",
+          "smpp16",
+          "smpp17",
+          "smpp18",
+          "smpp19",
+          "smpp20",
+          "smpp21",
+          "smpp22"
+        ]
+      },
+      {
+        "id": "smpc02",
+        "date": "2027-01-07",
+        "kind": "Rehearsal",
+        "start": "18:30",
+        "end": "21:00",
+        "show": "",
+        "place": "Rehearsal Hall",
+        "work": "Music: Act I",
+        "called": [
+          "smpp01",
+          "smpp02",
+          "smpp03",
+          "smpp04",
+          "smpp05",
+          "smpp06",
+          "smpp07",
+          "smpp08",
+          "smpp09",
+          "smpp10",
+          "smpp11",
+          "smpp12",
+          "smpp13",
+          "smpp14",
+          "smpp15",
+          "smpp16",
+          "smpp17",
+          "smpp18"
+        ]
+      },
+      {
+        "id": "smpc03",
+        "date": "2027-01-12",
+        "kind": "Rehearsal",
+        "start": "18:30",
+        "end": "21:00",
+        "show": "",
+        "place": "Main Stage",
+        "work": "Block Act I, scenes 1–2",
+        "called": [
+          "smpp01",
+          "smpp02",
+          "smpp03",
+          "smpp04",
+          "smpp05",
+          "smpp06",
+          "smpp07",
+          "smpp08",
+          "smpp09",
+          "smpp10",
+          "smpp11",
+          "smpp12",
+          "smpp13",
+          "smpp14",
+          "smpp15",
+          "smpp16",
+          "smpp17",
+          "smpp18"
+        ]
+      },
+      {
+        "id": "smpc04",
+        "date": "2027-01-14",
+        "kind": "Rehearsal",
+        "start": "18:30",
+        "end": "21:00",
+        "show": "",
+        "place": "Studio B",
+        "work": "Dance: Lantern Parade",
+        "called": [
+          "smpp06",
+          "smpp08",
+          "smpp09",
+          "smpp10",
+          "smpp11",
+          "smpp13",
+          "smpp15",
+          "smpp16"
+        ]
+      },
+      {
+        "id": "smpc05",
+        "date": "2027-01-19",
+        "kind": "Rehearsal",
+        "start": "18:30",
+        "end": "21:00",
+        "show": "",
+        "place": "Main Stage",
+        "work": "Block Act I, scenes 3–4",
+        "called": [
+          "smpp01",
+          "smpp02",
+          "smpp03",
+          "smpp04",
+          "smpp05",
+          "smpp06",
+          "smpp07",
+          "smpp08",
+          "smpp09",
+          "smpp10",
+          "smpp11",
+          "smpp12",
+          "smpp13",
+          "smpp14",
+          "smpp15",
+          "smpp16",
+          "smpp17",
+          "smpp18"
+        ]
+      },
+      {
+        "id": "smpc06",
+        "date": "2027-01-21",
+        "kind": "Rehearsal",
+        "start": "18:30",
+        "end": "21:00",
+        "show": "",
+        "place": "Rehearsal Hall",
+        "work": "Music: Act II",
+        "called": [
+          "smpp01",
+          "smpp02",
+          "smpp03",
+          "smpp04",
+          "smpp05",
+          "smpp06",
+          "smpp07",
+          "smpp08",
+          "smpp09",
+          "smpp10",
+          "smpp11",
+          "smpp12",
+          "smpp13",
+          "smpp14",
+          "smpp15",
+          "smpp16",
+          "smpp17",
+          "smpp18"
+        ]
+      },
+      {
+        "id": "smpc07",
+        "date": "2027-01-26",
+        "kind": "Rehearsal",
+        "start": "18:30",
+        "end": "21:00",
+        "show": "",
+        "place": "Main Stage",
+        "work": "Block Act II",
+        "called": [
+          "smpp01",
+          "smpp02",
+          "smpp03",
+          "smpp04",
+          "smpp05",
+          "smpp06",
+          "smpp07",
+          "smpp08",
+          "smpp09",
+          "smpp10",
+          "smpp11",
+          "smpp12",
+          "smpp13",
+          "smpp14",
+          "smpp15",
+          "smpp16",
+          "smpp17",
+          "smpp18"
+        ]
+      },
+      {
+        "id": "smpc08",
+        "date": "2027-02-02",
+        "kind": "Rehearsal",
+        "start": "18:30",
+        "end": "21:00",
+        "show": "",
+        "place": "Main Stage",
+        "work": "Run Act I",
+        "called": [
+          "smpp01",
+          "smpp02",
+          "smpp03",
+          "smpp04",
+          "smpp05",
+          "smpp06",
+          "smpp07",
+          "smpp08",
+          "smpp09",
+          "smpp10",
+          "smpp11",
+          "smpp12",
+          "smpp13",
+          "smpp14",
+          "smpp15",
+          "smpp16",
+          "smpp17",
+          "smpp18",
+          "smpp23",
+          "smpp24",
+          "smpp25",
+          "smpp26",
+          "smpp27"
+        ]
+      },
+      {
+        "id": "smpc09",
+        "date": "2027-02-09",
+        "kind": "Rehearsal",
+        "start": "18:30",
+        "end": "21:00",
+        "show": "",
+        "place": "Main Stage",
+        "work": "Run Act II",
+        "called": [
+          "smpp01",
+          "smpp02",
+          "smpp03",
+          "smpp04",
+          "smpp05",
+          "smpp06",
+          "smpp07",
+          "smpp08",
+          "smpp09",
+          "smpp10",
+          "smpp11",
+          "smpp12",
+          "smpp13",
+          "smpp14",
+          "smpp15",
+          "smpp16",
+          "smpp17",
+          "smpp18",
+          "smpp23",
+          "smpp24",
+          "smpp25",
+          "smpp26",
+          "smpp27"
+        ]
+      },
+      {
+        "id": "smpc10",
+        "date": "2027-02-16",
+        "kind": "Rehearsal",
+        "start": "18:30",
+        "end": "21:00",
+        "show": "",
+        "place": "Main Stage",
+        "work": "Full run",
+        "called": [
+          "smpp01",
+          "smpp02",
+          "smpp03",
+          "smpp04",
+          "smpp05",
+          "smpp06",
+          "smpp07",
+          "smpp08",
+          "smpp09",
+          "smpp10",
+          "smpp11",
+          "smpp12",
+          "smpp13",
+          "smpp14",
+          "smpp15",
+          "smpp16",
+          "smpp17",
+          "smpp18",
+          "smpp23",
+          "smpp24",
+          "smpp25",
+          "smpp26",
+          "smpp27"
+        ]
+      },
+      {
+        "id": "smpc11",
+        "date": "2027-02-20",
+        "kind": "Tech",
+        "start": "10:00",
+        "end": "18:00",
+        "show": "",
+        "place": "Main Stage",
+        "work": "Cue to cue",
+        "called": [
+          "smpp01",
+          "smpp02",
+          "smpp03",
+          "smpp04",
+          "smpp05",
+          "smpp06",
+          "smpp07",
+          "smpp08",
+          "smpp09",
+          "smpp10",
+          "smpp11",
+          "smpp12",
+          "smpp13",
+          "smpp14",
+          "smpp15",
+          "smpp16",
+          "smpp17",
+          "smpp18",
+          "smpp23",
+          "smpp24",
+          "smpp25",
+          "smpp26",
+          "smpp27"
+        ]
+      },
+      {
+        "id": "smpc12",
+        "date": "2027-02-24",
+        "kind": "Dress",
+        "start": "18:00",
+        "end": "22:00",
+        "show": "",
+        "place": "Main Stage",
+        "work": "Dress rehearsal",
+        "called": [
+          "smpp01",
+          "smpp02",
+          "smpp03",
+          "smpp04",
+          "smpp05",
+          "smpp06",
+          "smpp07",
+          "smpp08",
+          "smpp09",
+          "smpp10",
+          "smpp11",
+          "smpp12",
+          "smpp13",
+          "smpp14",
+          "smpp15",
+          "smpp16",
+          "smpp17",
+          "smpp18",
+          "smpp23",
+          "smpp24",
+          "smpp25",
+          "smpp26",
+          "smpp27"
+        ]
+      },
+      {
+        "id": "smpc13",
+        "date": "2027-02-26",
+        "kind": "Performance",
+        "start": "18:00",
+        "end": "22:00",
+        "show": "19:30",
+        "place": "Main Stage",
+        "work": "",
+        "called": [
+          "smpp01",
+          "smpp02",
+          "smpp03",
+          "smpp04",
+          "smpp05",
+          "smpp06",
+          "smpp07",
+          "smpp08",
+          "smpp09",
+          "smpp10",
+          "smpp11",
+          "smpp12",
+          "smpp13",
+          "smpp14",
+          "smpp15",
+          "smpp16",
+          "smpp17",
+          "smpp18",
+          "smpp23",
+          "smpp24",
+          "smpp25",
+          "smpp26",
+          "smpp27"
+        ]
+      },
+      {
+        "id": "smpc14",
+        "date": "2027-02-27",
+        "kind": "Performance",
+        "start": "18:00",
+        "end": "22:00",
+        "show": "19:30",
+        "place": "Main Stage",
+        "work": "",
+        "called": [
+          "smpp01",
+          "smpp02",
+          "smpp03",
+          "smpp04",
+          "smpp05",
+          "smpp06",
+          "smpp07",
+          "smpp08",
+          "smpp09",
+          "smpp10",
+          "smpp11",
+          "smpp12",
+          "smpp13",
+          "smpp14",
+          "smpp15",
+          "smpp16",
+          "smpp17",
+          "smpp18",
+          "smpp23",
+          "smpp24",
+          "smpp25",
+          "smpp26",
+          "smpp27"
+        ]
+      }
+    ],
+    "names": {
+      "smpp01": "Nora W.",
+      "smpp02": "Elliot F.",
+      "smpp03": "Marguerite S.",
+      "smpp04": "Desmond A.",
+      "smpp05": "Harold P.",
+      "smpp06": "Priya R.",
+      "smpp07": "Tobias L.",
+      "smpp08": "Lucia M.",
+      "smpp09": "Mateo M.",
+      "smpp10": "Wren C.",
+      "smpp11": "Grace O.",
+      "smpp12": "Simon B.",
+      "smpp13": "Hana I.",
+      "smpp14": "Peter V.",
+      "smpp15": "Alma R.",
+      "smpp16": "Calvin T.",
+      "smpp17": "Ivy T.",
+      "smpp18": "Jonah F.",
+      "smpp19": "Beatrice Q.",
+      "smpp20": "Omar H.",
+      "smpp21": "Fiona D.",
+      "smpp22": "Rosalind M.",
+      "smpp23": "Dana K.",
+      "smpp24": "Marcus B.",
+      "smpp25": "Junie P.",
+      "smpp26": "Theresa L.",
+      "smpp27": "Rafael O."
+    },
+    "pronouns": {
+      "smpp01": "she/her",
+      "smpp02": "he/him",
+      "smpp03": "she/her",
+      "smpp04": "he/him",
+      "smpp05": "he/him",
+      "smpp06": "she/her",
+      "smpp07": "he/him",
+      "smpp08": "she/her",
+      "smpp09": "he/him",
+      "smpp10": "they/them",
+      "smpp11": "she/her",
+      "smpp12": "he/him",
+      "smpp13": "she/her",
+      "smpp14": "he/him",
+      "smpp15": "she/her",
+      "smpp16": "he/him",
+      "smpp17": "she/her",
+      "smpp18": "he/him",
+      "smpp19": "she/her",
+      "smpp20": "he/him",
+      "smpp21": "she/her",
+      "smpp22": "she/her",
+      "smpp23": "she/her",
+      "smpp24": "he/him",
+      "smpp25": "she/her",
+      "smpp26": "she/her",
+      "smpp27": "he/him"
+    },
+    "mics": {
+      "1": "smpp01",
+      "2": "smpp02",
+      "3": "smpp03",
+      "4": "smpp04",
+      "5": "smpp05",
+      "6": "smpp06",
+      "7": "smpp07",
+      "8": "smpp08",
+      "9": "smpp09",
+      "10": "smpp10",
+      "11": "smpp11",
+      "12": "smpp12"
+    }
+  },
+  "savedAt": "2026-12-29T03:17:53.405Z"
+}

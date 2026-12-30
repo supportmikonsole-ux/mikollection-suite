@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta http-equiv="Content-Security-Policy"
+      content="default-src 'self' file:; script-src 'self' file:; style-src 'self' file: 'unsafe-inline'; font-src 'self' file: data:; img-src 'self' file: data: blob:; connect-src 'none'">
+<title>MiKhoral</title>
+<link rel="stylesheet" href="mi-fonts.css">
+<link rel="stylesheet" href="mi-theme.css">
+<link rel="stylesheet" href="mikhoral.css">
+</head>
+<body>
+
+<div id="frame">
+<div class="mi-console" id="console">
+  <!-- Brushed aluminum texture (same filter as the other Mi apps) -->
+  <div class="mi-console-texture">
+    <svg xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice">
+      <defs>
+        <filter id="hbrush" x="0%" y="0%" width="100%" height="100%" color-interpolation-filters="sRGB" primitiveUnits="userSpaceOnUse">
+          <feTurbulence type="turbulence" baseFrequency="0.003 0.33" numOctaves="3" seed="29" result="scratches"/>
+          <feColorMatrix type="saturate" values="0" in="scratches" result="gs"/>
+          <feComponentTransfer in="gs" result="cs">
+            <feFuncR type="linear" slope="2.6" intercept="-0.75"/>
+            <feFuncG type="linear" slope="2.6" intercept="-0.75"/>
+            <feFuncB type="linear" slope="2.6" intercept="-0.75"/>
+          </feComponentTransfer>
+          <feTurbulence type="turbulence" baseFrequency="0.001 0.25" numOctaves="1" seed="7" result="bands"/>
+          <feColorMatrix type="saturate" values="0" in="bands" result="gb"/>
+          <feComponentTransfer in="gb" result="cb">
+            <feFuncR type="linear" slope="0.5" intercept="-0.08"/>
+            <feFuncG type="linear" slope="0.5" intercept="-0.08"/>
+            <feFuncB type="linear" slope="0.5" intercept="-0.08"/>
+          </feComponentTransfer>
+          <feBlend in="cs" in2="cb" mode="screen" result="combined"/>
+          <feTurbulence type="fractalNoise" baseFrequency="0.55" numOctaves="4" seed="17" result="grain"/>
+          <feColorMatrix type="saturate" values="0" in="grain" result="gg"/>
+          <feBlend in="combined" in2="gg" mode="screen" result="full"/>
+          <feBlend in="SourceGraphic" in2="full" mode="soft-light" result="out"/>
+          <feComposite in="out" in2="SourceGraphic" operator="in"/>
+        </filter>
+      </defs>
+      <rect width="100%" height="100%" fill="#2c2c2c"/>
+      <rect width="100%" height="100%" filter="url(#hbrush)" opacity="0.11" fill="#949292"/>
+    </svg>
+  </div>
+
+  <div id="consoleInner">
+    <!-- ── Header ─────────────────────────────────────────────────── -->
+    <div class="mi-header">
+      <div class="mi-header-left">
+      <div class="mi-brand">
+        <svg width="40" height="50" viewBox="0 0 32 40" fill="none" style="display:block;flex-shrink:0">
+          <!-- Two octavos, the front one with a staff and a note -->
+          <rect x="10" y="3.5" width="17" height="24" rx="1.4" stroke="#d4a84b" stroke-width="1.3" opacity="0.55"/>
+          <rect x="5" y="9" width="18" height="27" rx="1.4" fill="#2c2c2c" stroke="#d4a84b" stroke-width="1.4"/>
+          <path d="M8.5 13.5 H19.5" stroke="#d4a84b" stroke-width="1.6" stroke-linecap="round"/>
+          <path d="M8 21 H20 M8 23.5 H20 M8 26 H20 M8 28.5 H20" stroke="#d4a84b" stroke-width="0.7" opacity="0.6"/>
+          <ellipse cx="12.4" cy="28.3" rx="2.1" ry="1.5" transform="rotate(-22 12.4 28.3)" fill="#d4a84b"/>
+          <path d="M14.3 27.7 V18.6 C15.6 19.6 17.4 20.2 17.6 22.6" stroke="#d4a84b" stroke-width="1.1" stroke-linecap="round"/>
+        </svg>
+        <div>
+          <div class="mi-brand-name">M<span class="mi-brand-i">i</span>KHORAL</div>
+          <div class="mi-brand-sub" id="brandSub">Choral Library</div>
+        </div>
+      </div>
+
+      <!-- File area: same look as MiKonsole's file bar, in the header -->
+      <div class="mi-file">
+        <div class="mi-file-label" id="fileLabel">Library</div>
+        <div class="mi-file-name" id="fileName" title="Not saved yet">Untitled Library</div>
+        <button class="mi-file-btn" id="btnNew" title="New library (Ctrl+N)">New</button>
+        <button class="mi-file-btn" id="btnOpen" title="Open a library (Ctrl+O)">Open</button>
+        <button class="mi-file-btn" id="btnSave" title="Save (Ctrl+S)">Save</button>
+        <button class="mi-file-btn" id="btnSaveAs" title="Save under a new name (Ctrl+Shift+S)">Save As</button>
+        <div class="mi-file-status" id="fileStatus">unsaved</div>
+      </div>
+      </div>
+
+      <div class="mi-status-bar">
+        <div class="seg mode-seg" role="group" aria-label="Mode">
+          <button class="mi-btn seg-btn" id="btnModeLib" title="Every title in the library">Library</button>
+          <button class="mi-btn seg-btn" id="btnModeProg" title="Concert programs and the performance history">Programs</button>
+          <button class="mi-btn seg-btn" id="btnModeFest" title="Solo and ensemble festivals: entries, students, selections and the rules">Festivals</button>
+          <button class="mi-btn seg-btn" id="btnModeOrd" title="The wish list and orders: what to buy, Pepper, receiving into the library">Orders</button>
+          <button class="mi-btn seg-btn" id="btnModeFields" title="The library's fields (columns) and settings">Fields</button>
+        </div>
+        <div class="hdr-sep"></div>
+        <!-- Utilities menu -->
+        <div class="mi-menu" id="utilWrap">
+          <button class="mi-btn" id="btnUtil" aria-haspopup="true" aria-expanded="false" title="Import, export, the library folder">Utilities <span class="menu-caret">▾</span></button>
+          <div class="menu-list" id="utilMenu" role="menu">
+            <button class="menu-item" role="menuitem" id="miImport"><span>Import Titles (CSV)…</span><span class="menu-hint">or paste</span></button>
+            <button class="menu-item" role="menuitem" id="miCsv"><span>Export Titles CSV…</span><span class="menu-hint">all or the search</span></button>
+            <div class="menu-sep"></div>
+            <button class="menu-item" role="menuitem" id="miFast"><span>Fast Scan…</span><span class="menu-hint">check out / in by scanning</span></button>
+            <button class="menu-item" role="menuitem" id="miPml"><span>PML List…</span><span class="menu-hint">MSHSAA list: import, match</span></button>
+            <button class="menu-item" role="menuitem" id="miProgPrint" hidden><span>Print Program…</span><span class="menu-hint">Ctrl+P</span></button>
+            <button class="menu-item" role="menuitem" id="miBooklet" hidden><span>Printed Program…</span><span class="menu-hint">the audience program</span></button>
+            <button class="menu-item" role="menuitem" id="miFestPrint" hidden><span>Print Festival…</span><span class="menu-hint">Ctrl+P</span></button>
+            <button class="menu-item" role="menuitem" id="miOrdPrint" hidden><span>Print Order…</span><span class="menu-hint">Ctrl+P</span></button>
+            <button class="menu-item" role="menuitem" id="miLabels"><span>Print Labels…</span><span class="menu-hint">copies, folders, boxes</span></button>
+            <button class="menu-item" role="menuitem" id="miReports"><span>Reports…</span><span class="menu-hint">still out, end of term, inventory</span></button>
+            <div class="menu-sep"></div>
+            <button class="menu-item" role="menuitem" id="miFolder"><span>Open Library Folder</span><span class="menu-hint">scores, recordings…</span></button>
+            <div class="menu-sep"></div>
+            <button class="menu-item" role="menuitem" id="miManual"><span>User Manual</span><span class="menu-hint">F1</span></button>
+            <button class="menu-item" role="menuitem" id="miAbout"><span>About MiKhoral</span><span class="menu-hint">version</span></button>
+          </div>
+        </div>
+        <div class="hdr-sep"></div>
+        <button class="mi-btn mi-btn-exit" id="btnExit">Exit</button>
+      </div>
+    </div>
+
+    <!-- ── Library toolbar ────────────────────────────────────────── -->
+    <div class="toolbar" id="libToolbar">
+      <button class="mi-btn mi-btn-go tb-add" id="btnAddTitle" title="Add a title (Ctrl+Shift+N)">+ Title</button>
+      <input class="mi-input tb-search" id="search" type="search" placeholder="Search every field…  (Ctrl+F)" spellcheck="false">
+      <div class="mi-menu tb-menu" id="fltWrap">
+        <button class="mi-btn" id="btnFilter" aria-haspopup="true" aria-expanded="false" title="Narrow the list by a field: Voicing, Length, Season…">Filter <span class="menu-caret">▾</span></button>
+        <div class="menu-list" id="fltMenu" role="menu"></div>
+      </div>
+      <div class="mi-menu tb-menu" id="savedWrap">
+        <button class="mi-btn" id="btnSaved" aria-haspopup="true" aria-expanded="false" title="Saved searches">Saved <span class="menu-caret">▾</span></button>
+        <div class="menu-list" id="savedMenu" role="menu"></div>
+      </div>
+      <div class="tb-fill"></div>
+      <button class="mi-btn tb-add" id="btnFast" title="Check music out and in by scanning: student IDs and copy labels">Fast Scan</button>
+      <span class="mi-label" id="libCount"></span>
+    </div>
+    <!-- The filters in use, as chips -->
+    <div class="flt-bar" id="fltBar"></div>
+
+    <!-- ── Library body ───────────────────────────────────────────── -->
+    <div id="libBody">
+      <div class="list-wrap">
+        <div class="lib-head" id="libHead"></div>
+        <div class="list-scroll mi-scroll" id="libList"></div>
+      </div>
+      <div class="mi-frame card-frame"><div class="card-wrap mi-scroll" id="titleCard"></div></div>
+    </div>
+
+    <!-- ── Programs toolbar and body (programs.js) ─────────────────── -->
+    <div class="toolbar" id="progToolbar">
+      <button class="mi-btn mi-btn-go tb-add" id="btnAddProg" title="A new program (Ctrl+Shift+N)">+ Program</button>
+      <div class="tb-fill"></div>
+      <span class="mi-label" id="progCount"></span>
+    </div>
+    <div id="progBody">
+      <div class="list-wrap">
+        <div class="tree-head">Programs</div>
+        <div class="list-scroll mi-scroll" id="progList"></div>
+      </div>
+      <div class="mi-frame card-frame"><div class="card-wrap mi-scroll" id="progCard"></div></div>
+    </div>
+
+    <!-- ── Festivals toolbar and body (festivals.js) ───────────────── -->
+    <div class="toolbar" id="festToolbar">
+      <button class="mi-btn mi-btn-go tb-add" id="btnAddFest" title="A new festival (Ctrl+Shift+N)">+ Festival</button>
+      <div class="tb-fill"></div>
+      <span class="mi-label" id="festCount"></span>
+    </div>
+    <div id="festBody">
+      <div class="list-wrap">
+        <div class="tree-head">Festivals</div>
+        <div class="list-scroll mi-scroll" id="festList"></div>
+      </div>
+      <div class="mi-frame card-frame"><div class="card-wrap mi-scroll" id="festCard"></div></div>
+    </div>
+
+    <!-- ── Orders toolbar and body (orders.js) ───────────────────────── -->
+    <div class="toolbar" id="ordToolbar">
+      <button class="mi-btn mi-btn-go tb-add" id="btnAddItem" title="A wish-list line (Ctrl+Shift+N)">+ Item</button>
+      <button class="mi-btn tb-add" id="btnAddOrder" title="A new order: then add wish-list lines to it">+ Order</button>
+      <div class="seg od-seg" id="ordViewSeg"><button class="mi-btn seg-btn" data-odview="wish">Wish List</button><button class="mi-btn seg-btn" data-odview="orders">Orders</button></div>
+      <label class="tb-field od-spare" title="Suggested quantity = the choir's size + this percentage, rounded up"><span class="mi-label">Spare %</span><input class="mi-input num-in" id="ordSpare" value="10"></label>
+      <button class="mi-btn" id="btnVendors" title="Where music is bought, and each site's search">Vendors…</button>
+      <div class="tb-fill"></div>
+      <span class="mi-label" id="ordCount"></span>
+    </div>
+    <div id="ordBody">
+      <div class="list-wrap">
+        <div class="tree-head">Orders</div>
+        <div class="list-scroll mi-scroll" id="ordList"></div>
+      </div>
+      <div class="mi-frame card-frame"><div class="card-wrap mi-scroll" id="ordCard"></div></div>
+    </div>
+
+    <!-- ── Fields toolbar ─────────────────────────────────────────── -->
+    <div class="toolbar" id="fieldsToolbar">
+      <button class="mi-btn mi-btn-go tb-add" id="btnAddField" title="Add a field (Ctrl+Shift+N)">+ Field</button>
+      <div class="tb-fill"></div>
+      <span class="mi-label" id="fieldsCount"></span>
+    </div>
+
+    <!-- ── Fields body ────────────────────────────────────────────── -->
+    <div id="fieldsBody">
+      <div class="list-wrap">
+        <div class="tree-head">Library and fields</div>
+        <div class="list-scroll mi-scroll" id="fieldsList"></div>
+      </div>
+      <div class="mi-frame card-frame"><div class="card-wrap mi-scroll" id="fieldCard"></div></div>
+    </div>
+  </div>
+</div>
+</div>
+
+<!-- A filter's settings (library.js) -->
+<div class="flt-pop" id="fltPop"></div>
+
+<!-- Import Titles (import.js) -->
+<div class="modal-overlay" id="importOverlay">
+  <div class="rp-dialog import-dialog" id="importBody"></div>
+</div>
+
+<!-- Copies windows: Check Out, Check In, Hand Out, a copy (copies.js) -->
+<div class="modal-overlay" id="cpOverlay">
+  <div class="modal cp-dlg" id="cpBody"></div>
+</div>
+
+<!-- Labels and Reports (print.js) -->
+<div class="modal-overlay" id="prtOverlay">
+  <div class="modal print-dlg" id="prtBody"></div>
+</div>
+
+<!-- The printed program (booklet.js) -->
+<div class="modal-overlay" id="bkOverlay">
+  <div class="modal print-dlg bk-dlg" id="bkBody"></div>
+</div>
+
+<!-- The PML list (pml.js) -->
+<div class="modal-overlay" id="pmlOverlay">
+  <div class="rp-dialog pm-dialog" id="pmlBody"></div>
+</div>
+
+<!-- Fast Scan (scan.js) -->
+<div class="fast-overlay" id="fastOverlay">
+  <div class="fast-box" id="fastBody"></div>
+</div>
+
+<!-- Start screen: New Library, From a Spreadsheet, Open File -->
+<div class="start-overlay" id="startOverlay">
+  <div class="start-box" id="startBody"></div>
+</div>
+
+<!-- A name to type (Save Search…) -->
+<div class="modal-overlay" id="promptOverlay">
+  <div class="modal prompt-dlg">
+    <div class="modal-msg" id="promptMsg"></div>
+    <div class="modal-detail" id="promptDetail"></div>
+    <input class="mi-input prompt-in" id="promptIn" spellcheck="false">
+    <div class="modal-btns"><button class="mi-btn" id="promptCancel">Cancel</button><button class="mi-btn mi-btn-go" id="promptOk" style="padding:9px 18px">OK</button></div>
+  </div>
+</div>
+
+<!-- Modal (questions) -->
+<div class="modal-overlay" id="modalOverlay">
+  <div class="modal">
+    <div class="modal-msg" id="modalMsg"></div>
+    <div class="modal-detail" id="modalDetail"></div>
+    <div class="modal-btns" id="modalBtns"></div>
+  </div>
+</div>
+
+<div id="toasts"></div>
+
+<script src="vendor/qrcode/qrcode.js"></script>
+<script src="mi-labels.js"></script>
+<script src="khor-io.js"></script>
+<script src="app.js"></script>
+<script src="library.js"></script>
+<script src="fields.js"></script>
+<script src="import.js"></script>
+<script src="mikast.js"></script>
+<script src="copies.js"></script>
+<script src="scan.js"></script>
+<script src="print.js"></script>
+<script src="programs.js"></script>
+<script src="festivals.js"></script>
+<script src="pml.js"></script>
+<script src="orders.js"></script>
+<script src="booklet.js"></script>
+<script src="booklet-docx.js"></script>
+<script src="thumbs.js"></script>
+<script src="mi-menubar.js"></script>
+</body>
+</html>

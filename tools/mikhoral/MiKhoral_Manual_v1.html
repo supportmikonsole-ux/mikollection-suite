@@ -1,0 +1,882 @@
+<!DOCTYPE html>
+<html lang="en">
+<!--
+  MiKhoral — Choral Music Library
+  Copyright © 2026 Michael A. Pierson. All rights reserved.
+-->
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>MiKhoral — User Manual v1</title>
+<link rel="stylesheet" href="mi-fonts.css"/>
+<style>
+:root {
+  --amber:#c09030; --brand:#f0e8d0; --light:#d0d0d0; --mid:#888; --dim:#555;
+  --teal:#5a9888; --blue:#6090b8; --dark:#111110;
+}
+*{box-sizing:border-box;margin:0;padding:0;}
+body{background:var(--dark);color:var(--light);font-family:'Barlow Condensed',sans-serif;font-size:16px;line-height:1.6;}
+
+.cover{width:100%;min-height:100vh;background:#0a0a08;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;padding-bottom:60px;position:relative;overflow:hidden;}
+.cover-console{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;}
+.cover-console svg{width:min(70vw,620px);height:auto;opacity:.18;transform:translateY(-12%);}
+.cover-gradient{position:absolute;inset:0;background:linear-gradient(to bottom,transparent 0%,rgba(10,10,8,.3) 50%,rgba(10,10,8,.92) 78%,#0a0a08 100%);}
+.cover-text{position:relative;z-index:2;text-align:center;}
+.cover-brand{font-family:'Bebas Neue',sans-serif;font-size:clamp(52px,10vw,96px);color:var(--brand);letter-spacing:8px;line-height:1;}
+.cover-brand .bi{font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:.88em;color:var(--amber);}
+.cover-sub{font-family:'Share Tech Mono',monospace;font-size:clamp(10px,2vw,14px);color:var(--amber);letter-spacing:4px;text-transform:uppercase;margin-top:6px;}
+.cover-rule{width:120px;height:2px;background:var(--amber);margin:18px auto;opacity:.6;}
+.cover-scroll{margin-top:28px;font-family:'Share Tech Mono',monospace;font-size:12px;color:#8a8678;letter-spacing:2px;animation:pulse 2s ease-in-out infinite;}
+@keyframes pulse{0%,100%{opacity:.3}50%{opacity:.8}}
+
+.layout{display:flex;max-width:1160px;margin:0 auto;padding:40px 20px;gap:32px;}
+.sidebar{width:210px;flex-shrink:0;position:sticky;top:24px;align-self:flex-start;max-height:calc(100vh - 48px);overflow-y:auto;}
+.sidebar-title{font-family:'Share Tech Mono',monospace;font-size:11px;color:var(--amber);letter-spacing:2px;text-transform:uppercase;margin-bottom:12px;padding-bottom:6px;border-bottom:1px solid #2a2a1a;}
+.sidebar a{display:block;font-family:'Barlow Condensed',sans-serif;font-size:14px;color:#9a9688;text-decoration:none;padding:4px 8px;border-radius:3px;transition:all .15s;letter-spacing:.5px;}
+.sidebar a:hover{color:var(--amber);background:#1a1a10;}
+.sidebar a.active{color:var(--amber);background:#201e10;}
+.content{flex:1;min-width:0;}
+section{margin-bottom:52px;scroll-margin-top:24px;}
+
+h1{font-family:'Bebas Neue',sans-serif;font-size:34px;color:var(--amber);letter-spacing:3px;border-bottom:2px solid var(--amber);padding-bottom:8px;margin-bottom:18px;line-height:1;}
+h1 .li{font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:.9em;letter-spacing:1px;}
+h2{font-family:'Barlow Condensed',sans-serif;font-size:20px;font-weight:700;color:var(--brand);letter-spacing:1px;margin:26px 0 10px;}
+p{font-size:16px;color:var(--light);line-height:1.65;margin-bottom:10px;}
+ul{list-style:none;margin:8px 0 12px;padding:0;}
+ul li{font-size:15px;color:var(--light);padding:3px 0 3px 18px;position:relative;line-height:1.55;}
+ul li::before{content:'·';position:absolute;left:4px;color:var(--amber);font-weight:700;}
+.note{background:#0e1e1c;border-left:3px solid var(--teal);padding:10px 14px;border-radius:0 4px 4px 0;margin:12px 0;font-size:14px;color:var(--teal);font-style:italic;}
+.warn{background:#1e1a0c;border-left:3px solid var(--amber);padding:10px 14px;border-radius:0 4px 4px 0;margin:12px 0;font-size:14px;color:var(--amber);font-style:italic;}
+
+.ref-table{width:100%;border-collapse:collapse;margin:12px 0 20px;font-family:'Barlow Condensed',sans-serif;}
+.ref-table th{font-size:12px;font-weight:700;color:var(--amber);text-align:left;padding:8px 12px;background:#2a2a14;border-bottom:1.5px solid var(--amber);letter-spacing:1px;text-transform:uppercase;}
+.ref-table td{font-size:14px;color:var(--light);padding:7px 12px;border-bottom:1px solid #1e1e14;vertical-align:top;line-height:1.5;}
+.ref-table td:first-child{color:var(--brand);font-weight:500;white-space:nowrap;font-family:'Share Tech Mono',monospace;font-size:12px;}
+.ref-table tr:nth-child(odd) td{background:#1a1a0e;}
+.ref-table tr:nth-child(even) td{background:#141410;}
+
+.back-top{display:inline-block;margin-top:8px;font-family:'Share Tech Mono',monospace;font-size:12px;color:#8a8678;text-decoration:none;letter-spacing:1px;transition:color .15s;}
+.back-top:hover{color:var(--amber);}
+.manual-footer{text-align:center;padding:32px 20px;border-top:1px solid #1a1a14;font-family:'Share Tech Mono',monospace;font-size:12px;color:#8a8678;letter-spacing:1px;}
+@media(max-width:768px){.sidebar{display:none;}.layout{padding:24px 16px;}}
+</style>
+</head>
+<body>
+
+<!-- ══ COVER ══════════════════════════════════════════════ -->
+<div class="cover">
+  <div class="cover-console">
+    <svg viewBox="0 0 32 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <rect x="10" y="3.5" width="17" height="24" rx="1.4" stroke="#d4a84b" stroke-width="1.3" opacity="0.55"/>
+      <rect x="5" y="9" width="18" height="27" rx="1.4" fill="#0a0a08" stroke="#d4a84b" stroke-width="1.4"/>
+      <path d="M8.5 13.5 H19.5" stroke="#d4a84b" stroke-width="1.6" stroke-linecap="round"/>
+      <path d="M8 21 H20 M8 23.5 H20 M8 26 H20 M8 28.5 H20" stroke="#d4a84b" stroke-width="0.7" opacity="0.6"/>
+      <ellipse cx="12.4" cy="28.3" rx="2.1" ry="1.5" transform="rotate(-22 12.4 28.3)" fill="#d4a84b"/>
+      <path d="M14.3 27.7 V18.6 C15.6 19.6 17.4 20.2 17.6 22.6" stroke="#d4a84b" stroke-width="1.1" stroke-linecap="round"/>
+    </svg>
+  </div>
+  <div class="cover-gradient"></div>
+  <div class="cover-text">
+    <div class="cover-brand">M<span class="bi">i</span>KHORAL</div>
+    <div class="cover-rule"></div>
+    <div class="cover-sub">Choral Music Library</div>
+    <div style="margin-top:8px;font-size:14px;color:var(--mid);letter-spacing:3px;text-transform:uppercase;">User Manual</div>
+    <div style="margin-top:6px;font-family:'Share Tech Mono',monospace;font-size:11px;color:var(--amber);letter-spacing:2px;">Version 1 &middot; MiKhoral 2026.01</div>
+    <div class="cover-scroll" style="margin-top:24px;">&#9660; scroll to begin</div>
+  </div>
+</div>
+
+<!-- ══ CONTENT ════════════════════════════════════════════ -->
+<div class="layout">
+  <nav class="sidebar">
+    <div class="sidebar-title">Contents</div>
+    <a href="#intro">1. Introduction</a>
+    <a href="#install">2. Installing and First Launch</a>
+    <a href="#start">3. Getting Started</a>
+    <a href="#startscreen">4. The Start Screen</a>
+    <a href="#screen">5. The MiKhoral Screen</a>
+    <a href="#files">6. Files and Folders</a>
+    <a href="#fields">7. Fields and the Library Card</a>
+    <a href="#import">8. Importing and Exporting Titles</a>
+    <a href="#library">9. The Library: Search and Filters</a>
+    <a href="#card">10. The Title Card</a>
+    <a href="#copies">11. IDs and Copies</a>
+    <a href="#mikast">12. Borrowers from MiKast</a>
+    <a href="#checkout">13. Check Out and Check In</a>
+    <a href="#fastscan">14. Fast Scan</a>
+    <a href="#labels">15. Labels</a>
+    <a href="#reports">16. Reports</a>
+    <a href="#programs">17. Programs</a>
+    <a href="#history">18. Performance History</a>
+    <a href="#booklet">19. The Printed Program</a>
+    <a href="#links">20. MiStage and MiKallbook</a>
+    <a href="#festivals">21. Festivals</a>
+    <a href="#rules">22. Festival Rules</a>
+    <a href="#pml">23. The PML List</a>
+    <a href="#wish">24. Orders: the Wish List</a>
+    <a href="#orders">25. Orders and Receiving</a>
+    <a href="#vendors">26. Vendors and Searches</a>
+    <a href="#trouble">27. Troubleshooting</a>
+    <a href="#keys">Appendix A: Keys</a>
+    <a href="#readings">Appendix B: How Values Are Read</a>
+    <a href="#glossary">Appendix C: Glossary</a>
+  </nav>
+  <div class="content">
+
+<section id="intro">
+<h1>1. Introduction</h1>
+<p>MiKhoral is a choral music library for choir directors. It keeps the titles you own, each copy, who has it and where it lives. It also builds concert programs and festival entries from that library, prints the audience program, and keeps the wish list and the orders. It is part of the MiKollection with <strong>MiKonsole</strong> (lighting), <strong>MiKue</strong> (sound), <strong>MiKallbook</strong> (prompt book), <strong>MiKast</strong> (cast and company), <strong>MiStage</strong> (risers, seating and blocking) and <strong>MiKostume</strong> (costumes).</p>
+<p>MiKhoral is the suite's home for repertoire and song credits. MiStage and MiKallbook read a program's titles and credits from it, so nothing is typed twice.</p>
+<h2>What it does</h2>
+<ul>
+  <li>A library with the fields (columns) you choose, imported from the spreadsheet you already have</li>
+  <li>Search across every field, filters, and saved searches</li>
+  <li>Score PDFs, recordings and part tracks kept with each title</li>
+  <li>Numbered copies or count only, checked out to singers from MiKast or to outside borrowers</li>
+  <li>Fast Scan with a USB barcode scanner, and copy, folder and box labels</li>
+  <li>Reports: still out, end of term, copy history, inventory</li>
+  <li>Concert programs with running time, flags, the performance history, and folder hand-out</li>
+  <li>The printed audience program: booklets, full pages or a single sheet, as PDF or Word</li>
+  <li>Solo and small-ensemble festivals, with the MSHSAA rules checked and the PML list matched</li>
+  <li>A wish list and orders, with searches on J.W. Pepper and other vendors, and receiving into the library</li>
+</ul>
+<div class="note">&#128274; Nothing is sent over the internet. The library stays in its folder on this computer. MiKast is read only: MiKhoral never writes to a MiKast file, and student sign-in numbers are never saved in the library.</div>
+<a href="#" class="back-top">&#8593; top</a>
+</section>
+
+<section id="install">
+<h1>2. Installing and First Launch</h1>
+<h2>System Requirements</h2>
+<ul>
+  <li>Windows 10 or 11, or a Mac (Apple silicon or Intel)</li>
+  <li>MiKhoral opens maximized, like the other MiKollection apps.</li>
+  <li>MiKast is optional. Without it, music can still be checked out to borrowers typed in for each loan.</li>
+  <li>A USB barcode scanner is optional. It must send Enter after each scan (most do by default).</li>
+</ul>
+<h2>Windows</h2>
+<ul>
+  <li>Run <em>MiKhoral Setup</em> and follow the steps. It adds MiKhoral to the Start menu and the desktop.</li>
+  <li>The first time, Windows may show <strong>Windows protected your PC</strong>. MiKhoral isn't signed with a paid certificate, so Windows doesn't know it yet. Click <strong>More info</strong>, then <strong>Run anyway</strong>. This only happens once.</li>
+</ul>
+<h2>Mac</h2>
+<ul>
+  <li>Open the <em>.dmg</em> and drag MiKhoral into <strong>Applications</strong>.</li>
+  <li>The first time you open it, macOS says it can't check MiKhoral for malware and offers only <strong>Done</strong> or <strong>Move to Trash</strong>. Click <strong>Done</strong>.</li>
+  <li>Open <strong>System Settings › Privacy &amp; Security</strong>, scroll down to the message about MiKhoral and click <strong>Open Anyway</strong>, then <strong>Open</strong>. From then on it opens normally.</li>
+</ul>
+<h2>Updating</h2>
+<p>Install the new version over the old one. Your libraries are in their own folders and aren't touched.</p>
+<div class="warn">&#9888; Use the same version of MiKhoral on every computer that opens the library. A library saved by a newer MiKhoral can't be opened by an older one. MiStage and MiKallbook read the library too, so update them at the same time.</div>
+<a href="#" class="back-top">&#8593; top</a>
+</section>
+
+<section id="start">
+<h1>3. Getting Started</h1>
+<h2>Your First Library</h2>
+<ul>
+  <li>On the start screen, choose <strong>From a Spreadsheet</strong> if you keep your library in Excel or Google Sheets (save it as CSV first), or <strong>New Library</strong> to start with the usual fields.</li>
+  <li>Match each column of the CSV to a field (section 8), then <strong>Save</strong>. MiKhoral makes a folder named after the library.</li>
+  <li>Open <strong>Fields</strong>: set the <strong>Organization</strong>, check the <strong>ID letters</strong> (K unless you change them), and link your MiKast file under <strong>Borrowers</strong>.</li>
+  <li>Back in <strong>Library</strong>, drop score PDFs onto a title's card, and print copy and folder labels (File ▸ <strong>Print Labels…</strong>).</li>
+</ul>
+<h2>A Concert</h2>
+<ul>
+  <li><strong>Programs ▸ + Program</strong>: name, date and time, venue, and the choirs (from MiKast, or typed with a size).</li>
+  <li>Type part of a title's name to add it, plus <strong>+ Other item</strong> for a welcome or the intermission. Watch the running time and the flags.</li>
+  <li><strong>Hand Out Program Folders…</strong> checks the music out to every singer.</li>
+  <li><strong>Printed Program…</strong> makes the audience program; File ▸ <strong>Print Program…</strong> prints the concert order and the folder list.</li>
+  <li>After the concert, <strong>Mark Performed</strong>, then <strong>Collect Program Folders…</strong>.</li>
+</ul>
+<h2>A Festival</h2>
+<ul>
+  <li>Utilities ▸ <strong>PML List…</strong>: import the state's Prescribed Music List once a year.</li>
+  <li><strong>Festivals ▸ + Festival</strong>; add your MiKast group under <strong>Students from</strong>.</li>
+  <li><strong>+ Entry</strong> for each solo and ensemble: students, their parts, selections, accompanist. Red flags show what breaks a rule.</li>
+  <li>File ▸ <strong>Print Festival…</strong> for the entry list and the CSV for the entry site.</li>
+</ul>
+<h2>An Order</h2>
+<ul>
+  <li><strong>Orders ▸ + Item</strong>, or <strong>Order More…</strong> on a title card. Set <strong>For</strong> a choir to fill in the quantity.</li>
+  <li><strong>+ Order</strong>, add the lines, then <strong>Mark Ordered</strong> and print it (or save the CSV for Pepper's cart).</li>
+  <li>When the box comes, <strong>Receive…</strong>: new titles go into the library with their copies.</li>
+</ul>
+<a href="#" class="back-top">&#8593; top</a>
+</section>
+
+<section id="startscreen">
+<h1>4. The Start Screen</h1>
+<p>The start screen opens with MiKhoral, and with <strong>New</strong> (Ctrl+N).</p>
+<table class="ref-table"><thead><tr><th>Choice</th><th>What it does</th></tr></thead><tbody>
+<tr><td>New Library</td><td>Starts with the usual fields: Title, Composer, Arranger, Lyricist, Voicing, Accompaniment, Language, Grade, Length, Publisher, Catalog #, Pepper #, Prescribed list, Season, Location, Copies owned, Condition, Licensing, Notes. Any of them can be renamed or deleted, except the built-in four.</td></tr>
+<tr><td>From a Spreadsheet</td><td>Imports a CSV of the library you have. Only the built-in fields are made; the CSV's columns become the rest, in the CSV's order.</td></tr>
+<tr><td>Open File…</td><td>A library saved before (Ctrl+O). Recent libraries are listed underneath.</td></tr>
+</tbody></table>
+<ul>
+  <li><strong>?</strong> at the bottom left opens this manual (also F1).</li>
+  <li>When MiKhoral first opens, the start screen can't be closed. From New, <strong>✕</strong> or Esc goes back to the open library.</li>
+  <li>Double-clicking a <em>.mikhoral</em> file in Explorer or the Finder opens it in MiKhoral.</li>
+</ul>
+<a href="#" class="back-top">&#8593; top</a>
+</section>
+
+<section id="screen">
+<h1>5. The M<span class="li">i</span>KHORAL Screen</h1>
+<ul>
+  <li><strong>File area</strong>: the library's name, <strong>New</strong>, <strong>Open</strong>, <strong>Save</strong>, <strong>Save As</strong>, and whether it is saved.</li>
+  <li><strong>Modes</strong>: <strong>Library | Programs | Festivals | Orders | Fields</strong>. Each has its own toolbar, a list on the left and a card on the right.</li>
+  <li><strong>Exit</strong> always asks first, so a stray click can't close MiKhoral.</li>
+</ul>
+<h2>Utilities ▾ and the Menu Bar</h2>
+<p>The Utilities button in the header lists everything below. The menu bar at the top of the window has the same commands: the import, export and printing items are in its <strong>File</strong> menu, the rest in <strong>Utilities</strong>.</p>
+<table class="ref-table"><thead><tr><th>Item</th><th>What it does</th></tr></thead><tbody>
+<tr><td>Import Titles (CSV)…</td><td>From a CSV file or pasted cells (section 8)</td></tr>
+<tr><td>Export Titles CSV…</td><td>All titles or the ones shown, into <em>reports</em></td></tr>
+<tr><td>Fast Scan…</td><td>Check out and in by scanning (section 14)</td></tr>
+<tr><td>PML List…</td><td>The MSHSAA Prescribed Music List: import and match (section 23)</td></tr>
+<tr><td>Print Program…</td><td>Programs view: the concert order and folder list (Ctrl+P)</td></tr>
+<tr><td>Printed Program…</td><td>Programs view: the audience program (section 19)</td></tr>
+<tr><td>Print Festival…</td><td>Festivals view: entry lists and the CSV (Ctrl+P)</td></tr>
+<tr><td>Print Order…</td><td>Orders view: an order or the wish list (Ctrl+P)</td></tr>
+<tr><td>Print Labels…</td><td>Copy, folder and box labels (section 15)</td></tr>
+<tr><td>Reports…</td><td>Still out, end of term, copy history, inventory (section 16)</td></tr>
+<tr><td>Open Library Folder</td><td>The folder with the scores, recordings and prints</td></tr>
+<tr><td>User Manual</td><td>This manual. Also F1.</td></tr>
+<tr><td>About MiKhoral</td><td>The version, and who makes MiKhoral</td></tr>
+</tbody></table>
+<p>The four Print items show only in their own view.</p>
+<a href="#" class="back-top">&#8593; top</a>
+</section>
+
+<section id="files">
+<h1>6. Files and Folders</h1>
+<p>One library file per school or organization, kept for years. It lives in a folder of its own, made when it is first saved:</p>
+<table class="ref-table"><thead><tr><th>Path</th><th>What it is</th></tr></thead><tbody>
+<tr><td>&lt;Name&gt;/&lt;Name&gt;.mikhoral</td><td>The library: titles, fields, copies, loans, programs, festivals, orders, the PML list</td></tr>
+<tr><td>&lt;Name&gt;/scores/</td><td>Octavo PDFs</td></tr>
+<tr><td>&lt;Name&gt;/recordings/</td><td>Reference recordings</td></tr>
+<tr><td>&lt;Name&gt;/part tracks/</td><td>Rehearsal part tracks</td></tr>
+<tr><td>&lt;Name&gt;/programs/&lt;school year&gt;/</td><td>Printed concert orders, printed programs (PDF and Word), festival prints</td></tr>
+<tr><td>&lt;Name&gt;/program art/</td><td>Pictures for printed programs (covers, logos, bios, ads)</td></tr>
+<tr><td>&lt;Name&gt;/reports/</td><td>CSV exports, reports, order CSVs; <em>labels</em> holds label PDFs</td></tr>
+<tr><td>&lt;Name&gt;/thumbs/</td><td>The score cover pictures. Safe to delete: they are drawn again.</td></tr>
+</tbody></table>
+<ul>
+  <li>Attached files are kept as paths inside the library folder, so the whole folder can move to another computer or drive.</li>
+  <li><strong>Save</strong> (Ctrl+S) the first time asks for a name and where; the folder is made for you. <strong>Save As</strong> (Ctrl+Shift+S) copies the library and its folders under a new name.</li>
+  <li>New, Open and Exit ask first when there are unsaved changes: <strong>Save</strong>, <strong>Don't Save</strong> or <strong>Cancel</strong>.</li>
+  <li>Programs live <strong>inside</strong> the library file. The <em>programs</em> folder only holds what was printed.</li>
+</ul>
+<a href="#" class="back-top">&#8593; top</a>
+</section>
+
+<section id="fields">
+<h1>7. Fields and the Library Card</h1>
+<p><strong>Fields</strong> lists the library card first, then every field. Click one to see its card. <strong>+ Field</strong> (Ctrl+Shift+N) adds one.</p>
+<h2>A Field</h2>
+<ul>
+  <li><strong>Name</strong>, and its <strong>type</strong>. Changing the type keeps every value; values that can't be read as the new type are kept as typed and marked ⚠.</li>
+  <li><strong>In the list</strong>: shown as a column in the Library list. <strong>Hidden</strong>: not shown on the title card either.</li>
+  <li><strong>▲ Move Up</strong> / <strong>▼ Move Down</strong> set the order on the card and in the list.</li>
+  <li>Choice lists have their choices (<strong>Add the Values in Use</strong> fills them from the titles); tags have suggested tags.</li>
+  <li><strong>Filled in</strong> says how many titles have a value.</li>
+  <li>Delete asks first when the field has values.</li>
+</ul>
+<table class="ref-table"><thead><tr><th>Type</th><th>For</th></tr></thead><tbody>
+<tr><td>Text</td><td>One line</td></tr>
+<tr><td>Long text</td><td>Several lines: notes, program notes</td></tr>
+<tr><td>Number</td><td>Copies, prices, years</td></tr>
+<tr><td>Length (m:ss)</td><td>A performance time. 3.5 becomes 3:30; a whole number up to 20 is minutes, above 20 is seconds (225 = 3:45).</td></tr>
+<tr><td>Choice list</td><td>One value picked from a list (new values can be typed)</td></tr>
+<tr><td>Tags</td><td>Several values: Fall, Holiday, Festival…</td></tr>
+<tr><td>Yes / No</td><td>A tick box</td></tr>
+<tr><td>Date</td><td>A day: purchased, last checked…</td></tr>
+<tr><td>Web link</td><td>An address to open in the browser</td></tr>
+</tbody></table>
+<h2>Built-in Fields and Roles</h2>
+<p><strong>Title</strong>, <strong>Copies owned</strong>, <strong>Copy mode</strong> and <strong>Location</strong> are built in: they can be renamed but not deleted. Other fields can carry a <strong>role</strong>, which tells MiKhoral what the field is for whatever you call it. The field's card says what its role is used for.</p>
+<table class="ref-table"><thead><tr><th>Role</th><th>Used by</th></tr></thead><tbody>
+<tr><td>Composer, Arranger, Lyricist</td><td>Program credits, printed programs, MiStage and MiKallbook; Arranger also spots duplicates on import</td></tr>
+<tr><td>Voicing</td><td>Folder labels, the duplicate check, festival voicing rules, the PML match</td></tr>
+<tr><td>Length</td><td>The program's running time; a festival entry's length</td></tr>
+<tr><td>Pepper #</td><td>Orders: the J.W. Pepper item page</td></tr>
+<tr><td>Prescribed list</td><td>The festival PML rule; the PML number is written here</td></tr>
+<tr><td>Last performed</td><td>Counts with the performance history (a year or a date)</td></tr>
+<tr><td>Purchase date</td><td>Filled when a new title is received from an order</td></tr>
+</tbody></table>
+<p>A field named <em>Last performed</em> or <em>Purchase Year</em> (or <em>Purchase date</em>, <em>Date purchased</em>) gets its role by itself. Any field can be given the Last performed role from its card.</p>
+<h2>The Library Card</h2>
+<table class="ref-table"><thead><tr><th>Setting</th><th>What it does</th></tr></thead><tbody>
+<tr><td>Organization</td><td>Shown under the MiKhoral name; printed on labels and programs</td></tr>
+<tr><td>Notes</td><td>Anything about this library</td></tr>
+<tr><td>Folder</td><td>Where the library is; <strong>Open Library Folder</strong></td></tr>
+<tr><td>ID letters</td><td>The letters every title ID starts with (section 11). <strong>Re-letter Unprinted IDs</strong> appears when some titles' labels haven't been printed.</td></tr>
+<tr><td>Borrowers</td><td>Linked MiKast files (section 12)</td></tr>
+<tr><td>Worked out</td><td>Columns MiKhoral works out: ID, Out, Available, Missing, Overdue, Last performed, Times performed. They can be sorted and filtered, not typed.</td></tr>
+<tr><td>Performed recently</td><td>N years (default 4): a program flags a title performed within this many</td></tr>
+<tr><td>Import mappings</td><td>How each CSV's columns were matched; ✕ forgets one</td></tr>
+</tbody></table>
+<a href="#" class="back-top">&#8593; top</a>
+</section>
+
+<section id="import">
+<h1>8. Importing and Exporting Titles</h1>
+<p>File ▸ <strong>Import Titles (CSV)…</strong> (or From a Spreadsheet on the start screen). Choose a CSV file, or copy cells in Excel or Google Sheets and paste them in. UTF-8 and older Excel (Windows-1252) files are both read.</p>
+<ul>
+  <li><strong>Each column</strong> goes to a field, to a <strong>New field…</strong> (its type is guessed; a choice list is filled from the column when it has 40 values or fewer), or is skipped.</li>
+  <li>Common headings are recognized: Song Title, Arr., # Copies, Cabinet, Pub #, Time…</li>
+  <li>A column called <em>Barcode</em>, <em>ID</em> or <em>Accession</em> becomes the <strong>title ID</strong>. Lettered IDs are kept; numbers-only IDs get the ID letters in front (or can be kept as numbers); IDs with a dash or other marks, and IDs already in use, get new ones.</li>
+  <li>The first rows are shown, and rows with problems are flagged.</li>
+  <li><strong>Duplicates</strong> are found by Title + Arranger + Voicing, as far as the CSV has those columns. Choose <strong>Skip</strong>, <strong>Merge</strong> or <strong>Add anyway</strong>, for all or row by row.</li>
+  <li>The matching is remembered by the headings: the next CSV with the same columns says "matched as …" and needs one click.</li>
+</ul>
+<p>File ▸ <strong>Export Titles CSV…</strong> saves all titles or only the ones the list shows, with every field (hidden ones too) and the ID first. It goes into <em>reports</em> and re-imports cleanly.</p>
+<a href="#" class="back-top">&#8593; top</a>
+</section>
+
+<section id="library">
+<h1>9. The Library: Search and Filters</h1>
+<ul>
+  <li>The list shows the fields set <strong>In the list</strong>, plus any worked-out columns. Click a heading to sort; it never re-sorts while you are typing in a title.</li>
+  <li>↑ / ↓ move through the list. <strong>+ Title</strong> (Ctrl+Shift+N) adds one.</li>
+  <li>The <strong>Files</strong> column shows ▤ when a title has files, ⚠ when one is missing from the folder.</li>
+</ul>
+<h2>Search</h2>
+<p>Ctrl+F. One box searches every field, attached file names, links, title IDs and copy IDs.</p>
+<ul>
+  <li>Every word must match, in any field. "Quoted words" must be together.</li>
+  <li>Case and accents are ignored: <em>esenvalds</em> finds Ešenvalds. Partial words match.</li>
+  <li>Esc in the box clears it.</li>
+</ul>
+<h2>Filter ▾</h2>
+<ul>
+  <li>Text, choice and tag fields: tick the values to keep, with counts, including <em>(blank)</em>.</li>
+  <li>Long text, links, and text fields with 150 or more values: <em>contains</em>.</li>
+  <li>Number, length and date: from–to. Yes / No: yes or no.</li>
+  <li><strong>Status</strong>: has copies out, overdue or missing. <strong>History</strong>: Not performed since, Never performed, Performed by, Times performed.</li>
+  <li>Filters are linked: each lists only the values left by the search and the filters before it. A value already ticked stays listed (0) so it can be unticked.</li>
+  <li>Filters show as chips under the toolbar; click one to change it, ✕ to remove it. With a single-value filter in use, a new title gets that value.</li>
+</ul>
+<h2>Saved ▾</h2>
+<p>Save the search words and filters under a name, then apply, update or delete it. Saved searches are kept in the library file.</p>
+<a href="#" class="back-top">&#8593; top</a>
+</section>
+
+<section id="card">
+<h1>10. The Title Card</h1>
+<p>Click a title to see its card. Every field that isn't hidden is shown by its type. A number or length that can't be read is kept and marked. <strong>Duplicate</strong> and <strong>Delete Title</strong> are on the card.</p>
+<ul>
+  <li><strong>Score cover</strong>: the first score PDF's cover shows as a small picture beside the title. Click it to open the PDF.</li>
+  <li><strong>Files</strong>: <strong>+ Score PDF</strong>, <strong>+ Recording</strong>, <strong>+ Part Track</strong> (with a part name), or drop files onto the card. They are copied into the library's folders. Each has Open and Show; taking one off leaves the file in the folder.</li>
+  <li><strong>Links</strong>: web addresses (a recording, the publisher's page).</li>
+  <li><strong>PML</strong>: with the PML list imported, the title's PML number, events and grade (section 23).</li>
+  <li><strong>Copies</strong>: section 11.</li>
+  <li><strong>Performances</strong>: the history and the programs using it (section 18).</li>
+  <li><strong>Festivals</strong>: the entries using it, and <strong>Add to Festival…</strong> (section 21).</li>
+  <li><strong>Purchases</strong>: what was bought and what is on order, with <strong>Order More…</strong> (section 24).</li>
+</ul>
+<p>Deleting a title asks first and says what goes with it: its copies and loans, its history. Its program items and festival selections keep its name as text. Its files stay in the folder.</p>
+<a href="#" class="back-top">&#8593; top</a>
+</section>
+
+<section id="copies">
+<h1>11. IDs and Copies</h1>
+<h2>IDs</h2>
+<ul>
+  <li>Every title has an ID: the <strong>ID letters</strong> and six digits (<em>K000031</em>). It is printed on the folder label.</li>
+  <li>A copy's ID is the title's ID, a dash and its number (<em>K000031-14</em>). It is printed on the copy label.</li>
+  <li>IDs come from one running series and are never reused. Box labels take their IDs from the same series.</li>
+  <li>The letters keep library IDs apart from student ID numbers. Changing them gives new titles the new letters; titles keep theirs. <strong>Re-letter Unprinted IDs</strong> gives the new letters to titles whose labels haven't been printed.</li>
+  <li>A title's ID can be edited on its card. It can't be numbers only, have a dash, or be in use; MiKhoral warns when its labels were already printed.</li>
+</ul>
+<h2>Numbered or Count Only</h2>
+<p>Each title's <strong>Copy mode</strong> is <strong>Numbered</strong> (#1, #2… each tracked) or <strong>Count only</strong> (how many are out, to whom). It can be switched later; switching to Numbered makes copies 1 to N.</p>
+<ul>
+  <li><strong>Copies owned</strong> keeps the numbered copies in step: raising it adds the next numbers. Lowering it asks, then retires the highest-numbered copies that are in. Numbers are never reused.</li>
+  <li>Missing and retired copies don't count as available.</li>
+</ul>
+<h2>The Copies Section</h2>
+<ul>
+  <li>The title ID; owned, out, overdue, missing and available.</li>
+  <li><strong>Check Out…</strong>, <strong>Check In…</strong>, <strong>Hand Out to a Group…</strong>, <strong>Print Labels…</strong> and <strong>History…</strong>.</li>
+  <li>A grid of copy numbers colored by status: in, out, overdue, missing (retired on request; worn copies marked). Click a number for that copy.</li>
+  <li><strong>Out now</strong>: who has which copies, with due dates.</li>
+</ul>
+<h2>A Copy</h2>
+<p>Its status and borrower, condition (Good / Worn / Damaged), a note, and its history. <strong>Check In</strong>, <strong>Mark Missing</strong>, <strong>Found</strong>, <strong>Retire</strong>, <strong>Back in Use</strong>.</p>
+<a href="#" class="back-top">&#8593; top</a>
+</section>
+
+<section id="mikast">
+<h1>12. Borrowers from M<span class="li">i</span>KAST</h1>
+<p>Fields ▸ the library card ▸ <strong>Borrowers</strong>. <strong>Link a MiKast File…</strong> adds a <em>.mikast</em> file; more than one can be linked. Its singers can then be picked as borrowers, and its groups are offered for programs, festivals and orders.</p>
+<ul>
+  <li>MiKhoral only <strong>reads</strong> MiKast: names, groups, sections (voice parts) and whether someone is active.</li>
+  <li>Sign-in numbers are read so a scanned student ID finds the singer. They are kept in memory only and <strong>never saved</strong> in the library.</li>
+  <li><strong>Read Again</strong> picks up changes made in MiKast. Each linked file is read when the library opens.</li>
+  <li><strong>Find…</strong>: the MiKast file moved or its folder was renamed. <strong>✕</strong> unlinks it.</li>
+  <li>Outside borrowers (another school, a director) are typed for each loan. There is no contacts list.</li>
+</ul>
+<a href="#" class="back-top">&#8593; top</a>
+</section>
+
+<section id="checkout">
+<h1>13. Check Out and Check In</h1>
+<h2>Check Out…</h2>
+<ul>
+  <li>Find singers by name, section or group; Enter adds the first match. Or add an <strong>outside borrower</strong> (a name and a note).</li>
+  <li>Each borrower gets the next copy. The number can be changed; MiKhoral checks it's free.</li>
+  <li>An optional <strong>due date</strong> (the last one used is offered) and a note. A loan is overdue from the day after its due date.</li>
+  <li>Count-only titles: how many to each borrower.</li>
+</ul>
+<h2>Check In…</h2>
+<ul>
+  <li>Every copy out is listed. Tick what came back, with its condition, or mark it <strong>Missing</strong>.</li>
+  <li><strong>Show: a group</strong> lists only one MiKast group's copies, for collecting from a class.</li>
+</ul>
+<h2>Hand Out to a Group…</h2>
+<ul>
+  <li>Choose the group, a section or all, and the order: by section (S1 … B2) then last name, or by last name. The last choice is remembered.</li>
+  <li><strong>Skip anyone who has one</strong> is on by default.</li>
+  <li>A preview shows each singer's copy number and any shortfall, then one step checks them all out.</li>
+</ul>
+<p>Programs and festivals hand out and collect every title at once (sections 17 and 21). They make ordinary loans, so Fast Scan, Check In and the reports include them.</p>
+<a href="#" class="back-top">&#8593; top</a>
+</section>
+
+<section id="fastscan">
+<h1>14. Fast Scan</h1>
+<p><strong>Fast Scan</strong> on the Library toolbar, or Utilities ▸ <strong>Fast Scan…</strong>. It is made for a USB barcode scanner, but every scan can also be typed and Enter pressed.</p>
+<h2>Check Out</h2>
+<ul>
+  <li>Scan or type the <strong>student ID</strong> (or type a name), then scan each copy label.</li>
+  <li>A copy out to someone else, or marked missing, asks first.</li>
+  <li>Count-only titles: scan the title (folder) label, then type how many.</li>
+</ul>
+<h2>Check In</h2>
+<ul>
+  <li>Scan each copy label. <strong>Worn</strong> and <strong>Damaged</strong> buttons on the line just scanned set its condition.</li>
+</ul>
+<h2>The Title Line</h2>
+<p>Fast Scan shows a <strong>Title</strong> line: the title whose card was open, then whichever title or copy was scanned last. Scanning a folder label sets it.</p>
+<div class="note">A number of <strong>1 to 3 digits</strong> is a copy number of the title on the Title line: with "Gloria" there, typing 14 means Gloria's copy #14. A number of <strong>4 or more digits</strong> is a student ID. To scan copies of another title, scan one of its copy labels or its folder label first.</div>
+<ul>
+  <li><strong>Undo</strong> takes back the last scan. Beeps and colored lines say what happened. The card behind updates with each scan.</li>
+  <li>Esc closes Fast Scan.</li>
+</ul>
+<h2>Scanning Anywhere</h2>
+<p>With Fast Scan closed, a scan outside a text box still works: a copy label opens that copy, a folder label opens its title, and a box label narrows the list to that location. A student ID says to use Fast Scan.</p>
+<a href="#" class="back-top">&#8593; top</a>
+</section>
+
+<section id="labels">
+<h1>15. Labels</h1>
+<p>File ▸ <strong>Print Labels…</strong>, or <strong>Print Labels…</strong> in a title's Copies section.</p>
+<table class="ref-table"><thead><tr><th>Kind</th><th>Shows</th><th>Barcode</th></tr></thead><tbody>
+<tr><td>Copy</td><td>Title (shortened), copy #, organization. Retired and missing copies are left out.</td><td>The copy ID</td></tr>
+<tr><td>Folder</td><td>Title, composer · arr., voicing · location</td><td>The title ID</td></tr>
+<tr><td>Box</td><td>Location, how many titles, organization, up to 12 titles with voicing ("and N more")</td><td>A box ID, given when its label is first printed</td></tr>
+</tbody></table>
+<ul>
+  <li><strong>Which</strong>: this title, the titles the list shows, or every title; <strong>Not printed yet</strong> or <strong>All</strong>. For one title, <strong>Copy numbers</strong> (<em>3, 7-9</em>) prints replacement labels.</li>
+  <li><strong>Sheets</strong>: 80-up 5167 (copies), 30-up 5160 (folders), 10-up 5163, 6-up 5164 (boxes), or a <strong>custom sheet</strong> (page size, columns, rows, label size, margins, gaps; inches, fractions or mm). Custom sheets are kept on this computer.</li>
+  <li><strong>Start at label #</strong>: type it or click the small sheet, so a part-used sheet isn't wasted.</li>
+  <li><strong>QR code</strong>: optional where it fits. It holds the same ID as the barcode.</li>
+  <li><strong>Test grid</strong> prints the label outlines. If they don't line up with the sheet, <strong>nudge</strong> in 1/32″ steps; the nudge is kept per sheet on this computer.</li>
+  <li>Bars are never narrower than 10 mil. An ID too long for the label is listed, and printing stays off until a bigger label is chosen.</li>
+  <li>After <strong>Print…</strong> or <strong>Save PDF</strong>, MiKhoral asks whether to mark the labels printed. That sets Not printed yet, Re-letter and the ID warning.</li>
+</ul>
+<div class="warn">&#9888; Print label sheets at actual size (100%), never "fit to page". PDFs go to <em>reports/labels</em>.</div>
+<a href="#" class="back-top">&#8593; top</a>
+</section>
+
+<section id="reports">
+<h1>16. Reports</h1>
+<p>File ▸ <strong>Reports…</strong>, or <strong>History…</strong> in a title's Copies section.</p>
+<table class="ref-table"><thead><tr><th>Report</th><th>What it shows</th></tr></thead><tbody>
+<tr><td>Still out</td><td>By borrower or by title; Everyone, a MiKast group or outside borrowers; only overdue if wanted. Overdue in red.</td></tr>
+<tr><td>End of term</td><td>Each borrower's music with a signature and date line. With Everyone, also the copies marked missing, their last borrower and since when.</td></tr>
+<tr><td>Copy history</td><td>One title's copies, or one copy (count-only titles: their loans)</td></tr>
+<tr><td>Inventory</td><td>The titles shown or every title: ID, title, credits, voicing, location, owned, out, missing, retired, available, with totals</td></tr>
+</tbody></table>
+<p>Each has <strong>Print…</strong>, <strong>Save PDF</strong> and <strong>CSV</strong> (the same rows), saved into <em>reports</em>.</p>
+<a href="#" class="back-top">&#8593; top</a>
+</section>
+
+<section id="programs">
+<h1>17. Programs</h1>
+<p><strong>Programs</strong> lists the programs by school year (newest first; ✓ performed). <strong>+ Program</strong> (Ctrl+Shift+N); ↑ / ↓ step through them.</p>
+<h2>The Program Card</h2>
+<ul>
+  <li>Name, dates with times (<strong>+ Date</strong> for more performances), venue, and the school year (from the first date, starting in August, or typed).</li>
+  <li><strong>Choirs</strong>: from the linked MiKast groups (their size is the active singers) or typed with a size.</li>
+  <li><strong>Changeover</strong> (default 0:30) between items, and notes.</li>
+</ul>
+<h2>Items</h2>
+<ul>
+  <li>Type part of a title's name; Enter takes the first match, or click one. <strong>Add to Program…</strong> on a title card does the same.</li>
+  <li><strong>+ Other item</strong>: Welcome / Speech, Intermission (15:00), Awards, Transition (1:00), Riser move (1:00), Other.</li>
+  <li>Each row: number, start time, title and ID, credits, choirs, featured performers, accompanist, flags and length. ▲ ▼ ✕, or drag to reorder.</li>
+  <li>Click a row for its details: <strong>Sung by</strong> (one or more choirs; with one choir in the program it's ticked by default), <strong>Featured</strong> performers (one per line: a name, or "Name, violin"), accompanist, its own length (blank uses the title's Length) and notes. The notes don't print; a <strong>program note</strong> for the audience (a translation, a dedication) is typed in the Printed Program window.</li>
+</ul>
+<h2>Running Time and Flags</h2>
+<ul>
+  <li>The running time adds the items' lengths and a changeover between each pair. It says how many items have no length.</li>
+  <li>Flags never block anything:
+    <ul>
+      <li>the same title twice in this program</li>
+      <li><strong>performed recently</strong>: within the library's N years (from the history or the Last performed field), naming the choir and event</li>
+      <li><strong>copies</strong>: the choirs' sizes add up to more than owned less missing. <strong>Add N to the Wish List</strong> makes an order line for the shortfall.</li>
+      <li>no length</li>
+    </ul></li>
+</ul>
+<h2>Program Folders</h2>
+<p><strong>Hand Out Program Folders…</strong>: choose a choir (a MiKast group, or one section). Every title the choir sings goes to every active singer, copy numbers in order, in the order chosen (by section or by last name). Count-only titles: one each. A preview shows shortfalls first. <strong>Collect Program Folders…</strong> checks them back in.</p>
+<h2>Prints</h2>
+<p>File ▸ <strong>Print Program…</strong> (Ctrl+P):</p>
+<ul>
+  <li><strong>Concert order</strong>: each item with credits, choir, featured performers and accompanist; numbers optional. A director's copy adds start times, lengths, notes and the running time.</li>
+  <li><strong>Folder list</strong>: each choir's titles, with copies needed, on hand and available.</li>
+</ul>
+<p>Saved into <em>programs/&lt;school year&gt;</em>.</p>
+<h2>Duplicate and Delete</h2>
+<ul>
+  <li><strong>Duplicate</strong> copies the items, choirs and printed program, as a planning program with no dates.</li>
+  <li><strong>Delete Program</strong>: a performed program asks whether to keep its history.</li>
+</ul>
+<a href="#" class="back-top">&#8593; top</a>
+</section>
+
+<section id="history">
+<h1>18. Performance History</h1>
+<ul>
+  <li><strong>Mark Performed</strong> on the program card logs each title once, on the first date, with its choirs and the program's name. It offers today if the program has no date. The program is then <strong>locked</strong>.</li>
+  <li><strong>Edit Again</strong> asks, then allows changes; the history follows them. <strong>Done Editing</strong> locks it again.</li>
+  <li><strong>Back to Planning</strong> asks, then takes the program's history out.</li>
+  <li>Name, venue, notes and school year can still be changed on a locked program.</li>
+</ul>
+<h2>On the Title Card: Performances</h2>
+<ul>
+  <li>Every performance, newest first. Logged ones link to their program or festival (festivals are marked ★); typed ones have ✕.</li>
+  <li><strong>+ Past Performance…</strong> types one in from before MiKhoral: date, choir, event. Tick <strong>A festival performance</strong> and add the singers' names so the festival rules can check later years.</li>
+  <li><strong>In programs</strong>: the programs using it. <strong>Add to Program…</strong>: a planning program, or New Program….</li>
+</ul>
+<h2>In the Library</h2>
+<ul>
+  <li>Worked-out columns <strong>Last performed</strong> and <strong>Times performed</strong>.</li>
+  <li>Filter ▾ ▸ History: <strong>Not performed since</strong> (a year or a date), <strong>Never performed</strong>, <strong>Performed by</strong> (a choir), <strong>Times performed</strong>.</li>
+  <li>A <strong>Last performed</strong> field from your old spreadsheet counts too: whichever is later, the field or the history. MiKhoral never writes to that field.</li>
+</ul>
+<a href="#" class="back-top">&#8593; top</a>
+</section>
+
+<section id="booklet">
+<h1>19. The Printed Program</h1>
+<p>The audience program for a concert. <strong>Printed Program…</strong> (gold) on the program card, or File ▸ <strong>Printed Program…</strong>. The settings are on the left in sections that open and close; the pages show on the right, as they will print.</p>
+<h2>Formats</h2>
+<table class="ref-table"><thead><tr><th>Format</th><th>Pages</th><th>Printed on</th></tr></thead><tbody>
+<tr><td>Booklet · letter folded</td><td>5½ × 8½″</td><td>Letter, 2 pages a side</td></tr>
+<tr><td>Booklet · legal folded</td><td>7 × 8½″</td><td>Legal</td></tr>
+<tr><td>Booklet · 11 × 17 folded</td><td>8½ × 11″</td><td>11 × 17</td></tr>
+<tr><td>Full pages · letter</td><td>8½ × 11″, as many as needed</td><td>Letter</td></tr>
+<tr><td>Single sheet · letter</td><td>One or two sides</td><td>Letter</td></tr>
+</tbody></table>
+<ul>
+  <li><strong>Booklets</strong> are arranged for double-sided printing, flipped on the <strong>short edge</strong>, and padded to a multiple of 4 pages (blank pages go before the back cover). <strong>Test Sheet…</strong> prints only the first sheet so you can check the flip: fold it, and page 2 should be upright inside the cover.</li>
+  <li><strong>Full pages</strong> and the <strong>single sheet</strong> print double-sided on the long edge. The single sheet uses a heading instead of a cover, leaves out picture ads, and names any section that doesn't fit.</li>
+  <li><strong>Save PDF for a print shop</strong> gives the pages one by one in reading order. Ask the shop if it needs a bleed; MiKhoral doesn't add one.</li>
+</ul>
+<h2>Styles</h2>
+<ul>
+  <li><strong>Classic</strong>: EB Garamond, small-capital headings. Choir rosters print as a table, the sections side by side.</li>
+  <li><strong>Modern</strong>: Libre Franklin, ruled headings.</li>
+  <li><strong>Formal</strong>: EB Garamond, centered, double rules, a double frame on the cover.</li>
+</ul>
+<h2>Sections</h2>
+<p>Each can be turned on or off; empty ones are left out. <strong>Start each section on a new page</strong> does what it says.</p>
+<table class="ref-table"><thead><tr><th>Section</th><th>What goes in it</th></tr></thead><tbody>
+<tr><td>Cover</td><td>Organization, a picture or logo, the name, a subtitle, dates with times, venue. The picture can go above or below the title, or at the top of the page; its size and the space below it are set with sliders.</td></tr>
+<tr><td>Program</td><td>The items under choir headings (with director and accompanist), credits on the right with dot leaders. Featured performers centered under the song. The title translation and text source can be shown or hidden. Welcome lines can be hidden one by one. Transitions and riser moves never print.</td></tr>
+<tr><td>Texts and Translations</td><td>For each song: language, title translation, original and translation. Side by side, line by line, or the translation only.</td></tr>
+<tr><td>The Choirs</td><td>Each choir's singers by section, from MiKast: <strong>As in MiKast</strong> (S1, S2…) or Soprano / Alto / Tenor / Bass, chosen per choir and remembered. A typed-in choir takes pasted names; a line ending in ":" starts a section.</td></tr>
+<tr><td>Director's note</td><td>Text with <strong>**bold**</strong> and <em>*italic*</em>, signed</td></tr>
+<tr><td>Staff</td><td>"Role: Name" lines with leaders</td></tr>
+<tr><td>Bios</td><td>Anyone, with a picture</td></tr>
+<tr><td>Thanks</td><td>Text</td></tr>
+<tr><td>Sponsors</td><td>Names by level</td></tr>
+<tr><td>Ads</td><td>Full, half, quarter page or business card, packed onto pages biggest first</td></tr>
+<tr><td>Back cover</td><td>Coming up, a line ("Please silence your phones"), the logo, the organization</td></tr>
+</tbody></table>
+<ul>
+  <li><strong>Song lines</strong> are made smaller, all alike, so each title and its credits fit on one line (<strong>Make the song lines smaller…</strong>, on by default). A very long one gets its own smaller size, then its credits move to the next line.</li>
+  <li>Names print first name first ("Rutter, John" prints John Rutter). The library keeps its own form, so it still sorts by last name.</li>
+  <li>The page count is shown with the sheets and paper needed. A piece longer than a page is outlined in red, and Print asks first.</li>
+  <li>Pictures go into <em>program art</em>, resized to at most 2400 pixels.</li>
+</ul>
+<h2>Saving and Printing</h2>
+<ul>
+  <li><strong>Print…</strong> (Ctrl+P) and <strong>Save PDF</strong>. PDFs go into <em>programs/&lt;school year&gt;</em>.</li>
+  <li><strong>Save as Word…</strong>: a .docx with the same content in reading order, page numbers, and named styles (Program Title, Choir, Song…) so one change restyles them all. For a folded booklet from Word: Layout ▸ Margins ▸ Custom ▸ Multiple pages: Book fold.</li>
+  <li><strong>Save as Library Defaults…</strong>: the format, style, logo, staff, thanks, sponsors, ads, back-cover line and note heading. New printed programs start from these.</li>
+</ul>
+<div class="note">The Word file names its fonts but doesn't include them. Install EB Garamond and Libre Franklin (both free) on the computer that opens it, or Word uses another font.</div>
+<a href="#" class="back-top">&#8593; top</a>
+</section>
+
+<section id="links">
+<h1>20. M<span class="li">i</span>STAGE and M<span class="li">i</span>KALLBOOK</h1>
+<p>MiStage and MiKallbook read a program straight from the library file. They never write to it.</p>
+<ul>
+  <li><strong>MiStage</strong> (Choir files): <strong>Utilities ▸ Performance from MiKhoral…</strong> makes a performance with one stage plot per song, named and in program order.</li>
+  <li><strong>MiKallbook</strong>: <strong>From a MiKhoral Program…</strong> makes the running order: songs with their credits, speeches, intermission, transitions and riser moves, with lengths and performers.</li>
+  <li>Both have <strong>Re-sync…</strong> to pick up later changes, and both say when the program has changed as their file opens. See their manuals for the details.</li>
+</ul>
+<div class="warn">&#9888; Programs live inside the <em>.mikhoral</em> file. <strong>Save the library</strong> in MiKhoral before MiStage or MiKallbook reads or re-syncs it.</div>
+<a href="#" class="back-top">&#8593; top</a>
+</section>
+
+<section id="festivals">
+<h1>21. Festivals</h1>
+<p>Solo and small-ensemble festivals, district or state. <strong>Festivals</strong> lists them by school year. <strong>+ Festival</strong> (Ctrl+Shift+N).</p>
+<h2>The Festival Card</h2>
+<ul>
+  <li>Name, dates, site, school year, and the <strong>entry deadline</strong> (red once it has passed while still planning).</li>
+  <li><strong>Students from</strong>: one or more MiKast groups. Their students are offered first.</li>
+  <li><strong>Event types</strong> and <strong>Rules</strong> panels, which open and close (section 22).</li>
+  <li><strong>Save Rules as Library Default</strong>: new festivals start with this festival's event types and rules.</li>
+  <li><strong>Duplicate</strong> (for next year): the types, rules and groups, with no entries. <strong>Delete</strong> can keep the history, so the past-years rule still works.</li>
+</ul>
+<h2>Event Types</h2>
+<p>The Missouri starter list: Vocal Solo, Piano Solo, SSA / SSAA / TTB / TTBB / SAB / SATB trios, quartets, sextets and double quartets, Madrigal, Misc. Vocal Duet, Misc. Vocal Ensemble, and the large ensembles. Each type has:</p>
+<ul>
+  <li>a kind (vocal solo, piano solo, small ensemble, misc. ensemble, large ensemble)</li>
+  <li>singers (min–max), selections, and how many must be on the PML</li>
+  <li>the literature's minimum voicing, the <strong>PML event</strong> it matches on the list, an event code for the CSV, and a per-type school limit</li>
+</ul>
+<p>Every value can be edited, and types can be added. A type in use can't be deleted.</p>
+<h2>Entries</h2>
+<ul>
+  <li><strong>+ Entry</strong>, grouped by event type. New entries are named "SSA Trio A", "SSA Trio B"…; the name follows a change of type until you type your own. <strong>⧉</strong> makes another entry like this one (same selections and accompanist, no students). <strong>Show only flagged</strong> narrows the list.</li>
+  <li><strong>Selections</strong>: search the library (each result shows PML and whether its voicing fits), or <strong>Type One…</strong> for music not in the library. With the PML list imported, the search also offers up to 6 PML pieces for the event that you don't own. ▲ reorders.</li>
+  <li><strong>Students</strong>: by name, by student ID (4 or more digits), or typed. The <strong>part</strong> starts from the MiKast section (Piano for a piano solo) and is chosen from a list for this entry only: S1 … B2, Soprano … Bass, Piano, or <strong>Other…</strong>. Inactive students and students not found in MiKast are marked.</li>
+  <li>Large ensembles have a <strong>Choir</strong> instead of students.</li>
+  <li>Accompanist (any MiKast name, or typed), entry number, length (the selections' lengths added up unless typed), notes. Misc. ensembles have <strong>Not the traditional voicing</strong>.</li>
+</ul>
+<h2>Students View</h2>
+<p>Every student with their entries, parts and selections, and their own flags. Click an entry to open it.</p>
+<h2>Music, Prints and History</h2>
+<ul>
+  <li><strong>Hand Out Festival Music…</strong>: each entry's library selections to its MiKast students, one copy each (a student singing a title in two entries gets one copy). All entries or one; <strong>Skip anyone who has one</strong> is on by default. Typed students and typed selections get no loan. <strong>Collect Festival Music…</strong> checks them in.</li>
+  <li>File ▸ <strong>Print Festival…</strong> (Ctrl+P): the entry list by event type (the flags at the end, for a director's copy), per student, and accompanists. Print…, Save PDF into <em>programs/&lt;school year&gt;</em>, and <strong>CSV</strong> into <em>reports</em>, with a row per entry or a row per student, for copying into the entry site.</li>
+  <li><strong>Mark Performed</strong> logs each library selection with the entry and its students, and locks the festival. <strong>Edit Again</strong> and <strong>Back to Planning</strong> work as for programs. Festival performances count in Last performed, Times performed and the performed-recently flag.</li>
+  <li>On a title card, <strong>Add to Festival…</strong> adds the title to any entry that isn't locked.</li>
+</ul>
+<a href="#" class="back-top">&#8593; top</a>
+</section>
+
+<section id="rules">
+<h1>22. Festival Rules</h1>
+<p>Each rule is a switch with its settings, per festival. A rule that's broken puts a <strong>red flag</strong> on the entry (and in the Students view); gray notes are things to check by eye. Flags never stop you saving. The counts show on the festival card and in the festivals list.</p>
+<table class="ref-table"><thead><tr><th>#</th><th>Rule</th><th>Default</th></tr></thead><tbody>
+<tr><td>1</td><td>Entries per student: 1 vocal solo, 1 piano solo, 2 small ensembles (misc. included)</td><td>On</td></tr>
+<tr><td>2</td><td>Two ensembles must be different event types</td><td>Off</td></tr>
+<tr><td>2b</td><td>A student in two identical ensembles doesn't sing the same selection in both (checked only when rule 6 is off)</td><td>On</td></tr>
+<tr><td>3</td><td>The number of singers fits the event</td><td>On</td></tr>
+<tr><td>4</td><td>The number of selections</td><td>On</td></tr>
+<tr><td>5</td><td>Selections on the Prescribed Music List (PML), as many as the event asks</td><td>On</td></tr>
+<tr><td>6</td><td>Small ensembles of the same voicing don't sing the same selection in the same school year (every festival that year)</td><td>On</td></tr>
+<tr><td>7</td><td>Not a selection a large ensemble from the school sings that year</td><td>On</td></tr>
+<tr><td>8</td><td>Not a selection from a past year's festival with any of the same students</td><td>On</td></tr>
+<tr><td>9</td><td>The literature's voicing fits the event</td><td>On</td></tr>
+<tr><td>10</td><td>A misc. ensemble isn't the same as a listed event (the <em>Not the traditional voicing</em> tick clears it)</td><td>On</td></tr>
+<tr><td>11</td><td>Entries per school per event type</td><td>Off</td></tr>
+<tr><td>P</td><td>A student doesn't sing the exact same part in two ensembles</td><td>Off</td></tr>
+</tbody></table>
+<ul>
+  <li><strong>Rule 5</strong> with the PML list imported: a red flag when the selection isn't listed for the entry's event ("isn't listed for SSA Trio (it is for SATB Quartet …)"), is Out of Print, or has a number that isn't on the list. Without the list, any letter or digit in the Prescribed list field counts as on it. A list code set in the rule must be found in the field.</li>
+  <li><strong>Rule 8</strong> matches students by MiKast id, or by name (case, accents and punctuation ignored), so a new MiKast file each year still matches. A past festival performance typed in without names says "check the singers".</li>
+  <li><strong>Rule P</strong> compares the part each student sings in each entry, not their usual MiKast part.</li>
+</ul>
+<p>Voicings are read as described in Appendix B.</p>
+<a href="#" class="back-top">&#8593; top</a>
+</section>
+
+<section id="pml">
+<h1>23. The PML List</h1>
+<p>Utilities ▸ <strong>PML List…</strong> ▸ <strong>Import…</strong> reads the MSHSAA Prescribed Music List (the .xlsx from the MSHSAA site, or a CSV) and keeps it in the library. A new import replaces the list (it asks first). <strong>Remove List</strong> takes it out and leaves the numbers in your field.</p>
+<h2>Match to PML</h2>
+<p>The window compares every title with the list. It counts the titles that already have the right number and those not on the list (most large-ensemble titles), and shows two groups to act on:</p>
+<table class="ref-table"><thead><tr><th>Group</th><th>What to do</th></tr></thead><tbody>
+<tr><td>Matched</td><td>Look them over, then <strong>Write N Numbers</strong></td></tr>
+<tr><td>Review</td><td><strong>Accept</strong> writes the number; <strong>Skip</strong> hides the row (<strong>Show skipped</strong> brings it back)</td></tr>
+</tbody></table>
+<p>The numbers are written into the field with the <strong>Prescribed list</strong> role. If no field has it, the window says so: give a field that role in Fields first.</p>
+<ul>
+  <li>Titles are matched with case, accents, punctuation, (parentheses) and a leading The / A / An ignored. A composer's or arranger's last name must match too.</li>
+  <li>A number is written for you only when exactly one piece matches, the field has no number yet, and the title's Voicing is one the piece is listed for. Everything else goes to Review: for example "number differs", "voicing differs", "title only" and "two pieces".</li>
+  <li>The voicing test is exact, not a minimum: an SATB copy against an SSA-only listing is probably a different arrangement.</li>
+</ul>
+<h2>On the Title Card</h2>
+<p>The PML line shows the number, its events and grade, and <strong>Out of Print</strong> in red. It also says "listed as …" when the list's title differs, "#… isn't on the PML list" for a wrong number, and "On the PML as #…" for a match not yet written.</p>
+<a href="#" class="back-top">&#8593; top</a>
+</section>
+
+<section id="wish">
+<h1>24. Orders: the Wish List</h1>
+<p><strong>Orders</strong> has two lists: <strong>Wish List</strong> (lines grouped Wish list / Ordered / Received; <strong>Show received</strong>) and <strong>Orders</strong>. The toolbar shows how many open wish-list lines there are and their total.</p>
+<h2>Adding a Line</h2>
+<ul>
+  <li><strong>+ Item</strong> (Ctrl+Shift+N) for a new title: title, composer, arranger, voicing, publisher, catalog #, prescribed list. When the title, arranger and voicing match a library title, MiKhoral says "<strong>You own N copies (location): N available</strong>"; one click turns the line into more copies of that title. With the PML list imported, <strong>Fill from the PML</strong> searches pieces not in the library.</li>
+  <li><strong>Order More…</strong> on a title card: a line for more copies, showing what is owned and available.</li>
+  <li><strong>Add N to the Wish List</strong> on a program item short of copies, and <strong>buy</strong> on a typed festival selection.</li>
+</ul>
+<h2>A Line</h2>
+<ul>
+  <li><strong>For</strong>: a MiKast group, a program's choir, or a festival entry. Picking one fills the quantity with the <strong>suggestion</strong>: its size plus the <strong>Spare %</strong> (toolbar, default 10), rounded up (14 + 10% = 16). <strong>Use N</strong> puts the suggestion back after a change.</li>
+  <li><strong>Buy from</strong> (the vendor) and its item # (J.W. Pepper's is the Pepper #); <strong>Search &lt;vendor&gt;</strong> and <strong>Search another site…</strong> (section 26).</li>
+  <li>Quantity, price each, the line total, and a note.</li>
+  <li><strong>Add to an order…</strong>, or a new order.</li>
+</ul>
+<p>There is no budget: the totals are there to read.</p>
+<a href="#" class="back-top">&#8593; top</a>
+</section>
+
+<section id="orders">
+<h1>25. Orders and Receiving</h1>
+<h2>An Order</h2>
+<ul>
+  <li><strong>+ Order</strong>: PO #, vendor (J.W. Pepper unless changed; an order made from a line takes the line's vendor), date ordered, notes.</li>
+  <li>Add a wish-list line, or every wish-list line, then shipping and other charges. The total is worked out.</li>
+  <li><strong>Mark Ordered</strong> dates it today if it has no date, and moves its lines to Ordered. <strong>Back to Draft</strong> works until something is received.</li>
+  <li>Deleting an order sends its lines back to the wish list.</li>
+</ul>
+<h2>Receive…</h2>
+<ul>
+  <li>Choose the date and how many arrived of each line (the default is what is still to come).</li>
+  <li><strong>A new title</strong> is made from the line: numbered copies and an ID, the Pepper #, and the purchase date (your Purchase Year field).</li>
+  <li><strong>An owned title</strong>: Copies owned goes up and the new copies continue the numbers. A count-only title's count goes up.</li>
+  <li>A <strong>partial</strong> receipt leaves the line Ordered and the order "Partly received". A later receipt adds to the same title.</li>
+  <li>Each receipt is listed in the title's <strong>Purchases</strong>: date, copies, price, vendor, PO.</li>
+</ul>
+<h2>Printing</h2>
+<p>File ▸ <strong>Print Order…</strong> (Ctrl+P): this order or the wish list, with item #, quantity, title, credits, voicing, publisher, who it's for, and prices with totals. The <strong>CSV</strong> puts the item # and quantity first, for pasting into Pepper's cart; it goes into <em>reports</em>.</p>
+<a href="#" class="back-top">&#8593; top</a>
+</section>
+
+<section id="vendors">
+<h1>26. Vendors and Searches</h1>
+<p>Orders toolbar ▸ <strong>Vendors…</strong>: where music is bought, and how each site is searched.</p>
+<ul>
+  <li>Each vendor has a name, an item page address (<em>{n}</em> stands for the item #), a search address (<em>{q}</em> for the words), and what to search: the title alone, title + arranger (or composer), or title + voicing too.</li>
+  <li><strong>Try</strong> opens a test search. ↑ reorders. <strong>+ Vendor</strong> adds one. <strong>Add Back the Starters</strong> restores the four below.</li>
+  <li>Renaming a vendor moves its wish-list lines and draft orders with it.</li>
+</ul>
+<table class="ref-table"><thead><tr><th>Starter</th><th>How it searches</th></tr></thead><tbody>
+<tr><td>J.W. Pepper</td><td>The item page from the Pepper #; otherwise title + arranger (or composer)</td></tr>
+<tr><td>earthsongs</td><td>The item page from the item # (S-378); otherwise title + composer</td></tr>
+<tr><td>Endeavor Music Publishing</td><td>The title alone: the site matches the whole phrase, so extra words find nothing. Its item # works in the same search.</td></tr>
+<tr><td>Sheet Music Plus</td><td>Title + voicing (otherwise piano and organ editions come first)</td></tr>
+</tbody></table>
+<p>On a line, <strong>Search &lt;vendor&gt;</strong> opens the item page when the line has an item #, otherwise a search. Names are searched first name first, without commas.</p>
+<a href="#" class="back-top">&#8593; top</a>
+</section>
+
+<section id="trouble">
+<h1>27. Troubleshooting</h1>
+<table class="ref-table"><thead><tr><th>What you see</th><th>What to do</th></tr></thead><tbody>
+<tr><td>"saved by a newer MiKhoral"</td><td>Install the same version of MiKhoral on this computer as the one that saved it.</td></tr>
+<tr><td>MiStage or MiKallbook refuses the library as newer</td><td>Update MiStage and MiKallbook along with MiKhoral.</td></tr>
+<tr><td>MiStage or MiKallbook doesn't see a program change</td><td>Save the library in MiKhoral, then Re-sync.</td></tr>
+<tr><td>MiKast file not found</td><td>Fields ▸ library card ▸ Borrowers ▸ <strong>Find…</strong> on that file.</td></tr>
+<tr><td>A singer is missing from the borrowers</td><td>Check they are in a linked MiKast file and active, then <strong>Read Again</strong>.</td></tr>
+<tr><td>The scanner types the ID but nothing happens</td><td>The scanner must send Enter after each scan. Check its setup sheet.</td></tr>
+<tr><td>Fast Scan: "no copy #14"</td><td>A short number belongs to the title on the Title line. Scan a copy label or folder label of the right title first.</td></tr>
+<tr><td>Labels print out of line</td><td>Print at 100% (actual size). Print the Test grid and nudge.</td></tr>
+<tr><td>Printing is off in the Labels window</td><td>An ID is too long for the label: it is listed. Choose a bigger label.</td></tr>
+<tr><td>The booklet pages are upside down inside</td><td>Print double-sided, flipping on the <strong>short</strong> edge. Use Test Sheet… first.</td></tr>
+<tr><td>The Word program uses the wrong font</td><td>Install EB Garamond and Libre Franklin on that computer.</td></tr>
+<tr><td>A vendor search finds nothing</td><td>Endeavor matches the whole phrase: shorten the title. For any vendor, check Vendors… ▸ Try.</td></tr>
+<tr><td>The score cover picture is wrong</td><td>It is the first score PDF on the title. Delete the <em>thumbs</em> folder to have them all drawn again.</td></tr>
+<tr><td>"… is open in another program"</td><td>The PDF or CSV is open in a viewer or in Excel. Close it and save again.</td></tr>
+</tbody></table>
+<a href="#" class="back-top">&#8593; top</a>
+</section>
+
+<section id="keys">
+<h1>Appendix A: Keys</h1>
+<table class="ref-table"><thead><tr><th>Key</th><th>Action</th></tr></thead><tbody>
+<tr><td>Ctrl+N / Ctrl+O</td><td>New (the start screen) / Open</td></tr>
+<tr><td>Ctrl+S / Ctrl+Shift+S</td><td>Save / Save As</td></tr>
+<tr><td>Ctrl+Shift+N</td><td>+ Title, + Program, + Festival, + Item or + Field, by view</td></tr>
+<tr><td>Ctrl+F</td><td>Search the library</td></tr>
+<tr><td>Ctrl+P</td><td>Print Program, Print Festival or Print Order, by view; Print in the Printed Program, Labels and Reports windows</td></tr>
+<tr><td>↑ / ↓</td><td>Move through the list</td></tr>
+<tr><td>Esc</td><td>Close a window or menu; clear the search</td></tr>
+<tr><td>F1</td><td>This manual</td></tr>
+</tbody></table>
+<p>On a Mac, use Cmd for Ctrl.</p>
+<a href="#" class="back-top">&#8593; top</a>
+</section>
+
+<section id="readings">
+<h1>Appendix B: How Values Are Read</h1>
+<h2>Voicing (festival rules)</h2>
+<ul>
+  <li>"SSA or TTB" and "SSA, SAB" each give two readings; either can pass. "SA(T)B" is read as both SATB and SAB.</li>
+  <li>The event's voicing is a minimum: more divisions of the same voices pass (SSAA for an SSA Trio); other voices don't (SATB for an SSA Trio). 2-part passes only for the misc. events.</li>
+  <li>"3-Part Mixed", "3 part treble", "Mixed Voices" and similar can't be checked exactly, and give a gray "check" note. A blank voicing gives "voicing not read: check".</li>
+</ul>
+<h2>Prescribed list</h2>
+<p>Without the PML list imported, a value counts as on the list only if it has a letter or a digit, so "." and blanks count as not on it.</p>
+<h2>Length</h2>
+<p>3.5 is 3:30. A whole number up to 20 is minutes (4 is 4:00); above 20 it is seconds (225 is 3:45).</p>
+<h2>School year</h2>
+<p>Starts in August: a concert in October 2026 is in 2026-27.</p>
+<a href="#" class="back-top">&#8593; top</a>
+</section>
+
+<section id="glossary">
+<h1>Appendix C: Glossary</h1>
+<table class="ref-table"><thead><tr><th>Word</th><th>Meaning</th></tr></thead><tbody>
+<tr><td>Library</td><td>A MiKhoral file: one per school or organization</td></tr>
+<tr><td>Title</td><td>A piece the library owns, with its fields and copies</td></tr>
+<tr><td>Field</td><td>A column of the library: Composer, Voicing, Location…</td></tr>
+<tr><td>Role</td><td>What MiKhoral uses a field for, whatever it is named</td></tr>
+<tr><td>Title ID / copy ID</td><td>K000031 (on the folder label) / K000031-14 (on copy #14)</td></tr>
+<tr><td>Numbered / Count only</td><td>Each copy tracked by number / only how many are out</td></tr>
+<tr><td>Borrower</td><td>A singer from MiKast, or an outside borrower typed for a loan</td></tr>
+<tr><td>Program</td><td>A concert or event built from library titles</td></tr>
+<tr><td>Printed program</td><td>The audience program</td></tr>
+<tr><td>Changeover</td><td>Time allowed between program items</td></tr>
+<tr><td>Featured performer</td><td>A soloist or instrumentalist named under a song</td></tr>
+<tr><td>Festival / entry</td><td>A solo and ensemble festival / one solo or ensemble in it</td></tr>
+<tr><td>Event type</td><td>SSA Trio, Vocal Solo…: its size, selections and voicing</td></tr>
+<tr><td>Selection</td><td>A piece an entry performs</td></tr>
+<tr><td>PML</td><td>The MSHSAA Prescribed Music List (Prescribed Graded Music List)</td></tr>
+<tr><td>Flag</td><td>A rule or check an entry or program item doesn't meet; never blocks saving</td></tr>
+<tr><td>Wish list line</td><td>Music to buy: a new title or more copies of one</td></tr>
+<tr><td>Spare %</td><td>Added to a choir's size for the suggested quantity</td></tr>
+</tbody></table>
+<a href="#" class="back-top">&#8593; top</a>
+</section>
+
+  </div>
+</div>
+
+<div class="manual-footer">MiKhoral &middot; All rights reserved &middot; Version 2026.01 &middot; Manual v1</div>
+
+<script>
+const sections = document.querySelectorAll('section[id]');
+const links = document.querySelectorAll('.sidebar a');
+const obs = new IntersectionObserver(entries => {
+  entries.forEach(e => {
+    if (e.isIntersecting) {
+      links.forEach(l => l.classList.remove('active'));
+      const a = document.querySelector('.sidebar a[href="#' + e.target.id + '"]');
+      if (a) a.classList.add('active');
+    }
+  });
+}, { rootMargin: '-20% 0px -70% 0px' });
+sections.forEach(s => obs.observe(s));
+</script>
+</body>
+</html>

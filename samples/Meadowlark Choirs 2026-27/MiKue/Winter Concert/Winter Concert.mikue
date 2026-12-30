@@ -1,0 +1,250 @@
+{
+  "format": "micue",
+  "version": 1,
+  "name": "Untitled Show",
+  "settings": {
+    "outputLabel": "",
+    "midiTriggers": {},
+    "midiOut": {
+      "devices": []
+    }
+  },
+  "cues": [
+    {
+      "id": "cmy88k4ru6f69c",
+      "number": "1",
+      "type": "audio",
+      "preWait": 0,
+      "then": "none",
+      "notes": "",
+      "name": "Walk-in music",
+      "audio": {
+        "path": "media/Walk-in music.wav",
+        "level": -12,
+        "fadeIn": 3,
+        "fadeOut": 0,
+        "start": 0,
+        "end": null,
+        "playCount": 0,
+        "fadeEachPass": false,
+        "normalize": true,
+        "loudness": {
+          "key": "0.000|22.000",
+          "sig": "970200/44100/1",
+          "lufs": -16.73,
+          "peakDb": -4.44
+        }
+      }
+    },
+    {
+      "id": "cmy88k5xxe0c62",
+      "number": "2",
+      "type": "fade",
+      "preWait": 0,
+      "then": "none",
+      "notes": "",
+      "name": "Fade walk-in",
+      "fade": {
+        "target": "cmy88k4ru6f69c",
+        "level": -60,
+        "duration": 5,
+        "stopAtEnd": true
+      }
+    }
+  ],
+  "pads": [
+    {
+      "id": "pad1",
+      "name": "",
+      "mode": "play",
+      "audio": {
+        "path": "",
+        "level": 0,
+        "fadeIn": 0,
+        "fadeOut": 0,
+        "start": 0,
+        "end": null,
+        "playCount": 1,
+        "fadeEachPass": false,
+        "normalize": true
+      }
+    },
+    {
+      "id": "pad2",
+      "name": "",
+      "mode": "play",
+      "audio": {
+        "path": "",
+        "level": 0,
+        "fadeIn": 0,
+        "fadeOut": 0,
+        "start": 0,
+        "end": null,
+        "playCount": 1,
+        "fadeEachPass": false,
+        "normalize": true
+      }
+    },
+    {
+      "id": "pad3",
+      "name": "",
+      "mode": "play",
+      "audio": {
+        "path": "",
+        "level": 0,
+        "fadeIn": 0,
+        "fadeOut": 0,
+        "start": 0,
+        "end": null,
+        "playCount": 1,
+        "fadeEachPass": false,
+        "normalize": true
+      }
+    },
+    {
+      "id": "pad4",
+      "name": "",
+      "mode": "play",
+      "audio": {
+        "path": "",
+        "level": 0,
+        "fadeIn": 0,
+        "fadeOut": 0,
+        "start": 0,
+        "end": null,
+        "playCount": 1,
+        "fadeEachPass": false,
+        "normalize": true
+      }
+    },
+    {
+      "id": "pad5",
+      "name": "",
+      "mode": "play",
+      "audio": {
+        "path": "",
+        "level": 0,
+        "fadeIn": 0,
+        "fadeOut": 0,
+        "start": 0,
+        "end": null,
+        "playCount": 1,
+        "fadeEachPass": false,
+        "normalize": true
+      }
+    },
+    {
+      "id": "pad6",
+      "name": "",
+      "mode": "play",
+      "audio": {
+        "path": "",
+        "level": 0,
+        "fadeIn": 0,
+        "fadeOut": 0,
+        "start": 0,
+        "end": null,
+        "playCount": 1,
+        "fadeEachPass": false,
+        "normalize": true
+      }
+    },
+    {
+      "id": "pad7",
+      "name": "",
+      "mode": "play",
+      "audio": {
+        "path": "",
+        "level": 0,
+        "fadeIn": 0,
+        "fadeOut": 0,
+        "start": 0,
+        "end": null,
+        "playCount": 1,
+        "fadeEachPass": false,
+        "normalize": true
+      }
+    },
+    {
+      "id": "pad8",
+      "name": "",
+      "mode": "play",
+      "audio": {
+        "path": "",
+        "level": 0,
+        "fadeIn": 0,
+        "fadeOut": 0,
+        "start": 0,
+        "end": null,
+        "playCount": 1,
+        "fadeEachPass": false,
+        "normalize": true
+      }
+    },
+    {
+      "id": "pad9",
+      "name": "",
+      "mode": "play",
+      "audio": {
+        "path": "",
+        "level": 0,
+        "fadeIn": 0,
+        "fadeOut": 0,
+        "start": 0,
+        "end": null,
+        "playCount": 1,
+        "fadeEachPass": false,
+        "normalize": true
+      }
+    },
+    {
+      "id": "pad10",
+      "name": "",
+      "mode": "play",
+      "audio": {
+        "path": "",
+        "level": 0,
+        "fadeIn": 0,
+        "fadeOut": 0,
+        "start": 0,
+        "end": null,
+        "playCount": 1,
+        "fadeEachPass": false,
+        "normalize": true
+      }
+    },
+    {
+      "id": "pad11",
+      "name": "",
+      "mode": "play",
+      "audio": {
+        "path": "",
+        "level": 0,
+        "fadeIn": 0,
+        "fadeOut": 0,
+        "start": 0,
+        "end": null,
+        "playCount": 1,
+        "fadeEachPass": false,
+        "normalize": true
+      }
+    },
+    {
+      "id": "pad12",
+      "name": "",
+      "mode": "play",
+      "audio": {
+        "path": "",
+        "level": 0,
+        "fadeIn": 0,
+        "fadeOut": 0,
+        "start": 0,
+        "end": null,
+        "playCount": 1,
+        "fadeEachPass": false,
+        "normalize": true
+      }
+    }
+  ],
+  "savedAt": "2026-12-29T04:58:36.710Z"
+}

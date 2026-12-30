@@ -1,0 +1,32 @@
+{
+  "mikast": {
+    "name": "MiKast", "folder": "mikast-app", "about": "Cast & company",
+    "tint": ["#2f7a44", "#173d22"], "exts": ["mikast"],
+    "settings": "mikast-settings.json", "fileVar": "prodPath", "dataKey": "prod", "saveFn": "saveProd", "saves": ["prod:save"], "savesCheck": true
+  },
+  "mistage": {
+    "name": "MiStage", "folder": "mistage-app", "about": "Risers, seating & blocking",
+    "tint": ["#a0521f", "#50290f"], "exts": ["mistage"],
+    "settings": "mistage-settings.json", "fileVar": "ensPath", "dataKey": "ens", "saveFn": "saveEns", "saves": ["ens:save"]
+  },
+  "mikue": {
+    "name": "MiKue", "folder": "mikue-app", "about": "Sound cues & click tracks",
+    "tint": ["#8a2f45", "#481522"], "exts": ["mikue"],
+    "settings": "micue-settings.json", "fileVar": "showPath", "dataKey": "show", "saveFn": "saveShow", "saves": ["show:save"]
+  },
+  "mikostume": {
+    "name": "MiKostume", "folder": "mikostume-app", "about": "Costumes & concert wear",
+    "tint": ["#4a6f9a", "#22384f"], "exts": ["mikostume"],
+    "settings": "mikostume-settings.json", "fileVar": "docPath", "dataKey": "file", "saveFn": "saveDoc", "saves": ["file:save"]
+  },
+  "mikhoral": {
+    "name": "MiKhoral", "folder": "mikhoral-app", "about": "Choral library & programs",
+    "tint": ["#5a5a60", "#29292d"], "exts": ["mikhoral"],
+    "settings": "mikhoral-settings.json", "fileVar": "docPath", "dataKey": "file", "saveFn": "saveDoc", "saves": ["file:save"]
+  },
+  "mikallbook": {
+    "name": "MiKallbook", "folder": "mikallbook", "about": "Prompt book & cue calling",
+    "tint": ["#806032", "#3d2c12"], "exts": ["mikallbook"],
+    "settings": "micallbook-settings.json", "fileVar": "showPath", "dataKey": "show", "saveFn": "saveShow", "saves": ["show:save"]
+  }
+}

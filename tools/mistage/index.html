@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta http-equiv="Content-Security-Policy"
+      content="default-src 'self' file:; script-src 'self' file:; style-src 'self' file: 'unsafe-inline'; font-src 'self' file: data:; img-src 'self' file: data: blob:; connect-src 'none'">
+<title>MiStage</title>
+<link rel="stylesheet" href="mi-fonts.css">
+<link rel="stylesheet" href="mi-theme.css">
+<link rel="stylesheet" href="mistage.css">
+</head>
+<body>
+
+<div id="frame">
+<div class="mi-console" id="console">
+  <!-- Brushed aluminum texture (same filter as MiKonsole, MiKue and MiKast) -->
+  <div class="mi-console-texture">
+    <svg xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice">
+      <defs>
+        <filter id="hbrush" x="0%" y="0%" width="100%" height="100%" color-interpolation-filters="sRGB" primitiveUnits="userSpaceOnUse">
+          <feTurbulence type="turbulence" baseFrequency="0.003 0.33" numOctaves="3" seed="29" result="scratches"/>
+          <feColorMatrix type="saturate" values="0" in="scratches" result="gs"/>
+          <feComponentTransfer in="gs" result="cs">
+            <feFuncR type="linear" slope="2.6" intercept="-0.75"/>
+            <feFuncG type="linear" slope="2.6" intercept="-0.75"/>
+            <feFuncB type="linear" slope="2.6" intercept="-0.75"/>
+          </feComponentTransfer>
+          <feTurbulence type="turbulence" baseFrequency="0.001 0.25" numOctaves="1" seed="7" result="bands"/>
+          <feColorMatrix type="saturate" values="0" in="bands" result="gb"/>
+          <feComponentTransfer in="gb" result="cb">
+            <feFuncR type="linear" slope="0.5" intercept="-0.08"/>
+            <feFuncG type="linear" slope="0.5" intercept="-0.08"/>
+            <feFuncB type="linear" slope="0.5" intercept="-0.08"/>
+          </feComponentTransfer>
+          <feBlend in="cs" in2="cb" mode="screen" result="combined"/>
+          <feTurbulence type="fractalNoise" baseFrequency="0.55" numOctaves="4" seed="17" result="grain"/>
+          <feColorMatrix type="saturate" values="0" in="grain" result="gg"/>
+          <feBlend in="combined" in2="gg" mode="screen" result="full"/>
+          <feBlend in="SourceGraphic" in2="full" mode="soft-light" result="out"/>
+          <feComposite in="out" in2="SourceGraphic" operator="in"/>
+        </filter>
+      </defs>
+      <rect width="100%" height="100%" fill="#2c2c2c"/>
+      <rect width="100%" height="100%" filter="url(#hbrush)" opacity="0.11" fill="#949292"/>
+    </svg>
+  </div>
+
+  <div id="consoleInner">
+    <!-- ── Header ─────────────────────────────────────────────────── -->
+    <div class="mi-header">
+      <div class="mi-header-left">
+      <div class="mi-brand">
+        <svg width="40" height="50" viewBox="0 0 32 40" fill="none" style="display:block;flex-shrink:0">
+          <!-- Risers in an arc with singers on them -->
+          <path d="M3 27 Q16 17 29 27" stroke="#d4a84b" stroke-width="1.4" stroke-linecap="round"/>
+          <path d="M5.5 32 Q16 23.5 26.5 32" stroke="#d4a84b" stroke-width="1.4" stroke-linecap="round"/>
+          <path d="M8 37 Q16 30 24 37" stroke="#d4a84b" stroke-width="1.4" stroke-linecap="round"/>
+          <circle cx="9" cy="21.6" r="2" fill="#d4a84b" opacity="0.9"/>
+          <circle cx="16" cy="19" r="2" fill="#d4a84b" opacity="0.9"/>
+          <circle cx="23" cy="21.6" r="2" fill="#d4a84b" opacity="0.9"/>
+          <circle cx="11.6" cy="26.6" r="1.8" fill="#d4a84b" opacity="0.6"/>
+          <circle cx="20.4" cy="26.6" r="1.8" fill="#d4a84b" opacity="0.6"/>
+          <circle cx="16" cy="31" r="1.7" fill="#d4a84b" opacity="0.45"/>
+          <path d="M16 3 L17.2 6.6 L21 6.6 L18 8.8 L19.1 12.4 L16 10.2 L12.9 12.4 L14 8.8 L11 6.6 L14.8 6.6 Z" fill="#d4a84b" opacity="0.85"/>
+        </svg>
+        <div>
+          <div class="mi-brand-name">M<span class="mi-brand-i">i</span>STAGE</div>
+          <div class="mi-brand-sub" id="brandSub">Risers &amp; Seating</div>
+        </div>
+      </div>
+
+      <!-- File area: same look as MiKonsole's file bar, in the header -->
+      <div class="mi-file">
+        <div class="mi-file-label" id="fileLabel">Ensemble</div>
+        <div class="mi-file-name" id="ensName" title="Not saved yet">Untitled Ensemble</div>
+        <button class="mi-file-btn" id="btnNew" title="New: Choir, Show Choir or Dramatic (Ctrl+N)">New</button>
+        <button class="mi-file-btn" id="btnOpen" title="Open a MiStage file (Ctrl+O)">Open</button>
+        <button class="mi-file-btn" id="btnSave" title="Save (Ctrl+S)">Save</button>
+        <button class="mi-file-btn" id="btnSaveAs" title="Save under a new name (Ctrl+Shift+S)">Save As</button>
+        <div class="mi-file-status" id="fileStatus">unsaved</div>
+      </div>
+      </div>
+
+      <div class="mi-status-bar">
+        <!-- Members | Setups -->
+        <div class="seg mode-seg" role="group" aria-label="Mode">
+          <button class="mi-btn seg-btn" id="btnModeMembers" title="The Ensemble's members">Members</button>
+          <button class="mi-btn seg-btn" id="btnModeSetups" title="Performances and their stage plots">Stage Plots</button>
+        </div>
+        <div class="hdr-sep"></div>
+        <!-- Utilities menu -->
+        <div class="mi-menu" id="utilWrap">
+          <button class="mi-btn" id="btnUtil" aria-haspopup="true" aria-expanded="false" title="Import, voice parts, export">Utilities <span class="menu-caret">▾</span></button>
+          <div class="menu-list" id="utilMenu" role="menu">
+            <button class="menu-item" role="menuitem" id="miImport"><span>Import Members…</span><span class="menu-hint">CSV or paste</span></button>
+            <button class="menu-item" role="menuitem" id="miParts"><span id="miPartsText">Voice Parts…</span><span class="menu-hint">names and colors</span></button>
+            <div class="menu-sep"></div>
+            <button class="menu-item" role="menuitem" id="miKhoral"><span>Performance from MiKhoral…</span><span class="menu-hint">a concert program</span></button>
+            <button class="menu-item" role="menuitem" id="miPrint"><span>Print &amp; PDF…</span><span class="menu-hint">Ctrl+P</span></button>
+            <button class="menu-item" role="menuitem" id="miAttend" hidden><span>Attendance Grid…</span><span class="menu-hint">roll book from MiKast</span></button>
+            <button class="menu-item" role="menuitem" id="miShare"><span>Share Performance…</span><span class="menu-hint">PDF + QR for phones</span></button>
+            <button class="menu-item" role="menuitem" id="miVideo" hidden><span>Video…</span><span class="menu-hint">MP4 of the blocking</span></button>
+            <button class="menu-item" role="menuitem" id="miCsv"><span>Export Members CSV</span><span class="menu-hint">opens in Excel</span></button>
+            <div class="menu-sep"></div>
+            <button class="menu-item" role="menuitem" id="miManual"><span>User Manual</span><span class="menu-hint">F1</span></button>
+            <button class="menu-item" role="menuitem" id="miAbout"><span>About MiStage</span><span class="menu-hint">version</span></button>
+          </div>
+        </div>
+        <div class="hdr-sep"></div>
+        <button class="mi-btn mi-btn-exit" id="btnExit">Exit</button>
+      </div>
+    </div>
+
+    <!-- ── Members toolbar ────────────────────────────────────────── -->
+    <div class="toolbar" id="membersToolbar">
+      <button class="mi-btn mi-btn-go tb-add" id="btnAddMember" title="Add a member (Ctrl+Shift+N)">+ Member</button>
+      <input class="mi-input tb-search" id="search" type="search" placeholder="Search names, parts, labels…  (Ctrl+F)" spellcheck="false">
+      <label class="tb-field"><span class="mi-label" id="partFilterLabel">Part</span>
+        <select class="mi-select" id="partFilter" title="Show one voice part"></select></label>
+      <label class="tb-check" title="Also show members who have left the Ensemble"><input type="checkbox" id="showInactive"> Show inactive</label>
+      <div class="tb-fill"></div>
+      <span class="mi-label" id="memberCount"></span>
+    </div>
+
+    <!-- ── Members body ───────────────────────────────────────────── -->
+    <div id="membersBody">
+      <div class="list-wrap">
+        <div class="members-head" id="membersHead"></div>
+        <div class="list-scroll mi-scroll" id="memberList"></div>
+      </div>
+      <div class="mi-frame card-frame"><div class="card-wrap mi-scroll" id="memberCard"></div></div>
+    </div>
+
+    <!-- ── Setups toolbar ─────────────────────────────────────────── -->
+    <div class="toolbar" id="setupsToolbar">
+      <button class="mi-btn mi-btn-go tb-add" id="btnAddPerf" title="Add a performance (Ctrl+Shift+P)">+ Performance</button>
+      <button class="mi-btn tb-add" id="btnAddMid" hidden>+ Scene</button>
+      <button class="mi-btn tb-add" id="btnAddSetup" title="Add a stage plot to the selected performance (Ctrl+Shift+N)">+ Stage Plot</button>
+      <div class="tb-fill"></div>
+      <span class="mi-label" id="setupCount"></span>
+    </div>
+
+    <!-- ── Setups body ────────────────────────────────────────────── -->
+    <div id="setupsBody">
+      <div class="list-wrap">
+        <div class="tree-head"><span id="treeHeadText">Performances and stage plots</span><button class="mi-btn tree-collapse" id="btnListToggle" title="Hide the list for more room">◂</button></div>
+        <div class="list-scroll mi-scroll" id="setupTree"></div>
+        <div class="tree-foot" id="treeFoot" hidden></div>
+      </div>
+      <div class="mi-frame card-frame"><div class="card-wrap mi-scroll" id="setupCard"></div></div>
+    </div>
+  </div>
+</div>
+</div>
+
+<!-- Voice Parts -->
+<div class="modal-overlay" id="partsOverlay">
+  <div class="modal parts-modal" id="partsBody"></div>
+</div>
+
+<!-- Import Members -->
+<div class="modal-overlay" id="importOverlay">
+  <div class="rp-dialog import-dialog" id="importBody"></div>
+</div>
+
+<!-- New Setup / Copy Setup To -->
+<div class="modal-overlay" id="setupDlgOverlay">
+  <div class="modal setup-dlg" id="setupDlgBody"></div>
+</div>
+
+<!-- Copy a scene or beat To (blocking.js) -->
+<div class="modal-overlay" id="blkDlgOverlay">
+  <div class="modal setup-dlg" id="blkDlgBody"></div>
+</div>
+
+<!-- Number Line (floor.js, Phase 8) -->
+<div class="modal-overlay" id="nlOverlay">
+  <div class="modal nl-dlg" id="nlBody"></div>
+</div>
+
+<!-- Video (video.js, Phase 12) -->
+<div class="modal-overlay" id="vdOverlay">
+  <div class="modal vd-dlg" id="vdBody"></div>
+</div>
+
+<!-- Platforms (platforms.js, Phase 9) -->
+<div class="modal-overlay" id="plOverlay">
+  <div class="modal pl-dlg" id="plBody"></div>
+</div>
+
+<!-- Start screen: Choir, Show Choir, Dramatic or Open File (Phase 7) -->
+<div class="start-overlay" id="startOverlay">
+  <div class="start-box" id="startBody"></div>
+</div>
+
+<!-- MiKast: choose a group / re-sync preview -->
+<div class="modal-overlay" id="mkOverlay">
+  <div class="modal mk-modal" id="mkBody"></div>
+</div>
+
+<!-- MiKhoral: a performance from a program / re-sync (khoral.js) -->
+<div class="modal-overlay" id="khOverlay">
+  <div class="modal kh-modal" id="khBody"></div>
+</div>
+
+<!-- Modal (questions) -->
+<div class="modal-overlay" id="modalOverlay">
+  <div class="modal">
+    <div class="modal-msg" id="modalMsg"></div>
+    <div class="modal-detail" id="modalDetail"></div>
+    <div class="modal-btns" id="modalBtns"></div>
+  </div>
+</div>
+
+<!-- Canvas: right-click menu, label text -->
+<div class="menu-list ctx-menu" id="ctxMenu" role="menu"></div>
+<div class="modal-overlay" id="cvPromptOverlay">
+  <div class="modal cv-prompt" id="cvPromptBody"></div>
+</div>
+
+<!-- Share a performance with phones -->
+<div class="modal-overlay" id="shOverlay">
+  <div class="modal share-dlg" id="shBody"></div>
+</div>
+
+<!-- Print & PDF (Phase 5) -->
+<div class="modal-overlay" id="prOverlay">
+  <div class="modal print-dlg" id="prBody"></div>
+</div>
+
+<div id="toasts"></div>
+
+<script src="stage-io.js"></script>
+<script src="app.js"></script>
+<script src="setups.js"></script>
+<script src="blocking.js"></script>
+<script src="canvas.js"></script>
+<script src="seating.js"></script>
+<script src="floor.js"></script>
+<script src="platforms.js"></script>
+<script src="arrange.js"></script>
+<script src="play.js"></script>
+<script src="vendor/mp4-muxer/mp4-muxer.js"></script>
+<script src="vendor/webm-muxer/webm-muxer.js"></script>
+<script src="video.js"></script>
+<script src="print.js"></script>
+<script src="vendor/qrcode/qrcode.js"></script>
+<script src="share.js"></script>
+<script src="bprint.js"></script>
+<script src="mikast.js"></script>
+<script src="attend-grid.js"></script>
+<script src="attend.js"></script>
+<script src="khoral.js"></script>
+<script src="mi-menubar.js"></script>
+</body>
+</html>

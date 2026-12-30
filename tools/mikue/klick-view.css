@@ -1,0 +1,208 @@
+/* ════════════════════════════════════════════════════════════════════
+   MiKue: Klick View (MiKlick). Shared look from mi-theme.css.
+   Built to be read at a glance from a music stand: one huge measure
+   number, the beats of the measure, and a strip of what's coming.
+   ════════════════════════════════════════════════════════════════════ */
+
+:root {
+  --kv-count:  var(--mi-gold-bright);   /* count-in and beat 1 */
+  --kv-beat:   var(--mi-text);
+  --kv-strip:  #191917;
+  --kv-ivory:  #e6dcc0;                 /* patch changes */
+}
+
+/* Dim (2026-12-18): the whites and creams go to darker grays, so a screen
+   facing the house isn't a bright spot. Gold (count-in, beat 1) stays. */
+body.dim {
+  --mi-text:       #69645a;
+  --mi-text-dim:   #5c564c;
+  --mi-text-muted: #4a463e;
+  --kv-beat:       #69645a;
+  --kv-ivory:      #69645a;
+}
+/* Footer buttons keep their normal cream words: dimmed, they look inactive */
+body.dim .kv-transport .mi-btn { --mi-text: #f0e8d0; }
+
+body {
+  display: flex; flex-direction: column; height: 100vh;
+  background: var(--mi-bg);
+}
+::selection { background: var(--mi-gold); color: #111; }
+
+/* ── Header ──────────────────────────────────────────────────────────── */
+.kv-head {
+  display: flex; align-items: center; gap: 18px;
+  padding: 12px 24px; border-bottom: 1px solid #2c2b27; min-height: 54px;
+}
+.kv-brand { font-size: 26px; }   /* look and lowercase i from mi-theme .mi-brand-name */
+.kv-meta { margin-left: auto; font-family: var(--mi-font-mono); font-size: 15px; color: var(--mi-text-dim); white-space: nowrap; }
+.kv-muted {
+  display: none; align-items: center; gap: 6px;
+  padding: 5px 10px; border-radius: 5px; border: 1px solid #7a5a20;
+  color: #f0c060; background: #2a1e08; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; font-size: 13px;
+}
+.kv-muted svg { width: 18px; height: 18px; }
+body.visual .kv-muted { display: inline-flex; }
+
+/* ── Measure + beats ─────────────────────────────────────────────────── */
+.kv-now {
+  flex: 1 1 auto; min-height: 0;
+  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: clamp(10px, 3vh, 36px);
+  padding: 12px 24px;
+}
+/* Song name and state, centered above the measure number */
+.kv-title { display: flex; flex-direction: column; align-items: center; max-width: 100%; text-align: center; }
+.kv-state {
+  font-weight: 700; font-size: clamp(13px, 1.9vh, 20px); letter-spacing: 4px; text-transform: uppercase;
+  color: var(--mi-text-muted); min-height: 1.2em;
+}
+.kv-state.playing { color: var(--mi-go-border); }
+.kv-state.ready { color: var(--mi-gold-bright); }
+.kv-cue {
+  font-weight: 700; font-size: clamp(24px, 5vh, 56px); line-height: 1.1; color: var(--mi-text);
+  white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 100%;
+}
+body.idle .kv-cue { color: var(--mi-text-muted); }
+.kv-row {
+  display: flex; align-items: center; justify-content: center; gap: clamp(28px, 6vw, 110px);
+}
+.kv-measure { display: flex; flex-direction: column; align-items: center; min-width: 2.2ch; }
+.kv-num {
+  font-family: var(--mi-font-ui); font-weight: 700;
+  font-size: clamp(110px, 34vh, 420px); line-height: 0.84;
+  font-variant-numeric: tabular-nums; color: var(--mi-text);
+}
+.kv-label {
+  margin-top: clamp(8px, 2vh, 22px);
+  font-weight: 700; font-size: clamp(15px, 2.4vh, 24px); letter-spacing: 4px; text-transform: uppercase;
+  color: var(--mi-text-muted);
+}
+body.count .kv-num, body.count .kv-label { color: var(--kv-count); }
+body.idle .kv-num, body.stopped .kv-num { color: #4a4740; }
+
+.kv-beats { display: grid; grid-auto-flow: column; gap: clamp(8px, 1.3vw, 18px); }
+.kv-beats span {
+  width: clamp(48px, 9.5vh, 104px); aspect-ratio: 1; border-radius: 10px;
+  border: 2px solid #4a4840; display: grid; place-items: center;
+  font-weight: 700; font-size: clamp(22px, 4.6vh, 48px); color: #a89c86;
+  /* No fades: a box lights and goes dark exactly on the click */
+}
+.kv-beats span.on { background: var(--kv-beat); border-color: var(--kv-beat); color: #141414; }
+.kv-beats span.on.one { background: var(--kv-count); border-color: var(--kv-count); color: #1d1406; }
+body.idle .kv-beats span, body.stopped .kv-beats span { opacity: .45; }
+
+/* ── Strip ───────────────────────────────────────────────────────────── */
+.kv-strip {
+  position: relative; height: clamp(130px, 26vh, 300px);
+  background: var(--kv-strip); border-top: 1px solid #2c2b27; border-bottom: 1px solid #2c2b27;
+}
+.kv-strip canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+body:not(.idle):not(.stopped) .kv-strip { cursor: grab; touch-action: none; }
+.kv-strip.drag { cursor: grabbing; }
+
+/* ── Transport ───────────────────────────────────────────────────────── */
+.kv-transport { display: flex; align-items: center; gap: 10px; padding: 14px 24px 16px; flex-wrap: wrap; }
+.kv-btn { padding: 10px 16px; font-size: 15px; }
+.kv-btn svg { width: 18px; height: 18px; }
+.kv-btn.on { background: #2a1e08; border-color: #c09030; color: #f0c060; }
+.kv-fill { flex: 1; }
+.kv-keys { width: 100%; font-family: var(--mi-font-mono); font-size: 11px; color: var(--mi-text-dim); letter-spacing: .5px; }
+body.idle .kv-transport .kv-btn:not(.kv-nextbtn):not(.kv-cuebtn), body.stopped .kv-transport .kv-btn:not(.kv-nextbtn):not(.kv-cuebtn) { opacity: .35; pointer-events: none; }
+.kv-next { display: flex; flex-direction: column; align-items: flex-end; min-width: 0; max-width: 34vw; margin-right: 4px; flex: 0 0 auto; box-sizing: border-box; }   /* width set from the longest title (klick-view.js) */
+.kv-next-k { font-weight: 700; font-size: 11px; letter-spacing: 2px; text-transform: uppercase; color: var(--mi-text-muted); }
+.kv-next-v { font-weight: 700; font-size: 18px; color: var(--mi-text); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 100%; }
+.kv-next.none .kv-next-v { color: var(--mi-text-muted); }
+.kv-nextbtn { padding: 12px 18px; font-size: 16px; }
+.kv-nextbtn[disabled] { opacity: .35; pointer-events: none; }
+/* ◀ Cue / Cue ▶ (2026-12-18): live in every state, dim at the ends of the list */
+.kv-cuebtn { padding: 12px 14px; font-size: 16px; }
+.kv-cuebtn[disabled] { opacity: .35; pointer-events: none; }
+
+@media (max-width: 760px) {
+  .kv-next { display: none; }
+  .kv-row { flex-direction: column; gap: 18px; }
+  .kv-meta { display: none; }
+  .kv-keys { display: none; }
+}
+
+/* Stopped after a song: Restart and ◀ / ▶ stay live for rehearsal */
+body.rehearse #kvRestart, body.rehearse #kvPrev, body.rehearse #kvNext { opacity: 1; pointer-events: auto; }
+body.rehearse .kv-num { color: var(--mi-text-dim); }
+
+/* Hold point (fermata): the beat stays lit, Release appears */
+.kv-release { display: none; padding: 12px 26px; font-size: 18px; letter-spacing: 3px; }
+body.held .kv-release { display: inline-flex; }
+body.held .kv-label { color: var(--mi-gold-bright); }
+
+/* A marked song (Audio cue, no click): time left instead of measures */
+body.song .kv-beats { display: none; }
+body.song #kvRestart, body.song #kvPrev, body.song #kvNext, body.song #kvVisual { opacity: .35; pointer-events: none; }
+body.song #kvStop { opacity: 1; pointer-events: auto; }
+body.song .kv-num { color: var(--mi-text); }
+body.song .kv-cue { color: var(--mi-text); }
+
+/* 2026.02 reskin: the conductor display keeps Barlow Condensed for its numbers
+   and words, so nothing a conductor reads at a distance changes. Buttons still
+   follow the suite theme. */
+body, .kv-num { font-family: var(--mi-font-i); }
+
+/* Patch changes (MIDI out, 2026-11-21): next change, lit ivory as it's sent */
+.kv-patch {
+  display: flex; align-items: baseline; gap: 16px; max-width: 94vw; min-width: 0;
+  padding: 6px 18px; border-radius: 8px; border: 2px solid #4a4840;
+}
+.kv-patch.off { display: none; }
+.kv-patch.done { visibility: hidden; }
+.kv-patch-k { font-weight: 700; font-size: clamp(12px, 1.8vh, 18px); letter-spacing: 3px; text-transform: uppercase; color: var(--mi-text-muted); white-space: nowrap; }
+.kv-patch-at { font-weight: 700; font-size: clamp(18px, 3vh, 32px); color: var(--mi-text-dim); white-space: nowrap; font-variant-numeric: tabular-nums; }
+.kv-patch-v { font-weight: 700; font-size: clamp(18px, 3vh, 32px); color: var(--kv-ivory); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; min-width: 0; }
+.kv-patch.now { background: var(--kv-ivory); border-color: var(--kv-ivory); }       /* no fade: lit as it's sent */
+.kv-patch.now span { color: #1a1208; }
+
+/* Resend patches: only for a running song with patch changes */
+.kv-resend { display: none; }
+body.has-patches .kv-resend { display: inline-flex; }
+
+/* ── Sound pads (2026-12-07) ─────────────────────────────────────────────
+   The show's pads, slid in from the right like MiKue's Pads panel. Sits
+   between the header and the transport (klick-view.js sets top/bottom) so
+   Stop, Next Song and the Pads button stay in reach. Pads fire in the main
+   window; this only shows them. Look copied from mikue.css's pads. */
+:root { --t-audio: #4cc4c4; }
+.kv-pads { width: 520px; max-width: calc(100vw - 24px); right: 12px; }
+.kv-pads-body { flex: 1; min-height: 0; padding: 14px 14px 20px; }
+.pad-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+.pad {
+  position: relative; height: 118px; padding: 10px 10px 0; border-radius: 8px; cursor: pointer;
+  background: var(--mi-key-base); border: 1px solid color-mix(in srgb, var(--t-audio) 45%, #000); border-top: 3px solid var(--t-audio);
+  display: flex; flex-direction: column; overflow: hidden; user-select: none;
+  transition: background 0.12s, border-color 0.12s, transform 0.06s;
+  --mk-face: var(--mk-face-lite); background-image: var(--mk-face) !important; box-shadow: var(--mk-raise);
+}
+.pad:hover { background: #2f3b3b; border-color: var(--t-audio); box-shadow: var(--mk-raise-h); }
+.pad:active { background-image: var(--mk-face-in) !important; box-shadow: var(--mk-press); transform: translateY(var(--mk-sink)); }
+.pad.empty { border-style: dashed; border-color: #5a5444; border-top: 3px dashed #5a5444; cursor: default; }
+.pad.empty, .pad.empty:hover, .pad.empty:active { background-image: none !important; box-shadow: none; transform: none; }
+.pad.empty:hover { background: #343434; border-color: #7a7058; }
+.pad.error { border-color: var(--mi-err); }
+.pad.running { background: #294343; border-color: var(--t-audio); box-shadow: var(--mk-lit), 0 0 10px rgba(76,196,196,0.35); }
+.pad.hit { animation: kvPadHit 0.25s ease-out; }
+@keyframes kvPadHit { 0% { background: #336969; } 100% { } }
+.pad-key { font-family: var(--mi-font-num); font-weight: 800; font-size: 26px; line-height: 1; color: var(--mi-text-dim); }
+.pad.running .pad-key { color: var(--t-audio); }
+.pad-name {
+  font-family: var(--mi-font-read); font-size: 15px; font-weight: 600; color: var(--mi-text); margin-top: 4px;
+  line-height: 1.15; overflow: hidden; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical;
+}
+.pad-meta { font-family: var(--mi-font-mono); font-size: 11px; color: var(--mi-text-dim); margin-top: auto; padding-bottom: 5px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.pad-bar { position: absolute; left: 0; right: 0; bottom: 0; height: 3px; background: rgba(0,0,0,0.4); }
+.pad-fill { height: 100%; width: 0%; background: var(--t-audio); }
+.pad-hint { font-family: var(--mi-font-mono); font-size: 10px; color: var(--mi-text-dim); margin: 10px 2px 14px; line-height: 1.6; }
+
+/* The Pads button stays live when idle, stopped or with a song playing (other transport buttons dim then) */
+body.idle #kvPads, body.stopped #kvPads, body.song #kvPads { opacity: 1; pointer-events: auto; }
+body.idle #kvDim, body.stopped #kvDim, body.song #kvDim { opacity: 1; pointer-events: auto; }
+
+/* A MIDI song (2026-12-12): live, no click. Resend patches stays usable */
+body.midisong .kv-resend { display: inline-flex; }
+body.midisong #kvResend { opacity: 1; pointer-events: auto; }

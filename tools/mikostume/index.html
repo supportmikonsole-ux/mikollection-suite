@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta http-equiv="Content-Security-Policy"
+      content="default-src 'self' file:; script-src 'self' file:; style-src 'self' file: 'unsafe-inline'; font-src 'self' file: data:; img-src 'self' file: data: blob:; connect-src 'none'">
+<title>MiKostume</title>
+<link rel="stylesheet" href="mi-fonts.css">
+<link rel="stylesheet" href="mi-theme.css">
+<link rel="stylesheet" href="mikostume.css">
+</head>
+<body>
+
+<div id="frame">
+<div class="mi-console" id="console">
+  <!-- Brushed aluminum texture (same filter as MiKonsole, MiKue, MiKast and MiStage) -->
+  <div class="mi-console-texture">
+    <svg xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice">
+      <defs>
+        <filter id="hbrush" x="0%" y="0%" width="100%" height="100%" color-interpolation-filters="sRGB" primitiveUnits="userSpaceOnUse">
+          <feTurbulence type="turbulence" baseFrequency="0.003 0.33" numOctaves="3" seed="29" result="scratches"/>
+          <feColorMatrix type="saturate" values="0" in="scratches" result="gs"/>
+          <feComponentTransfer in="gs" result="cs">
+            <feFuncR type="linear" slope="2.6" intercept="-0.75"/>
+            <feFuncG type="linear" slope="2.6" intercept="-0.75"/>
+            <feFuncB type="linear" slope="2.6" intercept="-0.75"/>
+          </feComponentTransfer>
+          <feTurbulence type="turbulence" baseFrequency="0.001 0.25" numOctaves="1" seed="7" result="bands"/>
+          <feColorMatrix type="saturate" values="0" in="bands" result="gb"/>
+          <feComponentTransfer in="gb" result="cb">
+            <feFuncR type="linear" slope="0.5" intercept="-0.08"/>
+            <feFuncG type="linear" slope="0.5" intercept="-0.08"/>
+            <feFuncB type="linear" slope="0.5" intercept="-0.08"/>
+          </feComponentTransfer>
+          <feBlend in="cs" in2="cb" mode="screen" result="combined"/>
+          <feTurbulence type="fractalNoise" baseFrequency="0.55" numOctaves="4" seed="17" result="grain"/>
+          <feColorMatrix type="saturate" values="0" in="grain" result="gg"/>
+          <feBlend in="combined" in2="gg" mode="screen" result="full"/>
+          <feBlend in="SourceGraphic" in2="full" mode="soft-light" result="out"/>
+          <feComposite in="out" in2="SourceGraphic" operator="in"/>
+        </filter>
+      </defs>
+      <rect width="100%" height="100%" fill="#2c2c2c"/>
+      <rect width="100%" height="100%" filter="url(#hbrush)" opacity="0.11" fill="#949292"/>
+    </svg>
+  </div>
+
+  <div id="consoleInner">
+    <!-- ── Header ─────────────────────────────────────────────────── -->
+    <div class="mi-header">
+      <div class="mi-header-left">
+      <div class="mi-brand">
+        <svg width="40" height="50" viewBox="0 0 32 40" fill="none" style="display:block;flex-shrink:0">
+          <!-- A hanger with a gown on it, and a star -->
+          <path d="M16 9.2 C16 7.2 18.6 7 18.6 5.4 C18.6 4.1 17.4 3.2 16 3.2 C14.7 3.2 13.6 4 13.5 5.2" stroke="#d4a84b" stroke-width="1.4" stroke-linecap="round"/>
+          <path d="M16 9.2 L4 16.2 H28 Z" stroke="#d4a84b" stroke-width="1.4" stroke-linejoin="round"/>
+          <path d="M11.4 16.2 C12 19 13.2 20.2 13 22.6 L8.4 37 H23.6 L19 22.6 C18.8 20.2 20 19 20.6 16.2" fill="#d4a84b" opacity="0.85"/>
+          <path d="M13 22.6 Q16 24 19 22.6" stroke="#2c2c2c" stroke-width="0.9" stroke-linecap="round"/>
+          <path d="M26.5 22 L27.2 24.1 L29.4 24.1 L27.6 25.4 L28.3 27.5 L26.5 26.2 L24.7 27.5 L25.4 25.4 L23.6 24.1 L25.8 24.1 Z" fill="#d4a84b" opacity="0.8"/>
+        </svg>
+        <div>
+          <div class="mi-brand-name">M<span class="mi-brand-i">i</span>KOSTUME</div>
+          <div class="mi-brand-sub" id="brandSub">Choir Garments</div>
+        </div>
+      </div>
+
+      <!-- File area: same look as MiKonsole's file bar, in the header -->
+      <div class="mi-file">
+        <div class="mi-file-label" id="fileLabel">School Year</div>
+        <div class="mi-file-name" id="fileName" title="Not saved yet">Untitled</div>
+        <button class="mi-file-btn" id="btnNew" title="New: Choir, Show Choir or Play / Musical (Ctrl+N)">New</button>
+        <button class="mi-file-btn" id="btnOpen" title="Open a MiKostume file (Ctrl+O)">Open</button>
+        <button class="mi-file-btn" id="btnSave" title="Save (Ctrl+S)">Save</button>
+        <button class="mi-file-btn" id="btnSaveAs" title="Save under a new name (Ctrl+Shift+S)">Save As</button>
+        <div class="mi-file-status" id="fileStatus">unsaved</div>
+      </div>
+      </div>
+
+      <div class="mi-status-bar">
+        <!-- People | Ensembles (Choir) / Ensemble (Show Choir) / Production -->
+        <div class="seg mode-seg" role="group" aria-label="Mode">
+          <button class="mi-btn seg-btn" id="btnModePeople" title="Everyone in this file, with their measurements">People</button>
+          <button class="mi-btn seg-btn" id="btnModeWear" title="Garments: robes, dresses, tuxes, costumes… assigned, handed out and checked in">Garments</button>
+          <button class="mi-btn seg-btn" id="btnModePlot" title="The costume plot: scenes or songs, who's in them, and their looks" hidden>Plot</button>
+          <button class="mi-btn seg-btn" id="btnModePieces" title="Pieces: what each look is made of, and where each one is up to" hidden>Pieces</button>
+          <button class="mi-btn seg-btn" id="btnModeFits" title="Fittings and the to-do list">Fittings</button>
+          <button class="mi-btn seg-btn" id="btnModeSetup" title="The file's settings and MiKast links">Ensembles</button>
+        </div>
+        <div class="hdr-sep"></div>
+        <!-- Utilities menu -->
+        <div class="mi-menu" id="utilWrap">
+          <button class="mi-btn" id="btnUtil" aria-haspopup="true" aria-expanded="false" title="Import, export, new school year, manual">Utilities <span class="menu-caret">▾</span></button>
+          <div class="menu-list" id="utilMenu" role="menu">
+            <button class="menu-item" role="menuitem" id="miImport"><span>Import People…</span><span class="menu-hint">CSV or paste</span></button>
+            <button class="menu-item" role="menuitem" id="miCsv"><span>Export People CSV</span><span class="menu-hint">with measurements</span></button>
+            <div class="menu-sep"></div>
+            <button class="menu-item" role="menuitem" id="miPrint"><span>Print &amp; PDF…</span><span class="menu-hint">Ctrl+P</span></button>
+            <button class="menu-item" role="menuitem" id="miWearTypes"><span>Garment Types…</span><span class="menu-hint">the kinds of garment</span></button>
+            <button class="menu-item" role="menuitem" id="miWearCsv"><span>Export Garments CSV</span><span class="menu-hint">every garment</span></button>
+            <button class="menu-item" role="menuitem" id="miPieceTypes"><span>Piece Types…</span><span class="menu-hint">the kinds of piece</span></button>
+            <button class="menu-item" role="menuitem" id="miPiecesCsv"><span>Export Pieces CSV</span><span class="menu-hint">every piece</span></button>
+            <div class="menu-sep" id="miYearSep"></div>
+            <button class="menu-item" role="menuitem" id="miNewYear"><span>New Year from This One…</span><span class="menu-hint">next school year</span></button>
+            <div class="menu-sep"></div>
+            <button class="menu-item" role="menuitem" id="miManual"><span>User Manual</span><span class="menu-hint">F1</span></button>
+            <button class="menu-item" role="menuitem" id="miAbout"><span>About MiKostume</span><span class="menu-hint">version</span></button>
+          </div>
+        </div>
+        <div class="hdr-sep"></div>
+        <button class="mi-btn mi-btn-exit" id="btnExit">Exit</button>
+      </div>
+    </div>
+
+    <!-- ── People toolbar ─────────────────────────────────────────── -->
+    <div class="toolbar" id="peopleToolbar">
+      <button class="mi-btn mi-btn-go tb-add" id="btnAddPerson" title="Add a person (Ctrl+Shift+N)">+ Person</button>
+      <input class="mi-input tb-search" id="search" type="search" placeholder="Search names, parts, roles…  (Ctrl+F)" spellcheck="false">
+      <label class="tb-field"><span class="mi-label" id="filterLabel">Ensemble</span>
+        <select class="mi-select" id="filter"></select></label>
+      <label class="tb-check" title="Also show people who have left"><input type="checkbox" id="showInactive"> Show inactive</label>
+      <div class="tb-fill"></div>
+      <span class="mi-label" id="peopleCount"></span>
+    </div>
+
+    <!-- ── People body ────────────────────────────────────────────── -->
+    <div id="peopleBody">
+      <div class="list-wrap">
+        <div class="people-head" id="peopleHead"></div>
+        <div class="list-scroll mi-scroll" id="peopleList"></div>
+      </div>
+      <div class="mi-frame card-frame"><div class="card-wrap mi-scroll" id="personCard"></div></div>
+    </div>
+
+    <!-- ── Garments toolbar ───────────────────────────────────────────── -->
+    <div class="toolbar" id="wearToolbar">
+      <button class="mi-btn mi-btn-go tb-add" id="btnAddItem" title="Add a garment (Ctrl+Shift+N)">+ Garment</button>
+      <button class="mi-btn tb-add" id="btnAddRun" title="Add numbered garments of one type at once: Robe 1–60">Add a Run…</button>
+      <button class="mi-btn tb-add" id="btnKitsByNumber" title="Pair every Robe n with Stole n…">Kits by Number…</button>
+      <input class="mi-input tb-search w-search" id="wearSearch" type="search" placeholder="Search number, size, name…  (Ctrl+F)" spellcheck="false">
+      <label class="tb-field"><select class="mi-select" id="wearType" title="Type"></select></label>
+      <label class="tb-field"><select class="mi-select" id="wearStatus" title="Status"></select></label>
+      <label class="tb-field" id="wearEnsWrap"><select class="mi-select" id="wearEns" title="Items with singers in this ensemble"></select></label>
+      <label class="tb-check" title="Show each garment's photo in the list"><input type="checkbox" id="wearPhotos"> Photos</label>
+      <div class="tb-fill"></div>
+      <button class="mi-btn tb-add" id="btnFastOut" title="Hand out a line of singers: scan or type each number">Fast Check-Out</button>
+      <button class="mi-btn tb-add" id="btnFastIn" title="Check in after a concert or at the end of the year">Fast Check-In</button>
+      <span class="mi-label" id="wearCount"></span>
+    </div>
+
+    <!-- ── Garments body ──────────────────────────────────────────────── -->
+    <div id="wearBody">
+      <div class="list-wrap">
+        <div class="wear-head" id="wearHead"></div>
+        <div class="list-scroll mi-scroll" id="wearList"></div>
+      </div>
+      <div class="mi-frame card-frame"><div class="card-wrap mi-scroll" id="wearCard"></div></div>
+    </div>
+
+    <!-- ── Plot toolbar (Phase 4: Show Choir, Play / Musical) ─────── -->
+    <div class="toolbar" id="plotToolbar">
+      <div class="seg pl-tabs" role="group" aria-label="Plot" id="plotTabs"></div>
+      <button class="mi-btn mi-btn-go tb-add" id="btnPlotAdd">+ Look</button>
+      <button class="mi-btn tb-add" id="btnPlotPaste" title="Paste a list of scenes or songs, one per line">Paste a List…</button>
+      <button class="mi-btn tb-add" id="btnPlotStage" title="Take the scenes or songs from a MiStage file (read only)">Link to MiStage…</button>
+      <label class="tb-field" id="plotRowsWrap"><select class="mi-select" id="plotRows" title="The order of the rows"></select></label>
+      <label class="tb-field" id="plotActWrap"><select class="mi-select" id="plotAct" title="Show one act"></select></label>
+      <div class="tb-fill"></div>
+      <span class="mi-label" id="plotCount"></span>
+    </div>
+
+    <!-- ── Plot body ──────────────────────────────────────────────── -->
+    <div id="plotBody">
+      <div class="list-wrap">
+        <div class="tree-head" id="plotHead"></div>
+        <div class="list-scroll mi-scroll pl-scroll" id="plotMain"></div>
+      </div>
+      <div class="mi-frame card-frame"><div class="card-wrap mi-scroll" id="plotCard"></div></div>
+    </div>
+
+    <!-- ── Pieces toolbar ─────────────────────────────────────────── -->
+    <div class="toolbar" id="piecesToolbar">
+      <button class="mi-btn mi-btn-go tb-add" id="btnAddPiece" title="Add a piece (Ctrl+Shift+N)">+ Piece</button>
+      <input class="mi-input tb-search" id="pcSearch" type="search" placeholder="Search pieces, looks, tracks…  (Ctrl+F)" spellcheck="false">
+      <label class="tb-field"><select class="mi-select" id="pcType" title="Type"></select></label>
+      <label class="tb-field"><select class="mi-select" id="pcStatus" title="Status"></select></label>
+      <div class="tb-fill"></div>
+      <span class="mi-label" id="pcCount"></span>
+    </div>
+
+    <!-- ── Pieces body ────────────────────────────────────────────── -->
+    <div id="piecesBody">
+      <div class="list-wrap">
+        <div class="wear-head pc-head" id="pcHead"></div>
+        <div class="list-scroll mi-scroll" id="pcList"></div>
+      </div>
+      <div class="mi-frame card-frame"><div class="card-wrap mi-scroll" id="pcCard"></div></div>
+    </div>
+
+    <!-- ── Fittings toolbar (Phase 6: Fittings | To-do) ──────────── -->
+    <div class="toolbar" id="fitToolbar">
+      <div class="seg pl-tabs" role="group" aria-label="Fittings" id="fitTabs"></div>
+      <button class="mi-btn mi-btn-go tb-add" id="btnFitAdd">+ Fitting</button>
+      <input class="mi-input tb-search" id="fitSearch" type="search" placeholder="Search fittings, notes…  (Ctrl+F)" spellcheck="false">
+      <label class="tb-field"><select class="mi-select" id="fitPerson" title="One person"></select></label>
+      <label class="tb-field" id="tdGroupWrap"><select class="mi-select" id="tdGroup" title="How the list is grouped"></select></label>
+      <label class="tb-field" id="tdWhoWrap"><select class="mi-select" id="tdWho" title="Who is doing it"></select></label>
+      <label class="tb-check" id="tdDoneWrap" title="Also show to-dos that are done"><input type="checkbox" id="tdShowDone"> Show done</label>
+      <div class="tb-fill"></div>
+      <span class="mi-label" id="fitCount"></span>
+    </div>
+
+    <!-- ── Fittings body ──────────────────────────────────────────── -->
+    <div id="fitBody">
+      <div class="list-wrap">
+        <div class="wear-head fit-head" id="fitHead"></div>
+        <div class="list-scroll mi-scroll" id="fitList"></div>
+      </div>
+      <div class="mi-frame card-frame"><div class="card-wrap mi-scroll" id="fitCard"></div></div>
+    </div>
+
+    <!-- ── Setup toolbar (Ensembles / Ensemble / Production) ──────── -->
+    <div class="toolbar" id="setupToolbar">
+      <button class="mi-btn mi-btn-go tb-add" id="btnAddEnsemble" title="Add an ensemble (Ctrl+Shift+N)">+ Ensemble</button>
+      <div class="tb-fill"></div>
+      <span class="mi-label" id="setupCount"></span>
+    </div>
+
+    <!-- ── Setup body ─────────────────────────────────────────────── -->
+    <div id="setupBody">
+      <div class="list-wrap">
+        <div class="tree-head" id="setupHead">School year and ensembles</div>
+        <div class="list-scroll mi-scroll" id="setupList"></div>
+      </div>
+      <div class="mi-frame card-frame"><div class="card-wrap mi-scroll" id="setupCard"></div></div>
+    </div>
+  </div>
+</div>
+</div>
+
+<!-- Import People -->
+<div class="modal-overlay" id="importOverlay">
+  <div class="rp-dialog import-dialog" id="importBody"></div>
+</div>
+
+<!-- New Year from This One -->
+<div class="modal-overlay" id="nyOverlay">
+  <div class="modal ny-dlg" id="nyBody"></div>
+</div>
+
+<!-- Garment windows: Add a Run, Kits by Number, Assign, Hand Out, Check In, Garment Types -->
+<div class="modal-overlay" id="wdOverlay">
+  <div class="modal wd-dlg" id="wdBody"></div>
+</div>
+
+<!-- Vision board (board.js, Phase 5): a large window over the Plot. Before plOverlay so its small windows sit on top -->
+<div class="modal-overlay bd-overlay" id="bdOverlay">
+  <div class="bd-box" id="bdBox"></div>
+</div>
+
+<!-- Plot windows: a name, a pasted list, the MiStage preview, Piece Types (plot.js, pieces.js) -->
+<div class="modal-overlay" id="plOverlay">
+  <div class="modal pl-dlg" id="plBody"></div>
+</div>
+<!-- The plot's right-click menu -->
+<div class="menu-list pl-menu" id="plMenu" role="menu"></div>
+
+<!-- Photo viewer: piece and garment photos (photos.js) -->
+<div class="modal-overlay ph-overlay" id="phOverlay">
+  <div class="ph-box" id="phBody"></div>
+</div>
+
+<!-- Fast Check-In / Check-Out -->
+<div class="fast-overlay" id="fastOverlay">
+  <div class="fast-box" id="fastBody"></div>
+</div>
+
+<!-- Print & PDF -->
+<div class="modal-overlay" id="prOverlay">
+  <div class="modal print-dlg" id="prBody"></div>
+</div>
+
+<!-- Start screen: Choir, Show Choir, Play / Musical or Open File -->
+<div class="start-overlay" id="startOverlay">
+  <div class="start-box" id="startBody"></div>
+</div>
+
+<!-- MiKast: choose a group / re-sync preview -->
+<div class="modal-overlay" id="mkOverlay">
+  <div class="modal mk-modal" id="mkBody"></div>
+</div>
+
+<!-- Modal (questions) -->
+<div class="modal-overlay" id="modalOverlay">
+  <div class="modal">
+    <div class="modal-msg" id="modalMsg"></div>
+    <div class="modal-detail" id="modalDetail"></div>
+    <div class="modal-btns" id="modalBtns"></div>
+  </div>
+</div>
+
+<div id="toasts"></div>
+
+<script src="kost-io.js"></script>
+<script src="app.js"></script>
+<script src="photos.js"></script>
+<script src="setup.js"></script>
+<script src="wear.js"></script>
+<script src="fast.js"></script>
+<script src="print.js"></script>
+<script src="plot.js"></script>
+<script src="pieces.js"></script>
+<script src="board.js"></script>
+<script src="fittings.js"></script>
+<script src="mikast.js"></script>
+<script src="mi-menubar.js"></script>
+</body>
+</html>

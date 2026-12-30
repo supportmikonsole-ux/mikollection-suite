@@ -1,0 +1,639 @@
+<!DOCTYPE html>
+<html lang="en">
+<!--
+  MiKast — Cast & Company
+  Copyright © 2026 Michael A. Pierson. All rights reserved.
+-->
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>MiKast — User Manual v1</title>
+<link rel="stylesheet" href="mi-fonts.css"/>
+<style>
+:root {
+  --amber:#c09030; --gold:#907040; --brand:#f0e8d0; --light:#d0d0d0;
+  --mid:#888; --dim:#555; --purple:#a080d8; --teal:#5a9888;
+  --blue:#6090b8; --dark:#111110; --dark2:#1a1a14; --dark3:#1e1e1e;
+  --blind:#e8cc60; --adv:#5060a0; --green:#508060; --groups:#a0d8ff;
+  --fx:#c0a040; --cb:#6090b8; --ms-color:#a080d8;
+}
+*{box-sizing:border-box;margin:0;padding:0;}
+body{background:var(--dark);color:var(--light);font-family:'Barlow Condensed',sans-serif;font-size:16px;line-height:1.6;}
+
+.cover{width:100%;min-height:100vh;background:#0a0a08;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;padding-bottom:60px;position:relative;overflow:hidden;}
+.cover-console{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;}
+.cover-console svg{width:min(70vw,620px);height:auto;opacity:.18;transform:translateY(-12%);}
+.cover-gradient{position:absolute;inset:0;background:linear-gradient(to bottom,transparent 0%,rgba(10,10,8,.3) 50%,rgba(10,10,8,.92) 78%,#0a0a08 100%);}
+.cover-text{position:relative;z-index:2;text-align:center;}
+.cover-brand{font-family:'Bebas Neue',sans-serif;font-size:clamp(52px,10vw,96px);color:var(--brand);letter-spacing:8px;line-height:1;}
+.cover-brand .bi{font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:.88em;color:var(--amber);}
+.cover-sub{font-family:'Share Tech Mono',monospace;font-size:clamp(10px,2vw,14px);color:var(--amber);letter-spacing:4px;text-transform:uppercase;margin-top:6px;}
+.cover-rule{width:120px;height:2px;background:var(--amber);margin:18px auto;opacity:.6;}
+.cover-scroll{margin-top:28px;font-family:'Share Tech Mono',monospace;font-size:11px;color:var(--dim);letter-spacing:2px;animation:pulse 2s ease-in-out infinite;}
+@keyframes pulse{0%,100%{opacity:.3}50%{opacity:.8}}
+
+.layout{display:flex;max-width:1160px;margin:0 auto;padding:40px 20px;gap:32px;}
+.sidebar{width:210px;flex-shrink:0;position:sticky;top:24px;align-self:flex-start;max-height:calc(100vh - 48px);overflow-y:auto;}
+.sidebar::-webkit-scrollbar{width:4px;}
+.sidebar::-webkit-scrollbar-thumb{background:#2a2a1a;border-radius:2px;}
+.sidebar-title{font-family:'Share Tech Mono',monospace;font-size:9px;color:var(--amber);letter-spacing:2px;text-transform:uppercase;margin-bottom:12px;padding-bottom:6px;border-bottom:1px solid #2a2a1a;}
+.sidebar a{display:block;font-family:'Barlow Condensed',sans-serif;font-size:13px;color:var(--dim);text-decoration:none;padding:4px 8px;border-radius:3px;transition:all .15s;letter-spacing:.5px;}
+.sidebar a:hover{color:var(--amber);background:#1a1a10;}
+.sidebar a.active{color:var(--amber);background:#201e10;}
+.sidebar a.sub{padding-left:18px;font-size:12px;}
+.content{flex:1;min-width:0;}
+section{margin-bottom:52px;scroll-margin-top:24px;}
+
+/* Section heading with icon */
+.section-h1{display:flex;align-items:center;gap:12px;border-bottom:2px solid var(--amber);padding-bottom:8px;margin-bottom:18px;}
+.section-h1 h1{font-family:'Bebas Neue',sans-serif;font-size:34px;color:var(--amber);letter-spacing:3px;line-height:1;border:none;padding:0;margin:0;}
+.section-icon{display:flex;align-items:center;justify-content:center;width:34px;height:34px;border:1.5px solid var(--amber);border-radius:6px;flex-shrink:0;opacity:.85;}
+
+h1{font-family:'Bebas Neue',sans-serif;font-size:34px;color:var(--amber);letter-spacing:3px;border-bottom:2px solid var(--amber);padding-bottom:8px;margin-bottom:18px;line-height:1;}
+h2{font-family:'Barlow Condensed',sans-serif;font-size:20px;font-weight:700;color:var(--brand);letter-spacing:1px;margin:26px 0 10px;}
+h3{font-family:'Barlow Condensed',sans-serif;font-size:16px;font-weight:700;color:var(--blue);margin:18px 0 6px;}
+p{font-size:16px;color:var(--light);line-height:1.65;margin-bottom:10px;}
+ul{list-style:none;margin:8px 0 12px;padding:0;}
+ul li{font-size:15px;color:var(--light);padding:3px 0 3px 18px;position:relative;line-height:1.55;}
+ul li::before{content:'·';position:absolute;left:4px;color:var(--amber);font-weight:700;}
+
+.note{background:#0e1e1c;border-left:3px solid var(--teal);padding:10px 14px;border-radius:0 4px 4px 0;margin:12px 0;font-size:14px;color:var(--teal);font-style:italic;}
+.warn{background:#1e1a0c;border-left:3px solid var(--amber);padding:10px 14px;border-radius:0 4px 4px 0;margin:12px 0;font-size:14px;color:var(--amber);font-style:italic;}
+.blind-note{background:#1a1600;border-left:3px solid var(--blind);padding:10px 14px;border-radius:0 4px 4px 0;margin:12px 0;font-size:14px;color:var(--blind);font-style:italic;}
+.cp-note{background:#0c1a2a;border-left:3px solid #4080c0;padding:10px 14px;border-radius:0 4px 4px 0;margin:12px 0;font-size:14px;color:#70b0e0;font-style:italic;}
+.adv-note{background:#0c0e1e;border-left:3px solid #6070c0;padding:10px 14px;border-radius:0 4px 4px 0;margin:12px 0;font-size:14px;color:#8090d0;font-style:italic;}
+
+.kbd-seq{display:flex;flex-wrap:wrap;align-items:center;gap:4px;background:#141410;border:1px solid #2a2a1a;border-radius:5px;padding:8px 14px;margin:8px 0;}
+.kbd{font-family:'Share Tech Mono',monospace;font-size:11px;background:var(--amber);color:#0a0a08;padding:2px 8px;border-radius:3px;font-weight:700;letter-spacing:.5px;}
+.ka{font-family:'Share Tech Mono',monospace;font-size:11px;color:var(--dim);}
+
+.ref-table{width:100%;border-collapse:collapse;margin:12px 0 20px;font-family:'Barlow Condensed',sans-serif;}
+.ref-table th{font-size:12px;font-weight:700;color:var(--amber);text-align:left;padding:8px 12px;background:#2a2a14;border-bottom:1.5px solid var(--amber);letter-spacing:1px;text-transform:uppercase;}
+.ref-table td{font-size:14px;color:var(--light);padding:7px 12px;border-bottom:1px solid #1e1e14;vertical-align:top;line-height:1.5;}
+.ref-table td:first-child{color:var(--brand);font-weight:500;white-space:nowrap;font-family:'Share Tech Mono',monospace;font-size:12px;}
+.ref-table tr:nth-child(odd) td{background:#1a1a0e;}
+.ref-table tr:nth-child(even) td{background:#141410;}
+.ref-table tr:hover td{background:#201e10;}
+
+/* Section colors matched to console header button accent colors */
+section.scenes h1,.section-h1.scenes h1{color:#c0a050;}.section-h1.scenes{border-color:#c0a050;}    /* Submasters: gold amber — matches SM panel */
+section.groups h1,.section-h1.groups h1{color:#a0d8ff;}.section-h1.groups{border-color:#a0d8ff;}    /* Groups: light blue — matches Groups btn hover */
+section.effects h1,.section-h1.effects h1{color:#c0a040;}.section-h1.effects{border-color:#7a6020;} /* Effects/FX: gold amber — matches FX button color */
+section.cues h1,.section-h1.cues h1{color:#5a9888;}.section-h1.cues{border-color:#4a8878;}          /* Cue List: teal — matches Cue List btn */
+section.fc h1,.section-h1.fc h1{color:#c0a050;}.section-h1.fc{border-color:#706840;}               /* Fixture Controls: gold — matches FC btn */
+section.ms h1,.section-h1.ms h1{color:#a080d8;}.section-h1.ms{border-color:#4a3878;}               /* Magic Sheet: purple — matches MS btn */
+section.blind h1,.section-h1.blind h1{color:#e8cc60;}.section-h1.blind{border-color:#c0a030;}       /* Blind: amber/yellow — matches blind btn */
+section.remote h1,.section-h1.remote h1{color:#8090c0;}.section-h1.remote{border-color:#8090c0;}
+section.adv h1,.section-h1.adv h1{color:#8090d0;}.section-h1.adv{border-color:#6070c0;}
+section.triggers h1,.section-h1.triggers h1{color:#70b070;}.section-h1.triggers{border-color:#508050;}
+
+/* Lowercase i in app names inside all-caps (Bebas) headings */
+h1 .li{font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:.9em;letter-spacing:1px;}
+.back-top{display:inline-block;margin-top:8px;font-family:'Share Tech Mono',monospace;font-size:10px;color:var(--dim);text-decoration:none;letter-spacing:1px;transition:color .15s;}
+.back-top:hover{color:var(--amber);}
+.manual-footer{text-align:center;padding:32px 20px;border-top:1px solid #1a1a14;font-family:'Share Tech Mono',monospace;font-size:10px;color:var(--dim);letter-spacing:1px;}
+@media(max-width:768px){.sidebar{display:none;}.layout{padding:24px 16px;}}
+</style>
+</head>
+<body>
+
+<!-- ══ COVER ══════════════════════════════════════════════ -->
+<div class="cover">
+  <div class="cover-console">
+    <svg viewBox="0 4.9 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <rect x="6" y="8" width="20" height="27" rx="2" stroke="#d4a84b" stroke-width="1.5"/>
+      <rect x="12" y="5.5" width="8" height="5" rx="1.2" fill="#d4a84b" opacity="0.85"/>
+      <path d="M9 16.2 L10.6 17.8 L13.2 14.6 M9 22.2 L10.6 23.8 L13.2 20.6" stroke="#d4a84b" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+      <rect x="9.2" y="27" width="3.6" height="3.4" rx="0.6" stroke="#d4a84b" stroke-width="1"/>
+      <path d="M15.5 16.3 H23 M15.5 22.3 H22 M15.5 28.7 H23" stroke="#d4a84b" stroke-width="1" stroke-linecap="round" opacity="0.55"/>
+    </svg>
+  </div>
+  <div class="cover-gradient"></div>
+  <div class="cover-text">
+    <div class="cover-brand">M<span class="bi">i</span>KAST</div>
+    <div class="cover-rule"></div>
+    <div class="cover-sub">Cast &amp; Company</div>
+    <div style="margin-top:8px;font-size:14px;color:var(--mid);letter-spacing:3px;text-transform:uppercase;">User Manual</div>
+    <div style="margin-top:6px;font-family:'Share Tech Mono',monospace;font-size:11px;color:var(--amber);letter-spacing:2px;">Version 1</div>
+    <div class="cover-scroll" style="margin-top:24px;">&#9660; scroll to begin</div>
+  </div>
+</div>
+
+<!-- ══ CONTENT ════════════════════════════════════════════ -->
+<div class="layout">
+  <nav class="sidebar">
+    <div class="sidebar-title">Contents</div>
+    <a href="#intro">1. Introduction</a>
+    <a href="#screen">2. The MiKast Screen</a>
+    <a href="#files">3. Production Files</a>
+    <a href="#people">4. People</a>
+    <a href="#numbers">5. Sign-in Numbers</a>
+    <a href="#headshots">6. Headshots</a>
+    <a href="#groups">7. Groups and Sections</a>
+    <a href="#import">8. Importing a Roster</a>
+    <a href="#calls">9. Calls</a>
+    <a href="#signin">10. Sign-in</a>
+    <a href="#print">11. Printing and PDF</a>
+    <a href="#mics">12. Mics</a>
+    <a href="#measurements">13. Measurements</a>
+    <a href="#conflicts">14. Conflicts</a>
+    <a href="#appendix">Appendix</a>
+  </nav>
+  <div class="content">
+
+<section id="intro">
+<h1>1. Introduction</h1>
+<p>MiKast keeps the company list for a production: everyone in the cast and crew, their roles, sections and groups, contact details, headshots, and a sign-in number for each person. It is part of the Mi suite with <strong>MiKonsole</strong> (lighting), <strong>MiKue</strong> (sound) and <strong>MiKallbook</strong> (prompt book).</p>
+<p>This version covers the roster, the calls and sign-in:</p>
+<ul>
+  <li>People with first and last name, sign-in name, role or track, section, groups, phone, email and notes</li>
+  <li>A sign-in number for every person: MiKast's random 5-digit number, or the school's own number (a student ID). Or sign-in by name: first name and last initial</li>
+  <li>Portrait or square headshots, shown in the list, on a photo board, and on the printed roster</li>
+  <li>Groups (Cast, Crew, Dancers, Sopranos…) and sections for choirs</li>
+  <li>Importing the roster from a spreadsheet or CSV file</li>
+  <li>Calls: rehearsals, techs, dresses, previews and performances, each with who is called, and repeating calls for a whole run of rehearsals</li>
+  <li>Sign-in: cast and crew sign in on their own phones (a QR code on the call board) or at a stage-door kiosk or this computer's own Sign-in Screen with their sign-in number, and the stage manager can mark anyone In, Late, Absent or Excused, with a note. People not signed in by the Absent time are marked Absent, with a warning.</li>
+  <li>Conflicts: dates people can't make (or arriving late / leaving early), entered by the SM or by cast and crew on their phones, shown on every call they touch and excused automatically at sign-in</li>
+  <li>Mics: a mic plot with who wears each mic, and more plots for swaps between acts or sets</li>
+  <li>Printing, or saving as PDF: the roster, a contact sheet, the sign-in number list, a call sheet for one day, the schedule, attendance (a list, or a roll-book grid), the sign-in poster and the mic plot. Export to CSV.</li>
+</ul>
+<div class="note">&#9889; <strong>MiKallbook</strong> can link to a MiKast production (in MiKallbook: Utilities ▸ MiKast Link). Its calls then become MiKallbook sessions, and the sign-ins fill in each report's Absent / late, Called, Call time and Next call. Names from the Main mic plot show with MiKallbook's MIC cues. MiKallbook picks up calls, names and mics when MiKast <strong>saves</strong>, and sign-ins the moment they happen. It only reads MiKast's files; no contact details go to MiKallbook. Needs MiKallbook from 2026-10-20 on.</div>
+<h2>System Requirements</h2>
+<ul>
+  <li>Windows 10 or later (a Mac build is also available)</li>
+  <li>Nothing is sent over the internet. Contact details and headshots stay in the production folder on this computer.</li>
+  <li>For sign-in from phones and a kiosk: the phones, the kiosk and this computer on the same Wi-Fi / network</li>
+</ul>
+<h2>Installing on Windows</h2>
+<ul>
+  <li>Run <em>MiKast Setup</em> and follow the steps. It adds MiKast to the Start menu and the desktop.</li>
+  <li>The first time, Windows may show <strong>Windows protected your PC</strong>. MiKast is free and isn't signed with a paid certificate, so Windows doesn't know it yet. Click <strong>More info</strong>, then <strong>Run anyway</strong>. This only happens once.</li>
+</ul>
+<h2>Installing on a Mac</h2>
+<ul>
+  <li>Open the <em>.dmg</em> and drag MiKast into <strong>Applications</strong>.</li>
+  <li>The first time you open it, macOS says it can't check MiKast for malware and offers only <strong>Done</strong> or <strong>Move to Trash</strong>. Click <strong>Done</strong>.</li>
+  <li>Open <strong>System Settings › Privacy &amp; Security</strong>, scroll down to the message about MiKast and click <strong>Open Anyway</strong>, then <strong>Open</strong> (your Mac may ask for its password). From then on it opens normally.</li>
+</ul>
+<h2>Updating</h2>
+<p>Install the new version over the old one. Your production folders are kept where you saved them and aren't touched. Use the same version of MiKast on every computer you work on.</p>
+<h2>Quick Start</h2>
+<ul>
+  <li>Open <strong>MiKast</strong> and choose <strong>New Production</strong> on the start screen (or <strong>Open File…</strong>, or a recent production). A new production already has the groups Cast and Crew.</li>
+  <li>Use <strong>Utilities ▸ Import Roster…</strong> to bring in a spreadsheet, or click <strong>+ Person</strong> for each person.</li>
+  <li>Click a name to fill in their card on the right. Click the headshot box to add their photo.</li>
+  <li>Click <strong>Save</strong> and name the production. MiKast creates a production folder and copies the headshots into it.</li>
+  <li>Click <strong>Calls</strong> in the header, then <strong>+ Repeating…</strong> for the rehearsal schedule and <strong>+ Call</strong> for single calls.</li>
+  <li>On the day, click <strong>Sign-in</strong>, then <strong>Start Sharing</strong>. Put the sign-in poster on the call board.</li>
+  <li>Use <strong>Utilities ▸ Print &amp; PDF…</strong> for the roster, the sign-in number list, call sheets, the schedule, attendance and the poster.</li>
+</ul>
+<a href="#" class="back-top">&#8593; top</a>
+</section>
+
+<section id="screen">
+<h1>2. The M<span class="li">i</span>Kast Screen</h1>
+<p>MiKast has four views, chosen with <strong>People</strong>, <strong>Calls</strong>, <strong>Sign-in</strong> and <strong>Mics</strong> in the header. In the People view, the people list fills the left side and the selected person's card is on the right. The Calls view is described in <a href="#calls">9. Calls</a>, the Sign-in view in <a href="#signin">10. Sign-in</a>, the Mics view in <a href="#mics">12. Mics</a>. MiKast opens in the view you used last.</p>
+<h2>Header</h2>
+<table class="ref-table"><thead><tr><th>Item</th><th>What it does</th></tr></thead><tbody>
+<tr><td>PRODUCTION</td><td>The production name, <strong>New</strong>, <strong>Open</strong>, <strong>Save</strong>, <strong>Save As</strong>, and the file status: <em>unsaved</em>, <em>unsaved changes</em>, or <em>saved</em>. See <a href="#files">3. Production Files</a>.</td></tr>
+<tr><td>People / Calls / Sign-in / Mics</td><td>The roster, the rehearsal and performance calls, who has signed in, or the mic plot. <strong>Sign-in</strong> flashes red after people are marked Absent, until you open it.</td></tr>
+<tr><td>Save reminder bar</td><td>Appears under the header when calls, names or the Main mic plot have changed since the last save, because MiKallbook only sees them once saved. <strong>Save Now</strong> saves. If it is still unsaved 5 minutes later, the bar flashes once.</td></tr>
+<tr><td>Utilities ▾</td><td>Import Roster, Groups, Sign-in Numbers, Conflicts, Print &amp; PDF, Export CSV, User Manual, and About (the version). Any key or a click elsewhere closes it.</td></tr>
+<tr><td>Exit</td><td>Closes MiKast. It asks first, and offers to save if there are unsaved changes.</td></tr>
+</tbody></table>
+<h2>People Toolbar</h2>
+<table class="ref-table"><thead><tr><th>Control</th><th>What it does</th></tr></thead><tbody>
+<tr><td>+ Person</td><td>Adds a person with a new sign-in number and puts the cursor in First name. If a group is chosen in the group menu, the new person goes into that group.</td></tr>
+<tr><td>Search</td><td>Finds people by name, pronouns, role, billing, section, group, number, phone or email. Several words must all match. Esc clears it.</td></tr>
+<tr><td>Group menu</td><td>Everyone, or one group. The count beside each group is its active members.</td></tr>
+<tr><td>Show inactive</td><td>Also shows people marked inactive (shown dimmed)</td></tr>
+<tr><td>List / Photos</td><td>The name list, or a board of headshots. Click a photo to go to that person in the list.</td></tr>
+</tbody></table>
+<p>The list shows Name, Pronouns, Email, Phone, Role / Track, Section and Groups. In a narrow window Groups is left out first, then Section.</p>
+<p><strong>Sorting:</strong> click a column heading to sort by it; click it again to reverse. The list never re-sorts itself while you edit someone, so the person you're working on stays where they are (even if a search or group would hide them). Opening a production and importing sort by the chosen column once; people added since show at the bottom until you click a heading. The photo board follows the same order.</p>
+<a href="#" class="back-top">&#8593; top</a>
+</section>
+
+<section id="files">
+<h1>3. Production Files</h1>
+<p>A MiKast production is a folder. The first save creates <code>&lt;Name&gt;/&lt;Name&gt;.mikast</code> with a <code>headshots</code> folder (copies of the headshot images) and a <code>reports</code> folder (PDFs and CSV files). Sign-ins are kept in <code>attendance.json</code> and conflicts in <code>conflicts.json</code> in the same folder. Copy or move the whole folder to take the production to another computer.</p>
+<table class="ref-table"><thead><tr><th>Button</th><th>What it does</th></tr></thead><tbody>
+<tr><td>New (Ctrl+N)</td><td>The start screen: <strong>New Production</strong>, <strong>Open File…</strong>, and the recent productions. ✕ or Esc goes back to the production you had open. When MiKast first opens, the start screen can&rsquo;t be closed.</td></tr>
+<tr><td>Open (Ctrl+O)</td><td>Opens a .mikast production</td></tr>
+<tr><td>Save (Ctrl+S)</td><td>Saves the production. The first save asks for a name and place.</td></tr>
+<tr><td>Save As (Ctrl+Shift+S)</td><td>Saves a copy as a new production folder, with its own copies of the headshots</td></tr>
+</tbody></table>
+<ul>
+  <li>The production's name is the file name you save it under</li>
+  <li>New, Open and Exit ask <em>Save changes?</em> when there are unsaved changes</li>
+  <li>A gold bar under the header says when calls, names, pronouns or the Main mic plot have changed since the last save: MiKallbook reads the saved file, so it doesn't see those changes until you save. Changes MiKallbook doesn't use (a phone number, a mic note) don't bring up the bar.</li>
+  <li>If headshots can't be found when a production opens, MiKast lists them. Choose those headshots again on each person's card.</li>
+</ul>
+<ul>
+  <li>Sign-ins are written to <code>attendance.json</code> the moment they happen: they never need <strong>Save</strong>, and nothing is lost if the computer stops during a rehearsal</li>
+  <li>Conflicts are written to <code>conflicts.json</code> the same way, the moment they are added, changed or deleted (phones can add them while no one is at the computer). <em>Don't Save</em> does not undo a conflict change.</li>
+</ul>
+<div class="warn">&#9888; The production file holds phone numbers, emails, sign-in numbers and measurements. Keep the folder somewhere private.</div>
+<a href="#" class="back-top">&#8593; top</a>
+</section>
+
+<section id="people">
+<h1>4. People</h1>
+<p>Click a name in the list (or use ↑ / ↓) to show the person's card. Changes on the card are kept as you type.</p>
+<table class="ref-table"><thead><tr><th>Field</th><th>Meaning</th></tr></thead><tbody>
+<tr><td>First name / Last name</td><td>The list is sorted by last name, then first name</td></tr>
+<tr><td>Signs in as</td><td>The name shown when this person signs in. Leave it empty to use the first name and last initial (Jane Q.).</td></tr>
+<tr><td>Pronouns</td><td>The person's pronouns: pick one from the list (she/her, he/him, they/them, she/they, he/they, any/all, ask me) or type your own. They show under the name on the card, in the People list, on the call card, on the roster and contact sheet (if <strong>Pronouns</strong> is ticked), on the measurement printouts, and in MiKallbook's link.</td></tr>
+<tr><td>Role / track</td><td>A character, Ensemble, Swing, Stage Left Crew…</td></tr>
+<tr><td>Billing</td><td><strong>Principal</strong>, <strong>Supporting</strong>, <strong>Chorus</strong>, or — (none). It shows under the name on the card with the role and section, on the roster (when anyone printed has one) and in Roster.csv. MiStage's blocking colors performers by it, and MiKostume (the costume app) uses the same billings. Older productions simply have none.</td></tr>
+<tr><td>Section</td><td>For choirs and dance: S1, Alto, Tenor, Dancer… Pick from the list or type your own.</td></tr>
+<tr><td>Groups</td><td>Click a group to put the person in it or take them out. <strong>Groups…</strong> opens the Groups window.</td></tr>
+<tr><td>Mic</td><td>The mics this person wears: the Main plot first, then any other plot (<em>Act 2: 7</em>). <strong>Mics…</strong> opens the Mics view. See <a href="#mics">12. Mics</a>.</td></tr>
+<tr><td>Phone / Email</td><td>Printed on the contact sheet. A 10-digit phone number is saved as (555)123-4567 however it is typed; a leading 1 is dropped. Anything else (an extension, an international number) is kept as typed.</td></tr>
+<tr><td>Notes</td><td>Allergies, parent or guardian, anything the stage manager should know</td></tr>
+<tr><td>Measurements</td><td>A section at the bottom of the card that opens and closes. See <a href="#measurements">13. Measurements</a>.</td></tr>
+<tr><td>Active</td><td>Untick for someone who has left the production. They stay on record but are hidden from the list, the counts and the printouts unless you ask for them.</td></tr>
+</tbody></table>
+<h2>Deleting a Person</h2>
+<p><strong>Delete Person</strong> at the bottom of the card removes them and their sign-in number, and takes them off every call and mic (a mic's note stays). It asks first. To keep their details, untick Active instead. Inactive people are never called.</p>
+<a href="#" class="back-top">&#8593; top</a>
+</section>
+
+<section id="numbers">
+<h1>5. Sign-in Numbers</h1>
+<p>Everyone has a sign-in number: what they type on their phone or the door kiosk to sign in. No two people in a production share a number. A production uses one of two kinds, chosen in <strong>Utilities ▸ Sign-in Numbers…</strong>:</p>
+<table class="ref-table"><thead><tr><th>Kind</th><th>Numbers</th></tr></thead><tbody>
+<tr><td>Random (the usual)</td><td>MiKast gives everyone a random 5-digit number (10000 to 99999) when they are added.</td></tr>
+<tr><td>School numbers</td><td>The numbers the school gives, such as a student ID: <strong>4 to 10 digits</strong>. Leading zeros are kept (<em>00412</em>). Import them with the roster (a <em>Student ID</em> column: see <a href="#import">8. Importing a Roster</a>) or type each one on the person's card. Anyone without one gets a random 5-digit number.</td></tr>
+</tbody></table>
+<table class="ref-table"><thead><tr><th>Button</th><th>What it does</th></tr></thead><tbody>
+<tr><td>Change</td><td>Type a different number: 5 digits with Random, 4 to 10 with School numbers. MiKast refuses a number someone else already has.</td></tr>
+<tr><td>New Number</td><td>Gives a new random number. It asks first, because the old number stops working.</td></tr>
+</tbody></table>
+<h2>Changing the Kind</h2>
+<ul>
+  <li><strong>Random to School numbers:</strong> everyone keeps their number until it is changed or imported.</li>
+  <li><strong>School numbers to Random:</strong> <em>everyone</em> gets a new random 5-digit number, even people whose school number had 5 digits, so a production never mixes the two. MiKast asks twice, then offers to print the new <em>Sign-in numbers</em> list for handing out. Phones that remembered a number ask for the new one. Closing without saving puts the school numbers back.</li>
+  <li>When a production opens, any number that doesn't fit its kind (or is shared) is replaced, and the people affected are named.</li>
+</ul>
+<div class="warn">&#9888; School numbers are easier to guess than random ones: classmates often know each other's, and they usually run in order. With School numbers, a phone or kiosk that types 8 numbers that aren't found waits 2 minutes (15 with random numbers). The <em>Is this you?</em> step still shows the name first. The stage manager or director seeing the room is the real check.</div>
+<div class="warn">&#9888; Anyone who knows a number can sign that person in. Give each person their own number, and keep the printed number list private.</div>
+<h2>Sign In by Name</h2>
+<p>For a company where signing in someone else isn't a worry, people can type their <strong>first name and the first letter of their last name</strong> instead of a number. Choose <strong>Sign In by Name</strong> in <strong>Utilities ▸ Sign-in Numbers…</strong>; to go back, open it again and choose <strong>Use Sign-in Numbers</strong>.</p>
+<ul>
+  <li>The names are the <em>First name</em> and <em>Last name</em> on each person's card.</li>
+  <li>Capitals, spaces, accents and punctuation don't matter: <em>Sarah J</em>, <em>sarahj</em> and <em>SARAH J.</em> are the same. Typing more of the last name is fine.</li>
+  <li>A part of a first name in brackets or quotes works too: <em>Ariya (Jermon) Lambert</em> can type <em>Ariya L</em> or <em>Jermon L</em>.</li>
+  <li>When two people would type the same thing (Sarah Johnson and Sarah Jones), the phone lists the people who match, and each taps their own name. Typing more letters (<em>Sarah Jon</em>) goes straight to the one person.</li>
+  <li>People with the very same first and last name always choose from the list; their section is shown beside the name to tell them apart.</li>
+  <li>Someone with only one name on their card (no last name) types that name.</li>
+</ul>
+<p>The card shows <strong>Signs in as</strong> with what that person types, and a note when they choose from a list. <strong>Sign-in names</strong> in Utilities ▸ Print &amp; PDF prints the same for everyone.</p>
+<p>Everyone keeps their sign-in number (random or school) while names are used. Going back to numbers changes no one's number. Phones then ask for the number again.</p>
+<div class="warn">&#9888; With names, anyone can sign in anyone else who is in the production. The <em>Is this you?</em> step still shows the name first, but the stage manager seeing the room is the only real check.</div>
+<a href="#" class="back-top">&#8593; top</a>
+</section>
+
+<section id="headshots">
+<h1>6. Headshots</h1>
+<p>Click the empty headshot box on a person's card (or <strong>Choose…</strong>; <strong>Change</strong> once there is a photo), or drag an image file onto the box or onto the person's row in the list.</p>
+<ul>
+  <li>JPG, PNG or WebP</li>
+  <li>Portrait or square: not wider than tall</li>
+  <li>2 MB at most</li>
+</ul>
+<p>To choose what shows in the frame, drag the photo inside the box on the card. The list, the photo board and the printed roster use the same framing. Double-click the photo to centre it again. A new photo starts centred.</p>
+<p>The image is copied into the production's <code>headshots</code> folder when you save, so the original can stay wherever it is. <strong>Remove</strong> takes the headshot off the card; the image file is not deleted.</p>
+<p>A person without a headshot shows their initials. A headshot that can't be found shows <em>Image missing</em>.</p>
+<a href="#" class="back-top">&#8593; top</a>
+</section>
+
+<section id="groups">
+<h1>7. Groups and Sections</h1>
+<p>Groups are how people will be called: Full Company, Dancers, Act 1, Sopranos… A person can be in any number of groups. A new production starts with Cast and Crew.</p>
+<p><strong>Utilities ▸ Groups</strong> (or <strong>Groups…</strong> on a card) opens the Groups window:</p>
+<ul>
+  <li>Type in a group's box to rename it</li>
+  <li>▲ moves a group up. The order is used in the group menu and on the cards.</li>
+  <li>✕ deletes a group. If people are in it, or calls call it, MiKast asks first. The people stay; only the group goes. On calls that called the group, its members stay called one by one.</li>
+  <li>Type a name and click <strong>+ Add</strong>, or click one of the suggested names</li>
+</ul>
+<p>The <strong>Section</strong> field is for voice parts and similar. It is a single value per person, and is printed on the roster.</p>
+<a href="#" class="back-top">&#8593; top</a>
+</section>
+
+<section id="import">
+<h1>8. Importing a Roster</h1>
+<p><strong>Utilities ▸ Import Roster…</strong> reads a list of people from a spreadsheet.</p>
+<ul>
+  <li>Click <strong>Choose CSV File…</strong> for a .csv, .tsv or .txt file, or</li>
+  <li>Select the cells in Excel or Google Sheets, copy, and paste into the box</li>
+</ul>
+<p>MiKast works out the separator (tab, comma or semicolon) and whether the first row is column names. Check <strong>First row is column names</strong> if it guessed wrong.</p>
+<h2>Matching Columns</h2>
+<p>Each field has a menu to pick the column it comes from. MiKast fills these in from the column names. Use <strong>Full name</strong> for a single name column ("Jane Quinn" or "Quinn, Jane"); it is split into first and last name. The <strong>Groups</strong> column can hold several groups separated by commas or semicolons; new group names become new groups. A <strong>Billing</strong> column reads Principal (or Lead), Supporting (or Featured) and Chorus (or Ensemble); anything else is left blank.</p>
+<p><strong>Add all to</strong> puts everyone imported into one group as well.</p>
+<p><strong>Sign-in number</strong> (School numbers only): a column named <em>Student ID</em>, <em>Student number</em>, <em>ID</em>, <em>School ID</em> or <em>Sign-in number</em> is matched to it. Numbers of 4 to 10 digits are kept. A number that is too short, too long, not only digits, already someone else's, or in the list twice gets a random number instead, and the preview says why. If the numbers in the column aren't all the same length, MiKast warns that Excel may have dropped leading zeros: format that column as Text in Excel, save the CSV again and import again. In a Random production the column isn't imported, and the window says so.</p>
+<p>Below the fields, <strong>Measurements</strong> opens a second set of menus, one per measurement. It opens by itself when MiKast matches any measurement columns (<em>Chest</em>, <em>Hips (in)</em>, <em>Men's Shirt Size</em>…). A unit at the end of a column name is ignored. A Roster.csv exported from MiKast reads straight back in.</p>
+<h2>Preview</h2>
+<p>The preview shows what will be added. Rows are skipped (crossed out) when they have no name, when the name is already in the roster, or when the same name appears twice in the file. Click <strong>Import</strong>. Each person gets a sign-in number (their school number, when one is imported).</p>
+<a href="#" class="back-top">&#8593; top</a>
+</section>
+
+<section id="calls">
+<h1>9. Calls</h1>
+<p>A call is one rehearsal, tech, dress, preview or performance: its date, times, place, what is being worked, and who is called. Click <strong>Calls</strong> in the header to see them.</p>
+<h2>The Calls View</h2>
+<table class="ref-table"><thead><tr><th>Control</th><th>What it does</th></tr></thead><tbody>
+<tr><td>+ Call (Ctrl+Shift+N)</td><td>Adds one call. See <em>Adding a Call</em> below.</td></tr>
+<tr><td>+ Repeating…</td><td>Adds a call on chosen weekdays between two dates. See <em>Repeating Calls</em>.</td></tr>
+<tr><td>Upcoming / Past / All</td><td>Upcoming is today and later. Past is before today, most recent first. All is every call.</td></tr>
+<tr><td>Month</td><td>All months, or one month</td></tr>
+</tbody></table>
+<p>The calls are listed by date, with each call's times, kind, what is being worked (or the place), and how many people are called. Today's date is highlighted. When the view opens, the next call is selected: the first one that hasn't ended yet. Click a call (or use ↑ / ↓) to show its card on the right.</p>
+<h2>Adding a Call</h2>
+<p><strong>+ Call</strong> opens the New Call window. Fill in:</p>
+<table class="ref-table"><thead><tr><th>Field</th><th>Meaning</th></tr></thead><tbody>
+<tr><td>Date</td><td>The day of the call</td></tr>
+<tr><td>Kind</td><td>Rehearsal, Tech, Dress, Preview or Performance (the same kinds as MiKallbook's sessions)</td></tr>
+<tr><td>Call … to …</td><td>The start (call time) and end. A start time is needed. The end must be after the start.</td></tr>
+<tr><td>Showtime</td><td>Curtain time. Offered for Dress, Preview and Performance.</td></tr>
+<tr><td>Place</td><td>Where. Places used before are offered as you type.</td></tr>
+<tr><td>Being worked</td><td>Act 1 sc 3–5, Full run, Notes…</td></tr>
+<tr><td>Who is called</td><td>See <em>Who Is Called</em> below</td></tr>
+</tbody></table>
+<p>The window starts with the kind, times and place of the call added last, and the people called on the selected call, so a run of similar calls is quick to add. Click <strong>Add Call</strong> (or Ctrl+Enter).</p>
+<h2>Who Is Called</h2>
+<p>The people called are made up of:</p>
+<ul>
+  <li><strong>Whole groups.</strong> Tick a group to call everyone in it. A ticked group is <em>live</em>: someone added to the group later is called too.</li>
+  <li><strong>People one by one.</strong> Click ▸ beside a group to see its members and tick just the ones you want, or type a name in <strong>Add anyone</strong> (Enter adds the first match). People in no group can only be added this way.</li>
+  <li><strong>Minus people taken off this call.</strong> Unticking someone in a ticked group takes them off this call only; the group stays live.</li>
+</ul>
+<p>Each group shows <strong>All</strong> (ticked; with the number taken off, if any), <strong>Some (n of m)</strong> or <strong>None</strong>. When only some of a group is called, people added to that group later are <em>not</em> called; the card says so. Tick the group to call it whole. Inactive people are never called.</p>
+<h2>The Call Card</h2>
+<p>Change any field on the card; changes are kept as you go. The card also shows:</p>
+<ul>
+  <li><strong>Sign-in:</strong> when people not signed in will be marked Absent: 30 minutes before the showtime, or 15 minutes before the start for a call with no showtime. Once people have signed in, a second line counts them: <em>Sign-in: 23 in · 2 late · 1 excused · 1 absent</em>.</li>
+  <li><strong>Who is called:</strong> the number called, the groups ticked, and everyone called with their headshot. <strong>✕</strong> takes a person off this call; they are listed under <em>Taken off this call</em> with <strong>Put Back</strong>. <strong>Change…</strong> opens the Who Is Called window.</li>
+  <li><strong>Duplicate</strong> makes a copy on the same date, ready for you to change its date. <strong>Delete Call</strong> asks first.</li>
+</ul>
+<p>Past calls are kept, with their sign-ins.</p>
+<p>A show in MiKallbook linked to this production gets each call as a session, ready to start. Save in MiKast for new or changed calls to show in MiKallbook.</p>
+<h2>Repeating Calls</h2>
+<p><strong>+ Repeating…</strong> works like + Call, with <strong>Days</strong> (pick one or more weekdays), a <strong>First date</strong> and a <strong>Last date</strong> instead of one date. The window says how many calls it will make, and whether any of those dates already has a call. Up to 400 calls at a time.</p>
+<p>The calls share a series, and each can be changed on its own afterwards. A call in a series shows <em>Repeating: Tue / Thu · call 3 of 12</em> on its card, with <strong>Change All Later Calls…</strong>: this copies the call's kind, times, showtime, place and who is called to the later calls in the series. Their dates, <em>being worked</em> and notes stay as they are. Deleting a call in a series offers <strong>This Call Only</strong> or <strong>This and n Later</strong>.</p>
+<a href="#" class="back-top">&#8593; top</a>
+</section>
+
+<section id="signin">
+<h1>10. Sign-in</h1>
+<p>Cast and crew sign in for a call four ways: on their own phone, at a kiosk by the stage door (a tablet), at the <a href="#signin-screen">Sign-in Screen</a> on this computer, or by the stage manager marking them on the MiKast screen. Everyone uses their own sign-in number (see <a href="#numbers">5. Sign-in Numbers</a>).</p>
+<div class="note">&#9889; The production must be saved once before sign-in can start, because sign-ins are kept in its folder (<code>attendance.json</code>). After that they are written the moment they happen; they never need <strong>Save</strong>.</div>
+<h2>The Sign-in View</h2>
+<table class="ref-table"><thead><tr><th>Control</th><th>What it does</th></tr></thead><tbody>
+<tr><td>Date, Today, call</td><td>The call shown. It opens on today's call that is on now, else the next one today. Pick another date or call to look back.</td></tr>
+<tr><td>Start Sharing / Stop Sharing</td><td>Lets phones and the kiosk sign in over the network. Starting saves the production first if it has unsaved changes, then shows the QR code.</td></tr>
+<tr><td>QR Code…</td><td>The QR code and addresses for phones and the kiosk, large enough to scan from the screen</td></tr>
+<tr><td>Sign-in Screen… / Close Sign-in Screen</td><td>Fills a screen of this computer with the sign-in page. It needs no network. See <em>The Sign-in Screen</em>, below.</td></tr>
+<tr><td>Sharing · address</td><td>This computer's address while sharing (green), or <em>Not sharing</em></td></tr>
+<tr><td>Counts</td><td><em>23 of 27 in · 2 late · 1 excused · 1 absent · 0 not in yet</em>, and how many signed in without being called</td></tr>
+</tbody></table>
+<p>Below, each person called has a tile with their headshot, name, section and role, their status with the time and how they signed in (phone, kiosk, SM or Absent rule), and their note.</p>
+<ul>
+  <li><strong>In</strong>, <strong>Late</strong>, <strong>Absent</strong>, <strong>Excused</strong> set the status. Click the lit one again to go back to <em>Not in yet</em>.</li>
+  <li><strong>Note</strong> opens a box for a note about this person for this call, such as <em>texted 6:45, on the way</em>. Enter keeps it, Esc cancels.</li>
+  <li>Once the call time has passed, the people still missing move to the top.</li>
+  <li>People who signed in but aren't called are listed under <strong>Signed in, not called</strong>. <strong>Clear</strong> takes the sign-in off.</li>
+</ul>
+<h2>Phones and the Kiosk</h2>
+<ol>
+  <li>Click <strong>Start Sharing</strong>. Until a phone or tablet has connected on this computer, MiKast first explains that Windows may ask for permission: choose <strong>Allow</strong>. The question can open behind MiKast's window, and Windows doesn't ask twice. The QR Code window says when the first phone or tablet connects, and until then lists what to check.</li>
+  <li>Print the <strong>Sign-in poster</strong> (Utilities ▸ Print &amp; PDF) and put it on the call board.</li>
+  <li>Phones: scan the QR code, type the sign-in number (or, signing in by name, the first name and last initial), check the name shown (<em>Is this you?</em>) and tap <strong>Sign In</strong>. The phone can remember it, so next time it is one tap. <strong>Not me</strong> forgets it.</li>
+  <li>Kiosk: on a tablet or laptop by the stage door, open the kiosk address shown in the QR Code window (it ends in <code>/kiosk</code>). It has a big number pad, never remembers a number, and goes back to the start after each person. With random numbers it checks the number as soon as the fifth digit is typed; with School numbers (any length) the person taps <strong>Go</strong>. Signing in by name, there is no number pad: the person taps the box, types on the tablet's own keyboard and taps <strong>Go</strong>.</li>
+</ol>
+<table class="ref-table"><thead><tr><th>Rule</th><th>Meaning</th></tr></thead><tbody>
+<tr><td>When</td><td>From 60 minutes before the call time until the call ends (4 hours after the start if it has no end time). At other times the page says when sign-in opens.</td></tr>
+<tr><td>Late</td><td>Signed in after the call time. There is no grace period. The time is taken from this computer's clock, not the phone's.</td></tr>
+<tr><td>Two calls in a day</td><td>A sign-in counts for the open call the person is called for</td></tr>
+<tr><td>Not called</td><td>The person is told so, and the sign-in is recorded under <em>Signed in, not called</em></td></tr>
+<tr><td>Wrong numbers</td><td>The page says <em>Number not found</em> (or <em>Name not found</em>). After 15 not found from one phone or kiosk within 10 minutes (8 with School numbers), it must wait 2 minutes.</td></tr>
+<tr><td>What the page shows</td><td>Only the name that matches what was typed. Signing in by name, when several people match, it lists just those names. No contact details.</td></tr>
+<tr><td>My conflicts</td><td>Phones only (not the kiosk), any time sharing is on: the person's own conflicts and calls, and Add. See <a href="#conflicts">14. Conflicts</a>.</td></tr>
+</tbody></table>
+<div class="warn">&#9888; The phones and the kiosk must be on the same Wi-Fi / network as this computer. Some school and venue networks block phones from reaching other devices; if so, use the Sign-in Screen, or mark people on the MiKast screen. If this computer gets a different address on another day, print the poster again.</div>
+<div class="note">&#9889; On a school computer, only an administrator can give the permission. <strong>Utilities ▸ Print &amp; PDF ▸ Sheet for IT</strong> is a page for the IT department with exactly what to allow. Until then, use the Sign-in Screen.</div>
+<div class="note">&#9889; Exiting MiKast stops sign-in for phones, the kiosk and the Sign-in Screen. MiKast says so when it asks about exiting.</div>
+<h2 id="signin-screen">The Sign-in Screen</h2>
+<p>The same page as the kiosk, filling a screen of the computer MiKast runs on. It needs no Wi-Fi, no sharing and no permission from Windows, so it works on any computer.</p>
+<ol>
+  <li>Click <strong>Sign-in Screen…</strong> in the Sign-in view.</li>
+  <li>With two screens, choose which one to <strong>Show on</strong>. On the other screen, you can go on working in MiKast.</li>
+  <li><strong>Ask for a PIN</strong> (off unless you tick it) makes closing it need a PIN of 4 to 8 digits. On the same screen as MiKast it also stays in front. The PIN is kept on this computer.</li>
+  <li>Click <strong>Open</strong>. People type their number (or name), check <em>Is this you?</em> and click <strong>Sign In</strong>. The next person can start typing at once.</li>
+  <li>To close it: <strong>✕ Close</strong> at its lower right, or <strong>Close Sign-in Screen</strong> in MiKast (no PIN needed there).</li>
+</ol>
+<ul>
+  <li><strong>USB barcode scanner:</strong> scan a card that holds the person's sign-in number (usually a student ID, with School numbers). It shows <em>Is this you?</em> as typing does.</li>
+  <li>Typing and scanning go to the window in front. If you have been working on the other screen, the Sign-in Screen says <em>Click here before typing or scanning</em>.</li>
+  <li>Sign-ins here are listed as <em>kiosk</em>. My Conflicts isn't offered here.</li>
+</ul>
+<h2>The Absent Rule</h2>
+<p>At the Absent time (30 minutes before the showtime, or 15 minutes before the start for a call with no showtime), everyone called who hasn't signed in is marked <strong>Absent</strong>. MiKast plays a chime, shows the list, and <strong>Sign-in</strong> in the header flashes until you open it. Someone who signs in afterwards becomes <strong>Late</strong> (or <strong>In</strong>, before the call time).</p>
+<ul>
+  <li>The rule runs once per call, and only while the call is on. If MiKast is opened after the Absent time during the call, it runs then.</li>
+  <li>A call that had already ended before MiKast was opened is not marked, and past days never are.</li>
+  <li>People with a <strong>Can't attend</strong> or <strong>Arriving late</strong> conflict for the call are marked <strong>Excused</strong> instead, with the conflict as the note (<em>Conflict: doctor</em>). The warning lists them separately. In MiKallbook they show as <em>Excused: Jane Q. (Conflict: doctor)</em>.</li>
+  <li>Someone arriving late for a conflict who signs in by the time they gave is <strong>In</strong>, not Late.</li>
+  <li>You can change anyone's status afterwards and add a note.</li>
+  <li><strong>Changing a call's date or times</strong> after people have signed in: anyone the Absent rule marked Absent goes back to <em>Not in yet</em> if the new Absent time is still to come, and the rule runs again then. Phone and kiosk sign-ins become In or Late again against the new call time. Statuses you set by hand don't change.</li>
+</ul>
+<a href="#" class="back-top">&#8593; top</a>
+</section>
+
+<section id="print">
+<h1>11. Printing and PDF</h1>
+<p><strong>Utilities ▸ Print &amp; PDF…</strong></p>
+<table class="ref-table"><thead><tr><th>Choice</th><th>What it prints</th></tr></thead><tbody>
+<tr><td>Roster</td><td>Names, roles, billing (when anyone printed has one), sections and groups, with headshots if <strong>Headshots</strong> is ticked</td></tr>
+<tr><td>Contact sheet</td><td>Names with phone and email</td></tr>
+<tr><td>Sign-in numbers</td><td>Each person's sign-in number, for the stage manager. Keep it private. Signing in by name, this is <strong>Sign-in names</strong>: what each person types.</td></tr>
+<tr><td>Who</td><td>Everyone, or one group (roster, contact sheet and numbers)</td></tr>
+<tr><td>Include inactive people</td><td>Adds people marked inactive</td></tr>
+<tr><td>Call sheet</td><td>One day: each call with its times, showtime, place, what is being worked, notes, the sign-in time, the conflicts, and everyone called with their section and role. <strong>Day</strong> lists the days that have calls.</td></tr>
+<tr><td>Schedule</td><td>One line per call: date, times, kind, place, what is being worked, and who is called. <strong>Dates:</strong> Next 2 weeks, This month, Everything from today, Everything, or From… to…</td></tr>
+<tr><td>Conflicts</td><td>Every conflict over the same choice of dates, with the calls each one touches. <strong>Arrange:</strong> By date, or By person.</td></tr>
+<tr><td>Attendance</td><td>Each call with everyone's status, time and note, Absent first. <strong>Dates:</strong> One day, Last 2 weeks, This month, Everything to date, or From… to…</td></tr>
+<tr><td>Attendance grid</td><td>A roll book, always landscape: names down the left, one column per call across the top. <strong>✓</strong> present, <strong>T</strong> tardy (late), <strong>X</strong> excused, <strong>blank</strong> absent, <strong>shaded</strong> not called for that call. Totals for each person at the right (✓, T, X, Abs.) and a count of who was there under each call. <strong>Who:</strong> Everyone or one group; <strong>Order:</strong> by last name or by section; <strong>Paper:</strong> Letter (about 22 calls across a page) or Legal (about 30); more calls continue on further pages, names repeated. <strong>Dates</strong> as for Attendance: the ranges that end today leave out today's calls that aren't over yet. One day and From… to… keep them, with the heading in gray marked <em>to come</em>, so their empty boxes aren't read as absences. Late times and notes are in the Attendance list, not the grid.</td></tr>
+<tr><td>Sign-in poster</td><td>A page for the call board with the QR code and address. Start sharing first, so the poster has this computer's address.</td></tr>
+<tr><td>Sheet for IT</td><td>One page for the school's IT department: what to allow so phones and tablets can sign in. Print it on the computer that shares sign-in, because it names the program there.</td></tr>
+<tr><td>Pronouns</td><td>Roster and contact sheet: adds a Pronouns column</td></tr>
+<tr><td>Measurements</td><td><strong>Table (landscape)</strong>: one row per person with every measurement and size, for the wardrobe wall. <strong>One fitting sheet per person</strong>: a page each, with lines for every measurement (empty ones left blank to fill in by hand), measured on / by, and costume notes; <strong>Headshots</strong> adds the photo. Same <strong>Who</strong> and <strong>Include inactive people</strong> choices as the roster.</td></tr>
+<tr><td>Mic plot</td><td>Each mic with who wears it and its note, one column per plot. A mic worn by someone else than in Main is shaded (a swap). <strong>Only mics in use</strong> leaves out mics no one wears in any plot.</td></tr>
+</tbody></table>
+<p>Each view opens Print &amp; PDF on its own printouts: People on the roster, Calls on the call sheet for the selected call's day, Sign-in on attendance for the call shown (or the grid, if it was used last), Mics on the mic plot.</p>
+<p><strong>Print</strong> opens the printer dialog. <strong>Save PDF</strong> writes the PDF into the production's <code>reports</code> folder (for example <em>Roster - Dancers.pdf</em>), replacing an earlier one of the same name, then offers <strong>Show in Folder</strong> and <strong>Open</strong>. Call sheets are named by date (<em>Call Sheet 2026-10-20.pdf</em>). A production that hasn't been saved yet is saved first.</p>
+<h2>Export CSV</h2>
+<p><strong>Utilities ▸ Export CSV</strong> writes everyone (active and inactive) to <code>reports/Roster.csv</code>, which opens in Excel. It includes pronouns, billing, and every measurement after the Active column (lengths headed with the production's unit, e.g. <em>Waist (in)</em>).</p>
+<a href="#" class="back-top">&#8593; top</a>
+</section>
+
+<section id="mics">
+<h1>12. Mics</h1>
+<p>Click <strong>Mics</strong> in the header for the mic plot: each mic number with who wears it and a note (placement, wig, spare…).</p>
+<h2>The Mics View</h2>
+<table class="ref-table"><thead><tr><th>Control</th><th>What it does</th></tr></thead><tbody>
+<tr><td>Plot</td><td>Main, then any other plots. Click one to show it.</td></tr>
+<tr><td>+ Plot</td><td>A new plot, copied from the one shown. Name it on the right (Act 2, Set B…).</td></tr>
+<tr><td>Mics</td><td>How many mics the production has (1 to 200). Using fewer asks first and lists who comes off.</td></tr>
+<tr><td>Worn by</td><td>Pick the person for each mic. Active people are listed; <em>—</em> means no one.</td></tr>
+<tr><td>Note</td><td>A note for that mic in this plot. Enter goes to the next mic's note.</td></tr>
+<tr><td>SWAP</td><td>In a plot other than Main: this mic is worn by someone else than in Main. Hover it to see who wears it in Main.</td></tr>
+<tr><td>also 7</td><td>The same person is on another mic in this plot too (a spare, or a mistake)</td></tr>
+</tbody></table>
+<p>On the right: the plot's name, the swaps against Main (<em>4 Ann A. → Di D.</em>), and the people not on a mic in this plot, with a group menu. <strong>Delete Plot</strong> removes a plot other than Main.</p>
+<h2>Main and Other Plots</h2>
+<ul>
+  <li><strong>Main</strong> is the production's mic plot. MiKallbook shows these names with its MIC cues (once MiKast saves).</li>
+  <li>Other plots are for swaps, such as a mic going to another person in Act 2, or a concert with different sets. They are kept in MiKast and printed on the mic plot; MiKallbook uses Main.</li>
+  <li>A person's card shows their mics in every plot.</li>
+</ul>
+<div class="note">&#9889; In MiKallbook, the names show in the MIC tab's tooltip in the script, in Operator mode and the Booth View for the Sound Board (MIC) department, and on cue sheets (and their CSV). They use each person's <em>Signs in as</em> name.</div>
+<a href="#" class="back-top">&#8593; top</a>
+</section>
+
+<section id="measurements">
+<h1>13. Measurements</h1>
+<p>Everyone in the production has measurements, whatever their role. Open <strong>Measurements</strong> at the bottom of a person's card. The heading shows how many of the 22 measurements and sizes are filled in (<em>9 of 22</em>). Whether the section is open or closed is remembered on this computer.</p>
+<ul>
+  <li>Every box is free text: <em>34 1/2</em>, <em>10½ W</em>, <em>M (38)</em> all work. Empty boxes are not saved.</li>
+  <li>Hover a box to see where to measure</li>
+  <li><strong>in / cm</strong> sets the length unit for the whole production. It only changes the label: numbers already typed are not converted.</li>
+  <li><strong>Today</strong> fills Measured on with today's date</li>
+</ul>
+<table class="ref-table"><thead><tr><th>Group</th><th>Boxes</th></tr></thead><tbody>
+<tr><td>Body</td><td>Height, Head circumference, Neck circumference, Shoulder width, Chest / Bust, Underbust, Waist, Hips</td></tr>
+<tr><td>Arms &amp; length</td><td>Arm from mid-back, Arm from shoulder, Bicep, Nape to waist, Torso over bust, Hollow to hem, Inseam, Outseam</td></tr>
+<tr><td>Sizes</td><td>Shoe size, Dress size (number), Men's blazer / coat, Men's shirt, Men's pant, Adult T-shirt</td></tr>
+<tr><td>Fitting</td><td>Measured on, Measured by, Costume notes (fabric or latex allergies, quick changes, tattoos to cover)</td></tr>
+</tbody></table>
+<h2>Where to Measure</h2>
+<table class="ref-table"><thead><tr><th>Measurement</th><th>How</th></tr></thead><tbody>
+<tr><td>Head circumference</td><td>Around the head across the forehead, just above the eyebrows and ears</td></tr>
+<tr><td>Neck circumference</td><td>Around the base of the neck, one finger inside the tape</td></tr>
+<tr><td>Shoulder width</td><td>Across the back, shoulder point to shoulder point</td></tr>
+<tr><td>Chest / Bust</td><td>Around the fullest part, under the arms, tape level</td></tr>
+<tr><td>Underbust</td><td>Around the ribcage just under the bust</td></tr>
+<tr><td>Waist</td><td>The natural waist: the narrowest part, just above the navel</td></tr>
+<tr><td>Hips</td><td>The fullest part of the hips and seat, feet together</td></tr>
+<tr><td>Arm from mid-back</td><td>From the spine, over the shoulder and slightly bent elbow, to the wrist bone</td></tr>
+<tr><td>Arm from shoulder</td><td>From the shoulder point down the slightly bent arm to the wrist bone</td></tr>
+<tr><td>Nape to waist</td><td>From the bone at the base of the neck down the spine to the natural waist</td></tr>
+<tr><td>Torso over bust</td><td>From the shoulder beside the neck, over the fullest point of the bust or chest, to the natural waist</td></tr>
+<tr><td>Hollow to hem</td><td>From the hollow at the base of the throat straight down to where the hem should fall, in show shoes</td></tr>
+<tr><td>Inseam / Outseam</td><td>Crotch to floor inside the leg / natural waist to floor outside the leg</td></tr>
+</tbody></table>
+<p>Measurements leave MiKast only on the Measurements printouts, in Roster.csv, to MiKostume (the costume app), which reads them from the production file, and Height alone to MiStage's Choir and Show Choir files. MiStage's link reads <strong>Height</strong> for Height Order (shortest in front), shows it only when you point at someone's circle, and never prints, shares or puts it in a video. Measurements are not on the roster or contact sheet, not on phones or the kiosk, and not in MiKallbook's link.</p>
+<h2>From MiKostume</h2>
+<p>When a costumer changes measurements in MiKostume, they come back to this production's file by themselves:</p>
+<ul>
+<li><strong>MiKast closed:</strong> MiKostume writes the changed boxes into the production file. A copy of the file from just before is kept in the production folder's <code>backups/</code> (the last 10).</li>
+<li><strong>MiKast open:</strong> MiKostume leaves the file alone. MiKast picks the changes up within a few seconds, puts them in, and saves the production straight away (anything else not yet saved is saved with them).</li>
+</ul>
+<p>The Measurements section then shows <em>Updated by MiKostume</em> with the date and the boxes it changed. Typing in one of those boxes here takes it off the list.</p>
+<p>If a box was changed here too since MiKostume last read it, a window shows both values. Pick one for each, or use <strong>MiKast's for All</strong> / <strong>MiKostume's for All</strong>, then <strong>Save</strong> (or Enter).</p>
+<p>If the file was changed outside MiKast while you had it open (MiKostume, or MiKast on another computer), Save asks first. <strong>Save Over It</strong> replaces that version with yours; <strong>Cancel</strong> leaves the file alone.</p>
+<p>While a production is open, MiKast keeps a small <code>open.json</code> in its folder so MiKostume knows. It is removed when you open another production or exit.</p>
+<a href="#" class="back-top">&#8593; top</a>
+</section>
+
+<section id="conflicts">
+<h1>14. Conflicts</h1>
+<p>A conflict is a date (or several days in a row) when someone can't make a call. MiKast checks each one against the calls and shows it wherever it matters.</p>
+<table class="ref-table"><thead><tr><th>Kind</th><th>Meaning</th></tr></thead><tbody>
+<tr><td>Can't attend</td><td>The whole day, or a time span (from… to…, or from a time to the end of the day). Touches every call it overlaps.</td></tr>
+<tr><td>Arriving late</td><td>Arrives at a given time. Touches calls that start before then.</td></tr>
+<tr><td>Leaving early</td><td>Leaves at a given time. Touches calls that end after then.</td></tr>
+</tbody></table>
+<h2>Adding Conflicts</h2>
+<ul>
+  <li><strong>On a person's card:</strong> Conflicts lists theirs. <strong>+ Conflict…</strong> adds one (it starts on their next call); click one to change or delete it.</li>
+  <li><strong>Utilities ▸ Conflicts…</strong> lists everyone's, by date. Choose a group or a person, tick <strong>Show past</strong> for old ones, and <strong>+ Conflict</strong> to type in a conflict sheet from auditions.</li>
+  <li><strong>From phones:</strong> on the sign-in page, <strong>My conflicts</strong> (under the number, or after signing in). The person types their sign-in number (or name) and sees their own calls and conflicts. Tapping a call fills in the form. Their conflicts count at once; the SM sees a message. They can take back a conflict they added from the phone until its first day has passed; anything else only the SM can change.</li>
+</ul>
+<p>The conflict window shows the calls a conflict touches before you save it. A conflict on a <strong>Tech, Dress, Preview or Performance</strong> is shown in red.</p>
+<h2>Where They Show</h2>
+<ul>
+  <li><strong>Calls list:</strong> "2 conflicts" beside the call (red for tech and shows)</li>
+  <li><strong>Call card:</strong> a Conflicts box with each called person who has one; the person's row in the list says it too. Click a conflict to change it.</li>
+  <li><strong>Who Is Called and + Call:</strong> people with a conflict on that date are marked, so you can plan around them</li>
+  <li><strong>Sign-in screen:</strong> under the person's status</li>
+  <li><strong>Call sheet</strong> and the <strong>Conflicts</strong> printout; <strong>Export CSV</strong> in the Conflicts window writes <code>reports/Conflicts.csv</code></li>
+</ul>
+<h2>Deadline</h2>
+<p>In the Conflicts window, <strong>Deadline</strong> is the date conflicts are due (often the first rehearsal). Conflicts added after it are marked <strong>late</strong> (late-reported). They still count. The phone page tells people the deadline. <strong>Clear</strong> removes it.</p>
+<div class="note">&#9889; Conflicts are kept in <code>conflicts.json</code> and saved the moment they change, like sign-ins. A production must be saved once before phones can add them.</div>
+<a href="#" class="back-top">&#8593; top</a>
+</section>
+
+<section id="appendix">
+<h1>Appendix</h1>
+<h2>Keyboard Shortcuts</h2>
+<table class="ref-table"><thead><tr><th>Key</th><th>Action</th></tr></thead><tbody>
+<tr><td>F1</td><td>Open this manual</td></tr>
+<tr><td>Ctrl+Shift+N</td><td>+ Person (People view), + Call (Calls view)</td></tr>
+<tr><td>Ctrl+F</td><td>Search (People view)</td></tr>
+<tr><td>↑ / ↓</td><td>Previous / next person, or call, in the list</td></tr>
+<tr><td>Ctrl+Enter</td><td>Add, in the New Call and Repeating Calls windows</td></tr>
+<tr><td>Enter / Esc</td><td>Keep / cancel a note in the Sign-in view</td></tr>
+<tr><td>Esc</td><td>Close a window or the Utilities menu; clear the search</td></tr>
+<tr><td>Ctrl+N / Ctrl+O</td><td>New / Open production</td></tr>
+<tr><td>Ctrl+S / Ctrl+Shift+S</td><td>Save / Save As</td></tr>
+</tbody></table>
+<h2>Glossary</h2>
+<table class="ref-table"><thead><tr><th>Term</th><th>Meaning</th></tr></thead><tbody>
+<tr><td>Production</td><td>One show's company list, kept in its own folder</td></tr>
+<tr><td>Sign-in number</td><td>The number a person types to sign in: MiKast's random 5 digits, or their school number (4 to 10 digits). Signing in by name, they type their first name and last initial instead.</td></tr>
+<tr><td>Group</td><td>A named set of people, used to call them</td></tr>
+<tr><td>Call</td><td>One rehearsal, tech, dress, preview or performance, with who is called</td></tr>
+<tr><td>Live group</td><td>A group ticked on a call: everyone in it is called, including people added to it later</td></tr>
+<tr><td>Series</td><td>The calls made together by + Repeating…</td></tr>
+<tr><td>Absent time</td><td>When people not signed in are marked Absent: showtime − 30 minutes, else start − 15 minutes</td></tr>
+<tr><td>Sign-in Screen</td><td>The kiosk page on MiKast's own computer; needs no network</td></tr>
+<tr><td>Sharing</td><td>MiKast letting phones and the kiosk sign in over the local network</td></tr>
+<tr><td>attendance.json</td><td>The sign-ins, kept in the production folder</td></tr>
+<tr><td>Conflict</td><td>A date someone can't make, or will arrive late or leave early</td></tr>
+<tr><td>Late-reported</td><td>A conflict added after the production's conflict deadline</td></tr>
+<tr><td>conflicts.json</td><td>The conflicts, kept in the production folder</td></tr>
+<tr><td>Section</td><td>A voice part or similar, one per person</td></tr>
+<tr><td>Inactive</td><td>Kept on record but no longer in the production</td></tr>
+<tr><td>Mic plot</td><td>Each mic number with the person who wears it. Main is the production's plot.</td></tr>
+<tr><td>Swap</td><td>A mic worn by someone else in another plot than in Main</td></tr>
+<tr><td>Fitting sheet</td><td>The one-page-per-person Measurements printout</td></tr>
+<tr><td>.mikast</td><td>The MiKast production file</td></tr>
+</tbody></table>
+<a href="#" class="back-top">&#8593; top</a>
+</section>
+
+  </div>
+</div>
+
+<div class="manual-footer">MiKast &middot; All rights reserved &middot; Version 2026.01 &middot; Manual v7</div>
+
+<script>
+const sections = document.querySelectorAll('section[id]');
+const links = document.querySelectorAll('.sidebar a');
+const obs = new IntersectionObserver(entries => {
+  entries.forEach(e => {
+    if (e.isIntersecting) {
+      links.forEach(l => l.classList.remove('active'));
+      const a = document.querySelector('.sidebar a[href="#' + e.target.id + '"]');
+      if (a) a.classList.add('active');
+    }
+  });
+}, { rootMargin: '-20% 0px -70% 0px' });
+sections.forEach(s => obs.observe(s));
+</script>
+</body>
+</html>

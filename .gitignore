@@ -1,0 +1,10 @@
+# Only at the top: the apps' own files in tools/ include a node_modules folder
+/node_modules/
+/dist/
+/build/made-*.nsh
+/Claude outputs/
+/New Test/
+.open/
+Thumbs.db
+desktop.ini
+.DS_Store

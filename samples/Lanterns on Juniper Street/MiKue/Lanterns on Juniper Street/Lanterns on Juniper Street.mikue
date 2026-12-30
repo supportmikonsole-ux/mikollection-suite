@@ -1,0 +1,460 @@
+{
+  "format": "micue",
+  "version": 1,
+  "name": "Untitled Show",
+  "settings": {
+    "outputLabel": "",
+    "midiTriggers": {},
+    "midiOut": {
+      "devices": []
+    }
+  },
+  "cues": [
+    {
+      "id": "cmy850ra1zmb88",
+      "number": "1",
+      "type": "audio",
+      "preWait": 0,
+      "then": "none",
+      "notes": "",
+      "name": "Overture",
+      "audio": {
+        "path": "media/Overture.wav",
+        "level": 0,
+        "fadeIn": 0,
+        "fadeOut": 0,
+        "start": 0,
+        "end": null,
+        "playCount": 1,
+        "fadeEachPass": false,
+        "normalize": true,
+        "loudness": {
+          "key": "0.000|18.071",
+          "sig": "796949/44100/1",
+          "lufs": -14.5,
+          "peakDb": -4.43
+        }
+      }
+    },
+    {
+      "id": "cmy850ra16kcz8",
+      "number": "2",
+      "type": "audio",
+      "preWait": 0,
+      "then": "none",
+      "notes": "With LX 2, as the carts come on",
+      "name": "Market ambience",
+      "audio": {
+        "path": "media/Market ambience.wav",
+        "level": -14,
+        "fadeIn": 3,
+        "fadeOut": 0,
+        "start": 0,
+        "end": null,
+        "playCount": 0,
+        "fadeEachPass": false,
+        "normalize": true,
+        "loudness": {
+          "key": "0.000|20.000",
+          "sig": "882000/44100/1",
+          "lufs": -17.23,
+          "peakDb": -4.43
+        }
+      }
+    },
+    {
+      "id": "cmy850ra1h2eyt",
+      "number": "3",
+      "type": "audio",
+      "preWait": 0,
+      "then": "none",
+      "notes": "Bakery door",
+      "name": "Shop bell",
+      "audio": {
+        "path": "media/Shop bell.wav",
+        "level": 0,
+        "fadeIn": 0,
+        "fadeOut": 0,
+        "start": 0,
+        "end": null,
+        "playCount": 1,
+        "fadeEachPass": false,
+        "normalize": true,
+        "loudness": {
+          "key": "0.000|2.350",
+          "sig": "103635/44100/1",
+          "lufs": -13.24,
+          "peakDb": -4.76
+        }
+      }
+    },
+    {
+      "id": "cmy850t8r831m3",
+      "number": "4",
+      "type": "fade",
+      "preWait": 0,
+      "then": "none",
+      "notes": "",
+      "name": "Fade market",
+      "fade": {
+        "target": "cmy850ra16kcz8",
+        "level": -60,
+        "duration": 4,
+        "stopAtEnd": true
+      }
+    },
+    {
+      "id": "cmy850ra1fyiw1",
+      "number": "5",
+      "type": "audio",
+      "preWait": 0,
+      "then": "none",
+      "notes": "Four strikes",
+      "name": "Town hall clock",
+      "audio": {
+        "path": "media/Town hall clock.wav",
+        "level": 0,
+        "fadeIn": 0,
+        "fadeOut": 0,
+        "start": 0,
+        "end": null,
+        "playCount": 1,
+        "fadeEachPass": false,
+        "normalize": true,
+        "loudness": {
+          "key": "0.000|13.000",
+          "sig": "573300/44100/1",
+          "lufs": -15.02,
+          "peakDb": -4.44
+        }
+      }
+    },
+    {
+      "id": "cmy850ra1jrxc5",
+      "number": "6",
+      "type": "audio",
+      "preWait": 0,
+      "then": "none",
+      "notes": "",
+      "name": "Winter wind",
+      "audio": {
+        "path": "media/Winter wind.wav",
+        "level": -10,
+        "fadeIn": 4,
+        "fadeOut": 0,
+        "start": 0,
+        "end": null,
+        "playCount": 0,
+        "fadeEachPass": false,
+        "normalize": true,
+        "loudness": {
+          "key": "0.000|22.000",
+          "sig": "970200/44100/1",
+          "lufs": -18.81,
+          "peakDb": -4.44
+        }
+      }
+    },
+    {
+      "id": "cmy850ra1y50f4",
+      "number": "7",
+      "type": "audio",
+      "preWait": 0,
+      "then": "none",
+      "notes": "Far off",
+      "name": "Train whistle",
+      "audio": {
+        "path": "media/Train whistle.wav",
+        "level": -8,
+        "fadeIn": 0,
+        "fadeOut": 0,
+        "start": 0,
+        "end": null,
+        "playCount": 1,
+        "fadeEachPass": false,
+        "normalize": true,
+        "loudness": {
+          "key": "0.000|3.200",
+          "sig": "141120/44100/1",
+          "lufs": -10.15,
+          "peakDb": -4.44
+        }
+      }
+    },
+    {
+      "id": "cmy850t8r3bi0w",
+      "number": "8",
+      "type": "fade",
+      "preWait": 0,
+      "then": "none",
+      "notes": "",
+      "name": "Fade wind",
+      "fade": {
+        "target": "cmy850ra1jrxc5",
+        "level": -60,
+        "duration": 3,
+        "stopAtEnd": true
+      }
+    },
+    {
+      "id": "cmy850ra1zxx2i",
+      "number": "9",
+      "type": "audio",
+      "preWait": 0,
+      "then": "none",
+      "notes": "On the first lantern",
+      "name": "Lantern Parade",
+      "audio": {
+        "path": "media/Lantern Parade.wav",
+        "level": 0,
+        "fadeIn": 0,
+        "fadeOut": 0,
+        "start": 0,
+        "end": null,
+        "playCount": 1,
+        "fadeEachPass": false,
+        "normalize": true,
+        "loudness": {
+          "key": "0.000|20.750",
+          "sig": "915075/44100/1",
+          "lufs": -14.52,
+          "peakDb": -4.43
+        }
+      }
+    },
+    {
+      "id": "cmy850t8r6ld45",
+      "number": "10",
+      "type": "stop",
+      "preWait": 0,
+      "then": "none",
+      "notes": "",
+      "name": "Stop everything",
+      "stop": {
+        "target": "all",
+        "fade": 2
+      }
+    },
+    {
+      "id": "cmy850ra1tet91",
+      "number": "11",
+      "type": "audio",
+      "preWait": 0,
+      "then": "none",
+      "notes": "",
+      "name": "Bows",
+      "audio": {
+        "path": "media/Bows.wav",
+        "level": 0,
+        "fadeIn": 0,
+        "fadeOut": 0,
+        "start": 0,
+        "end": null,
+        "playCount": 1,
+        "fadeEachPass": false,
+        "normalize": true,
+        "loudness": {
+          "key": "0.000|9.143",
+          "sig": "403199/44100/1",
+          "lufs": -14.09,
+          "peakDb": -4.43
+        }
+      }
+    }
+  ],
+  "pads": [
+    {
+      "id": "pad1",
+      "name": "",
+      "mode": "play",
+      "audio": {
+        "path": "",
+        "level": 0,
+        "fadeIn": 0,
+        "fadeOut": 0,
+        "start": 0,
+        "end": null,
+        "playCount": 1,
+        "fadeEachPass": false,
+        "normalize": true
+      }
+    },
+    {
+      "id": "pad2",
+      "name": "",
+      "mode": "play",
+      "audio": {
+        "path": "",
+        "level": 0,
+        "fadeIn": 0,
+        "fadeOut": 0,
+        "start": 0,
+        "end": null,
+        "playCount": 1,
+        "fadeEachPass": false,
+        "normalize": true
+      }
+    },
+    {
+      "id": "pad3",
+      "name": "",
+      "mode": "play",
+      "audio": {
+        "path": "",
+        "level": 0,
+        "fadeIn": 0,
+        "fadeOut": 0,
+        "start": 0,
+        "end": null,
+        "playCount": 1,
+        "fadeEachPass": false,
+        "normalize": true
+      }
+    },
+    {
+      "id": "pad4",
+      "name": "",
+      "mode": "play",
+      "audio": {
+        "path": "",
+        "level": 0,
+        "fadeIn": 0,
+        "fadeOut": 0,
+        "start": 0,
+        "end": null,
+        "playCount": 1,
+        "fadeEachPass": false,
+        "normalize": true
+      }
+    },
+    {
+      "id": "pad5",
+      "name": "",
+      "mode": "play",
+      "audio": {
+        "path": "",
+        "level": 0,
+        "fadeIn": 0,
+        "fadeOut": 0,
+        "start": 0,
+        "end": null,
+        "playCount": 1,
+        "fadeEachPass": false,
+        "normalize": true
+      }
+    },
+    {
+      "id": "pad6",
+      "name": "",
+      "mode": "play",
+      "audio": {
+        "path": "",
+        "level": 0,
+        "fadeIn": 0,
+        "fadeOut": 0,
+        "start": 0,
+        "end": null,
+        "playCount": 1,
+        "fadeEachPass": false,
+        "normalize": true
+      }
+    },
+    {
+      "id": "pad7",
+      "name": "",
+      "mode": "play",
+      "audio": {
+        "path": "",
+        "level": 0,
+        "fadeIn": 0,
+        "fadeOut": 0,
+        "start": 0,
+        "end": null,
+        "playCount": 1,
+        "fadeEachPass": false,
+        "normalize": true
+      }
+    },
+    {
+      "id": "pad8",
+      "name": "",
+      "mode": "play",
+      "audio": {
+        "path": "",
+        "level": 0,
+        "fadeIn": 0,
+        "fadeOut": 0,
+        "start": 0,
+        "end": null,
+        "playCount": 1,
+        "fadeEachPass": false,
+        "normalize": true
+      }
+    },
+    {
+      "id": "pad9",
+      "name": "",
+      "mode": "play",
+      "audio": {
+        "path": "",
+        "level": 0,
+        "fadeIn": 0,
+        "fadeOut": 0,
+        "start": 0,
+        "end": null,
+        "playCount": 1,
+        "fadeEachPass": false,
+        "normalize": true
+      }
+    },
+    {
+      "id": "pad10",
+      "name": "",
+      "mode": "play",
+      "audio": {
+        "path": "",
+        "level": 0,
+        "fadeIn": 0,
+        "fadeOut": 0,
+        "start": 0,
+        "end": null,
+        "playCount": 1,
+        "fadeEachPass": false,
+        "normalize": true
+      }
+    },
+    {
+      "id": "pad11",
+      "name": "",
+      "mode": "play",
+      "audio": {
+        "path": "",
+        "level": 0,
+        "fadeIn": 0,
+        "fadeOut": 0,
+        "start": 0,
+        "end": null,
+        "playCount": 1,
+        "fadeEachPass": false,
+        "normalize": true
+      }
+    },
+    {
+      "id": "pad12",
+      "name": "",
+      "mode": "play",
+      "audio": {
+        "path": "",
+        "level": 0,
+        "fadeIn": 0,
+        "fadeOut": 0,
+        "start": 0,
+        "end": null,
+        "playCount": 1,
+        "fadeEachPass": false,
+        "normalize": true
+      }
+    }
+  ],
+  "savedAt": "2026-12-29T03:19:34.969Z"
+}

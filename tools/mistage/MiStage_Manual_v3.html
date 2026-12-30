@@ -1,0 +1,787 @@
+<!DOCTYPE html>
+<html lang="en">
+<!--
+  MiStage — Risers, Seating & Blocking
+  Copyright © 2026 Michael A. Pierson. All rights reserved.
+-->
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>MiStage — User Manual v3</title>
+<link rel="stylesheet" href="mi-fonts.css"/>
+<style>
+:root {
+  --amber:#c09030; --brand:#f0e8d0; --light:#d0d0d0; --mid:#888; --dim:#555;
+  --teal:#5a9888; --blue:#6090b8; --dark:#111110;
+}
+*{box-sizing:border-box;margin:0;padding:0;}
+body{background:var(--dark);color:var(--light);font-family:'Barlow Condensed',sans-serif;font-size:16px;line-height:1.6;}
+
+.cover{width:100%;min-height:100vh;background:#0a0a08;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;padding-bottom:60px;position:relative;overflow:hidden;}
+.cover-console{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;}
+.cover-console svg{width:min(70vw,620px);height:auto;opacity:.18;transform:translateY(-12%);}
+.cover-gradient{position:absolute;inset:0;background:linear-gradient(to bottom,transparent 0%,rgba(10,10,8,.3) 50%,rgba(10,10,8,.92) 78%,#0a0a08 100%);}
+.cover-text{position:relative;z-index:2;text-align:center;}
+.cover-brand{font-family:'Bebas Neue',sans-serif;font-size:clamp(52px,10vw,96px);color:var(--brand);letter-spacing:8px;line-height:1;}
+.cover-brand .bi{font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:.88em;color:var(--amber);}
+.cover-sub{font-family:'Share Tech Mono',monospace;font-size:clamp(10px,2vw,14px);color:var(--amber);letter-spacing:4px;text-transform:uppercase;margin-top:6px;}
+.cover-rule{width:120px;height:2px;background:var(--amber);margin:18px auto;opacity:.6;}
+.cover-scroll{margin-top:28px;font-family:'Share Tech Mono',monospace;font-size:12px;color:#8a8678;letter-spacing:2px;animation:pulse 2s ease-in-out infinite;}
+@keyframes pulse{0%,100%{opacity:.3}50%{opacity:.8}}
+
+.layout{display:flex;max-width:1160px;margin:0 auto;padding:40px 20px;gap:32px;}
+.sidebar{width:210px;flex-shrink:0;position:sticky;top:24px;align-self:flex-start;max-height:calc(100vh - 48px);overflow-y:auto;}
+.sidebar-title{font-family:'Share Tech Mono',monospace;font-size:11px;color:var(--amber);letter-spacing:2px;text-transform:uppercase;margin-bottom:12px;padding-bottom:6px;border-bottom:1px solid #2a2a1a;}
+.sidebar a{display:block;font-family:'Barlow Condensed',sans-serif;font-size:14px;color:#9a9688;text-decoration:none;padding:4px 8px;border-radius:3px;transition:all .15s;letter-spacing:.5px;}
+.sidebar a:hover{color:var(--amber);background:#1a1a10;}
+.sidebar a.active{color:var(--amber);background:#201e10;}
+.content{flex:1;min-width:0;}
+section{margin-bottom:52px;scroll-margin-top:24px;}
+
+h1{font-family:'Bebas Neue',sans-serif;font-size:34px;color:var(--amber);letter-spacing:3px;border-bottom:2px solid var(--amber);padding-bottom:8px;margin-bottom:18px;line-height:1;}
+h1 .li{font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:.9em;letter-spacing:1px;}
+h2{font-family:'Barlow Condensed',sans-serif;font-size:20px;font-weight:700;color:var(--brand);letter-spacing:1px;margin:26px 0 10px;}
+p{font-size:16px;color:var(--light);line-height:1.65;margin-bottom:10px;}
+ul{list-style:none;margin:8px 0 12px;padding:0;}
+ul li{font-size:15px;color:var(--light);padding:3px 0 3px 18px;position:relative;line-height:1.55;}
+ul li::before{content:'·';position:absolute;left:4px;color:var(--amber);font-weight:700;}
+.note{background:#0e1e1c;border-left:3px solid var(--teal);padding:10px 14px;border-radius:0 4px 4px 0;margin:12px 0;font-size:14px;color:var(--teal);font-style:italic;}
+.warn{background:#1e1a0c;border-left:3px solid var(--amber);padding:10px 14px;border-radius:0 4px 4px 0;margin:12px 0;font-size:14px;color:var(--amber);font-style:italic;}
+
+.ref-table{width:100%;border-collapse:collapse;margin:12px 0 20px;font-family:'Barlow Condensed',sans-serif;}
+.ref-table th{font-size:12px;font-weight:700;color:var(--amber);text-align:left;padding:8px 12px;background:#2a2a14;border-bottom:1.5px solid var(--amber);letter-spacing:1px;text-transform:uppercase;}
+.ref-table td{font-size:14px;color:var(--light);padding:7px 12px;border-bottom:1px solid #1e1e14;vertical-align:top;line-height:1.5;}
+.ref-table td:first-child{color:var(--brand);font-weight:500;white-space:nowrap;font-family:'Share Tech Mono',monospace;font-size:12px;}
+.ref-table tr:nth-child(odd) td{background:#1a1a0e;}
+.ref-table tr:nth-child(even) td{background:#141410;}
+
+.back-top{display:inline-block;margin-top:8px;font-family:'Share Tech Mono',monospace;font-size:12px;color:#8a8678;text-decoration:none;letter-spacing:1px;transition:color .15s;}
+.back-top:hover{color:var(--amber);}
+.manual-footer{text-align:center;padding:32px 20px;border-top:1px solid #1a1a14;font-family:'Share Tech Mono',monospace;font-size:12px;color:#8a8678;letter-spacing:1px;}
+@media(max-width:768px){.sidebar{display:none;}.layout{padding:24px 16px;}}
+</style>
+</head>
+<body>
+
+<!-- ══ COVER ══════════════════════════════════════════════ -->
+<div class="cover">
+  <div class="cover-console">
+    <svg viewBox="0 0 32 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <path d="M3 27 Q16 17 29 27" stroke="#d4a84b" stroke-width="1.4" stroke-linecap="round"/>
+      <path d="M5.5 32 Q16 23.5 26.5 32" stroke="#d4a84b" stroke-width="1.4" stroke-linecap="round"/>
+      <path d="M8 37 Q16 30 24 37" stroke="#d4a84b" stroke-width="1.4" stroke-linecap="round"/>
+      <circle cx="9" cy="21.6" r="2" fill="#d4a84b" opacity="0.9"/>
+      <circle cx="16" cy="19" r="2" fill="#d4a84b" opacity="0.9"/>
+      <circle cx="23" cy="21.6" r="2" fill="#d4a84b" opacity="0.9"/>
+      <circle cx="11.6" cy="26.6" r="1.8" fill="#d4a84b" opacity="0.6"/>
+      <circle cx="20.4" cy="26.6" r="1.8" fill="#d4a84b" opacity="0.6"/>
+      <circle cx="16" cy="31" r="1.7" fill="#d4a84b" opacity="0.45"/>
+      <path d="M16 3 L17.2 6.6 L21 6.6 L18 8.8 L19.1 12.4 L16 10.2 L12.9 12.4 L14 8.8 L11 6.6 L14.8 6.6 Z" fill="#d4a84b" opacity="0.85"/>
+    </svg>
+  </div>
+  <div class="cover-gradient"></div>
+  <div class="cover-text">
+    <div class="cover-brand">M<span class="bi">i</span>STAGE</div>
+    <div class="cover-rule"></div>
+    <div class="cover-sub">Risers, Seating &amp; Blocking</div>
+    <div style="margin-top:8px;font-size:14px;color:var(--mid);letter-spacing:3px;text-transform:uppercase;">User Manual</div>
+    <div style="margin-top:6px;font-family:'Share Tech Mono',monospace;font-size:11px;color:var(--amber);letter-spacing:2px;">Version 3 &middot; MiStage 2026.01</div>
+    <div class="cover-scroll" style="margin-top:24px;">&#9660; scroll to begin</div>
+  </div>
+</div>
+
+<!-- ══ CONTENT ════════════════════════════════════════════ -->
+<div class="layout">
+  <nav class="sidebar">
+    <div class="sidebar-title">Contents</div>
+    <a href="#intro">1. Introduction</a>
+    <a href="#install">2. Installing and First Launch</a>
+    <a href="#start">3. Getting Started</a>
+    <a href="#kinds">4. The Start Screen and Kinds of File</a>
+    <a href="#screen">5. The MiStage Screen</a>
+    <a href="#files">6. Files</a>
+    <a href="#members">7. Members</a>
+    <a href="#parts">8. Voice Parts and Billing</a>
+    <a href="#choirplots">9. Choir: Performances and Stage Plots</a>
+    <a href="#risers">10. Risers</a>
+    <a href="#seating">11. Seating Charts</a>
+    <a href="#showchoir">12. Show Choir: Songs and Positions</a>
+    <a href="#dramatic">13. Dramatic: Acts, Scenes and Beats</a>
+    <a href="#floor">14. The Open Floor</a>
+    <a href="#setpieces">15. Set Pieces</a>
+    <a href="#platforms">16. Show Choir Platforms</a>
+    <a href="#arrange">17. Formation Tools</a>
+    <a href="#play">18. Play</a>
+    <a href="#video">19. Video</a>
+    <a href="#print">20. Printing and PDF</a>
+    <a href="#share">21. Sharing to Performers' Phones</a>
+    <a href="#mikast">22. MiKast Link</a>
+    <a href="#import">23. Importing and Exporting Members</a>
+    <a href="#trouble">24. Troubleshooting</a>
+    <a href="#keys">Appendix A: Keys</a>
+    <a href="#dims">Appendix B: Sizes</a>
+    <a href="#glossary">Appendix C: Glossary</a>
+  </nav>
+  <div class="content">
+
+<section id="intro">
+<h1>1. Introduction</h1>
+<p>MiStage plans where every performer stands. It is part of the MiKollection with <strong>MiKonsole</strong> (lighting), <strong>MiKue</strong> (sound), <strong>MiKallbook</strong> (prompt book), <strong>MiKast</strong> (cast and company), <strong>MiKostume</strong> (costumes) and <strong>MiKhoral</strong> (choral library).</p>
+<p>It is three planners in one, chosen when a file is started:</p>
+<table class="ref-table"><thead><tr><th>Kind</th><th>For</th><th>What you plan</th></tr></thead><tbody>
+<tr><td>Choir</td><td>Choir directors</td><td>A riser chart or seating chart for each song of each performance: Performance › Stage Plot</td></tr>
+<tr><td>Show Choir</td><td>Show choir directors</td><td>Each song position by position, on a 4×4 platform set: Song › Position, plus seating charts for the choir room</td></tr>
+<tr><td>Dramatic</td><td>Play and musical directors</td><td>Blocking by Act › Scene › Beat on an open stage with set pieces</td></tr>
+</tbody></table>
+<h2>What it does</h2>
+<ul>
+  <li>Members typed in, imported from a spreadsheet, or linked from MiKast and kept up to date</li>
+  <li>Wenger choral risers drawn to scale, in an arc or straight, with floor rows, pianos, the director and musicians' chairs</li>
+  <li>Seating charts with any number of chairs in each row, aisles anywhere, straight or curved rows</li>
+  <li>Performer circles to scale, colored by voice part (or billing), with initials or role letters</li>
+  <li>An open stage with wings, a number line set up your way, set pieces and show choir platforms</li>
+  <li>Formation tools: Stagger, spacing, Flip, Mirror, Swap, Height Order and Auto-Arrange by Part</li>
+  <li>Play the moves from beat to beat, and make an MP4 video of them</li>
+  <li>Print and PDF, and a Performers' View PDF with a QR code for phones</li>
+  <li>Attendance from MiKast: everyone signed in grays out on the risers, the seating chart or the stage, so whoever is still in color is missing; and a printed roll book</li>
+</ul>
+<div class="note">&#128274; Nothing is sent over the internet. Names stay in the file's folder on this computer. Sharing to phones goes through a PDF you upload to your own Google Drive.</div>
+<a href="#" class="back-top">&#8593; top</a>
+</section>
+<section id="install">
+<h1>2. Installing and First Launch</h1>
+<h2>System Requirements</h2>
+<ul>
+  <li>Windows 10 or 11, or a Mac (Apple silicon or Intel)</li>
+  <li>MiStage opens maximized, like the other MiKollection apps.</li>
+  <li>MiKast is optional. MiStage works on its own with members typed in or imported.</li>
+</ul>
+<h2>Windows</h2>
+<ul>
+  <li>Run <em>MiStage Setup</em> and follow the steps. It adds MiStage to the Start menu and the desktop.</li>
+  <li>The first time, Windows may show <strong>Windows protected your PC</strong>. MiStage is free and isn't signed with a paid certificate, so Windows doesn't know it yet. Click <strong>More info</strong>, then <strong>Run anyway</strong>. This only happens once.</li>
+</ul>
+<h2>Mac</h2>
+<ul>
+  <li>Open the <em>.dmg</em> and drag MiStage into <strong>Applications</strong>.</li>
+  <li>The first time you open it, macOS says it can't check MiStage for malware and offers only <strong>Done</strong> or <strong>Move to Trash</strong>. Click <strong>Done</strong>.</li>
+  <li>Open <strong>System Settings › Privacy &amp; Security</strong>, scroll down to the message about MiStage and click <strong>Open Anyway</strong>, then <strong>Open</strong> (your Mac may ask for its password). From then on it opens normally.</li>
+</ul>
+<h2>Updating</h2>
+<p>Install the new version over the old one. Your files are kept in their own folders and aren't touched. Use the same version of MiStage on every computer you work on.</p>
+<a href="#" class="back-top">&#8593; top</a>
+</section>
+<section id="start">
+<h1>3. Getting Started</h1>
+<p>MiStage opens to the start screen: choose what you are staging, or open a file. Here is the usual order of work for each kind.</p>
+<h2>A Choir Concert</h2>
+<ul>
+  <li><strong>Choir</strong> on the start screen.</li>
+  <li><strong>Members</strong>: <strong>+ Member</strong>, <strong>Utilities ▸ Import Members…</strong>, or link a MiKast group from <strong>Stage Plots ▸ Ensemble settings</strong>.</li>
+  <li><strong>Save</strong>. MiStage makes a folder for the file.</li>
+  <li><strong>Stage Plots ▸ + Performance</strong> (Fall Concert), then <strong>+ Stage Plot</strong> for each song.</li>
+  <li>Set up the risers with <strong>Risers: …</strong>, then drag singers from <strong>Not placed</strong> onto the steps, or use <strong>Arrange ▾ ▸ Auto-Arrange by Part…</strong>.</li>
+  <li>For the next song, <strong>+ Stage Plot</strong> starting as a copy of this one, and move only who changes.</li>
+  <li><strong>Print…</strong> the charts, and <strong>Share…</strong> a Performers' View PDF with a QR code.</li>
+</ul>
+<h2>A Show Choir Song</h2>
+<ul>
+  <li><strong>Show Choir</strong> on the start screen. Add or import members; set up the <strong>Platforms…</strong> on the Ensemble settings card.</li>
+  <li><strong>+ Song</strong>. Its first position has everyone in the Stage Right wing.</li>
+  <li>Drag everyone to their places for Position 1, and type its <strong>Measure #</strong>.</li>
+  <li><strong>+ Position</strong> copies where everyone is; move who moves. Repeat through the song.</li>
+  <li><strong>▶</strong> on the play bar plays the song's positions with the moves between them; <strong>Video…</strong> makes an MP4.</li>
+</ul>
+<h2>A Play or Musical</h2>
+<ul>
+  <li><strong>Dramatic</strong> on the start screen. Link the cast from MiKast, or import it: each member's <strong>Role / track</strong> is the circle's label.</li>
+  <li>Set the <strong>Stage:</strong> size and the <strong>Number Line…</strong> to match your theatre.</li>
+  <li><strong>+ Act</strong>, <strong>+ Scene</strong>: add the scene's <strong>set pieces</strong> on its first beat.</li>
+  <li>Place everyone for Beat 1 (on stage, or in a wing), then <strong>+ Beat</strong> for each moment that changes.</li>
+  <li>Play it, print it with <strong>Where everyone stands</strong>, share it with the cast, make a video.</li>
+</ul>
+<a href="#" class="back-top">&#8593; top</a>
+</section>
+<section id="kinds">
+<h1>4. The Start Screen and Kinds of File</h1>
+<p>The start screen opens with MiStage, and with <strong>New</strong> (Ctrl+N). Choose <strong>Choir</strong>, <strong>Show Choir</strong>, <strong>Dramatic</strong> or <strong>Open File…</strong>; recent files are listed underneath. When MiStage first opens the start screen can't be closed; from New, ✕ or Esc goes back to the open file.</p>
+<p>The kind is set when the file is made and doesn't change. Save As keeps it.</p>
+<table class="ref-table"><thead><tr><th>Kind</th><th>The file is</th><th>Its plan</th><th>Colors by</th><th>Circles show</th></tr></thead><tbody>
+<tr><td>Choir</td><td>An <strong>Ensemble</strong>, with many performances</td><td>Performance › Stage Plot (risers or seating chart)</td><td>Voice part</td><td>Initials</td></tr>
+<tr><td>Show Choir</td><td>An <strong>Ensemble</strong>, one show</td><td>Song › Position on the open floor and platforms, plus seating charts</td><td>Voice part</td><td>Initials</td></tr>
+<tr><td>Dramatic</td><td>A <strong>Production</strong></td><td>Act › Scene › Beat on the open floor</td><td>Billing (Principal, Supporting, Chorus)</td><td>Role letters</td></tr>
+</tbody></table>
+<p>A <strong>position</strong> (Show Choir) or <strong>beat</strong> (Dramatic) is one picture of where everyone is at one moment. In order, they are what Play and Video move between.</p>
+<a href="#" class="back-top">&#8593; top</a>
+</section>
+<section id="screen">
+<h1>5. The M<span class="li">i</span>STAGE Screen</h1>
+<ul>
+  <li><strong>File area</strong>: Ensemble or Production, the file's name, <strong>New</strong>, <strong>Open</strong>, <strong>Save</strong>, <strong>Save As</strong> and whether it is saved</li>
+  <li><strong>Members</strong>: everyone in the file, with a card for the one selected (section 7)</li>
+  <li><strong>Stage Plots</strong> (Choir) or <strong>Blocking</strong> (Show Choir, Dramatic): the list on the left and the selected item's card and drawing on the right</li>
+  <li><strong>Exit</strong> always asks first, so a stray click can't close MiStage. There is no close button on the window, the same as the other MiKollection apps.</li>
+</ul>
+<h2>Utilities ▾</h2>
+<table class="ref-table"><thead><tr><th>Item</th><th>What it does</th></tr></thead><tbody>
+<tr><td>Import Members…</td><td>From a CSV file or pasted cells (section 23)</td></tr>
+<tr><td>Performance from MiKhoral…</td><td>Choir: a performance from a MiKhoral concert program (section 9)</td></tr>
+<tr><td>Voice Parts… / Billing…</td><td>The parts (or billings) and their colors (section 8)</td></tr>
+<tr><td>Print &amp; PDF…</td><td>Ctrl+P (section 20)</td></tr>
+<tr><td>Share Performance…</td><td>The Performers' View PDF and QR code (section 21)</td></tr>
+<tr><td>Video…</td><td>Show Choir and Dramatic: an MP4 of the blocking (section 19)</td></tr>
+<tr><td>Export Members CSV</td><td>Everyone to <em>reports/Members.csv</em></td></tr>
+<tr><td>User Manual</td><td>This manual. Also F1.</td></tr>
+<tr><td>About MiStage</td><td>The version, and who makes MiStage.</td></tr>
+</tbody></table>
+<h2>The Drawing</h2>
+<p>Every stage plot, position and beat has the same drawing tools:</p>
+<ul>
+  <li><strong>Director View</strong> (as the audience sees it) and <strong>Performers' View</strong> (as the performers see it, looking out: the drawing turned round, with the text upright). The director and the audience see the same left and right. The view stays as last chosen as you step through positions and beats.</li>
+  <li><strong>↶ ↷</strong> Undo and Redo (Ctrl+Z, Ctrl+Y), for that drawing</li>
+  <li><strong>Grid</strong> 6″, 1′, 2′ or 5′; <strong>−</strong> / <strong>Fit</strong> / <strong>+</strong> zoom; the mouse wheel zooms. Double-click empty space to fit.</li>
+  <li>Move the drawing: drag empty space (risers and seating charts), the middle mouse button, or hold Space and drag.</li>
+  <li>Point at a circle for the person's full name, and on the floor where they stand.</li>
+  <li>Everything is in feet and drawn to scale: risers, chairs, pianos and the circles themselves.</li>
+</ul>
+<a href="#" class="back-top">&#8593; top</a>
+</section>
+<section id="files">
+<h1>6. Files</h1>
+<p>Each file lives in its own folder, made when it is first saved:</p>
+<table class="ref-table"><thead><tr><th>Path</th><th>What it is</th></tr></thead><tbody>
+<tr><td>&lt;Name&gt;/&lt;Name&gt;.mistage</td><td>The file</td></tr>
+<tr><td>&lt;Name&gt;/reports/</td><td>Members.csv and printed PDFs</td></tr>
+<tr><td>&lt;Name&gt;/share/</td><td>Performers' View PDFs and QR code pictures for phones</td></tr>
+<tr><td>&lt;Name&gt;/videos/</td><td>MP4 (or WebM) videos of the blocking</td></tr>
+</tbody></table>
+<ul>
+  <li><strong>New</strong> (Ctrl+N) shows the start screen. <strong>Open</strong> (Ctrl+O) opens any MiStage file; the start screen lists recent ones.</li>
+  <li><strong>Save</strong> (Ctrl+S) the first time asks for a name and where; the folder is made for you. <strong>Save As</strong> (Ctrl+Shift+S) gives the file another name. The file's name is always its folder's name, and the name on the Ensemble or Production card.</li>
+  <li>New, Open and Exit ask first when there are unsaved changes: <strong>Save</strong>, <strong>Don't Save</strong> or <strong>Cancel</strong>.</li>
+</ul>
+<a href="#" class="back-top">&#8593; top</a>
+</section>
+<section id="members">
+<h1>7. Members</h1>
+<p><strong>Members</strong> in the header. The list shows each member's circle, name, part (Billing in Dramatic files), label, notes (Role in Dramatic files) and where they come from (Typed or MiKast). Click a heading to sort by it, again to reverse. The list never re-sorts while you edit someone.</p>
+<ul>
+  <li><strong>+ Member</strong> (Ctrl+Shift+N). Search (Ctrl+F) finds names, parts, labels and roles. The <strong>Part</strong> (or Billing) menu shows one part. <strong>Show inactive</strong> shows members who have left.</li>
+  <li>↑ / ↓ move through the list.</li>
+</ul>
+<h2>The Card</h2>
+<ul>
+  <li><strong>First name</strong>, <strong>Last name</strong>. Members from MiKast change their names in MiKast, then Re-sync.</li>
+  <li><strong>Role / track</strong> (Dramatic): the circle shows the role's letters. Two roles on one track: separate them with /, as in <em>Beverley / Annette</em>.</li>
+  <li><strong>Voice part</strong> (Billing in Dramatic files): click a chip. <strong>Voice Parts…</strong> opens the parts window. For members from MiKast it follows MiKast's Section (or Billing) until you choose one here.</li>
+  <li><strong>Icon size</strong>: Small (12″), Medium (18″) or Large (21″). Circles are drawn to this size. New members start at Medium.</li>
+  <li><strong>Height</strong> (Choir, Show Choir): optional, for Height Order (section 17). Type it any usual way: 5′ 6″, 5'6, 66, 167 cm. From MiKast it is filled in for you; a height typed here wins. It shows only when you point at a circle; it is never printed, shared or in a video.</li>
+  <li><strong>Circle label</strong>: automatic; type up to five letters to choose your own.</li>
+  <li><strong>Notes</strong>: anything that matters for placement (hearing, needs an aisle seat).</li>
+  <li><strong>Active in this Ensemble</strong>: untick for someone who has left. Inactive members are hidden from drawings, prints, shares and videos, but kept on record.</li>
+  <li>The foot of the card says where the member is placed. <strong>Delete Member</strong> takes them off every plot.</li>
+</ul>
+<h2>Circle Labels</h2>
+<ul>
+  <li>Normally the first and last initials: <strong>JQ</strong>.</li>
+  <li>Everyone who shares initials gets three letters: <strong>JaQ</strong> and <strong>JoQ</strong> (or <strong>JQu</strong> and <strong>JQi</strong> when the first names start alike). Labels never use numbers.</li>
+  <li>When three letters still can't tell two people apart (the same name twice), both are marked ⚠ and you type a label.</li>
+</ul>
+<h2>Role Labels (Dramatic)</h2>
+<ul>
+  <li>Several words: their initials, small words skipped, at most three (<strong>HH</strong> for Harold Hill).</li>
+  <li>One word: two letters (<strong>Oz</strong>, <strong>Cl</strong>).</li>
+  <li>A track of two roles: each first letter with the slash (<strong>B/A</strong>).</li>
+  <li>Roles that would share a label all get a letter more (<strong>Bon</strong> / <strong>Bob</strong>).</li>
+  <li>The same role on several people: its letter and a number, in last-name order (<strong>S1</strong>, <strong>S2</strong> for Standbys).</li>
+  <li>No role: the actor's own initials. A typed label always wins.</li>
+  <li>Point at a circle for "Bonnie: Petrina Bromley".</li>
+</ul>
+<a href="#" class="back-top">&#8593; top</a>
+</section>
+<section id="parts">
+<h1>8. Voice Parts and Billing</h1>
+<p><strong>Utilities ▸ Voice Parts…</strong> (or <strong>Billing…</strong> in Dramatic files), or the button on a member's card or the Ensemble settings card.</p>
+<ul>
+  <li>Choir and Show Choir start with S1, S2, A1, A2, T1, T2, B1, B2 (B1 is Baritone). Dramatic files start with Principal (red), Supporting (blue) and Chorus (green).</li>
+  <li>Rename a part, pick its color, move it ▲, delete it ✕ (its members go to no part), or <strong>+ Add</strong> one. Missing preset parts can be added back with one click.</li>
+  <li>Each part shows how many members it has. The circle's letters are black or white, whichever reads better on the color.</li>
+  <li><strong>For one plot only:</strong> right-click a circle and choose another part (or billing). It shows with a dashed outline in that plot only; the member's usual part doesn't change.</li>
+</ul>
+<a href="#" class="back-top">&#8593; top</a>
+</section>
+<section id="choirplots">
+<h1>9. Choir: Performances and Stage Plots</h1>
+<p><strong>Stage Plots</strong> in the header. The list on the left holds <strong>Ensemble settings</strong>, then each performance with its stage plots. Each stage plot shows its layout and how many are placed (Risers · 19/19).</p>
+<h2>Ensemble settings</h2>
+<ul>
+  <li>The name (Save As renames it), the <strong>MiKast</strong> links (section 22), and the voice parts.</li>
+</ul>
+<h2>Performances</h2>
+<ul>
+  <li><strong>+ Performance</strong> (Ctrl+Shift+P). Its card has Name, Date, Notes, its stage plots in order, <strong>+ Stage Plot</strong>, <strong>Print…</strong>, <strong>Share…</strong>, <strong>Duplicate Performance</strong> (with all its stage plots) and ▲ ▼.</li>
+</ul>
+<h2>Stage Plots</h2>
+<ul>
+  <li><strong>+ Stage Plot</strong> (Ctrl+Shift+N) asks for the <strong>Song/Scene Name</strong> (it suggests the next number: Song 3 after Song 2) and how to start: <strong>As a copy of</strong> another stage plot in the performance, or <strong>Fresh</strong> (empty, nobody placed).</li>
+  <li>The card's header: where it is (Fall Concert · stage plot 2 of 5), the name, <strong>Risers</strong> or <strong>Seating chart</strong>, <strong>Print…</strong>, <strong>Duplicate</strong> (Ctrl+D) and <strong>Copy To…</strong> (into another performance).</li>
+  <li>Drag a stage plot up or down in the list to reorder it. ✕ on its row deletes it (it asks).</li>
+  <li>↑ / ↓ move through the list; ← / → fold or unfold a performance. The ◂ in the list's corner hides it for a wider drawing.</li>
+</ul>
+<h2>From a MiKhoral Program</h2>
+<p>A concert planned in <strong>MiKhoral</strong> (the choral library) can make the performance for you. MiStage reads the MiKhoral library and never changes it.</p>
+<ul>
+  <li><strong>Utilities ▸ Performance from MiKhoral…</strong>: choose the <em>.mikhoral</em> library, then a program, and what each stage plot <strong>starts as</strong> (empty risers, or a copy of a stage plot you choose). <strong>Make Performance</strong>.</li>
+  <li>The performance takes the program's name, first date and venue. Each <strong>song</strong> gets one stage plot, named for the song, in program order, with its group set to the choirs that sing it. Speeches, intermission and other items get none.</li>
+  <li><strong>Re-sync…</strong> on the performance card shows what changed in MiKhoral, then applies it:
+    <ul>
+      <li>A new song gets a copy of the stage plot of the song before it (or after it, if it comes first).</li>
+      <li>A renamed song renames its stage plot, unless you have renamed the plot yourself.</li>
+      <li>Choir changes are applied, and linked stage plots take the program's order.</li>
+      <li>A song taken out of the program is marked ⚑ and never deleted.</li>
+    </ul></li>
+  <li>Opening the file checks the program and says if it has changed.</li>
+  <li><strong>Unlink</strong> keeps the stage plots. Duplicate Performance and Copy To don't carry the link.</li>
+  <li>If the library has moved, MiStage says it can't be read: <strong>Find…</strong> it, or <strong>Unlink</strong>.</li>
+</ul>
+<div class="warn">&#9888; Programs live inside the <em>.mikhoral</em> file: save the library in MiKhoral before making or re-syncing a performance. A library saved by a newer MiKhoral can't be read: keep MiStage and MiKhoral at the same version.</div>
+<a href="#" class="back-top">&#8593; top</a>
+</section>
+<section id="risers">
+<h1>10. Risers</h1>
+<p>MiStage draws <strong>Wenger choral risers</strong> to their published sizes: 18″ steps, 8″ rise, units 4′5½″ wide at the front and 6′ at the back of a 3-step (6′6″ at the back of a 4-step), so units set end to end make Wenger's arc. Appendix B has the figures.</p>
+<h2>The Risers Window</h2>
+<p><strong>Risers: 7 × 4-step, arc · 1 floor row</strong> above the drawing opens it. Changes apply together on OK; if anyone would lose their step, it asks first and they go back to Not placed.</p>
+<ul>
+  <li><strong>Steps</strong>: 3-step or 4-step. <strong>Units</strong>: − / +. <strong>Shape</strong>: Arc or Straight.</li>
+  <li><strong>Floor row 1</strong> and <strong>Floor row 2</strong>: None, Standing or Chairs. They sit in front of the bottom step, 2′ deep, reaching 2′ past each end.</li>
+  <li>A new stage plot starts as 3-step, 5 units in an arc (Wenger's A5 layout).</li>
+</ul>
+<h2>Units</h2>
+<ul>
+  <li>Right-click a unit: <strong>Flip</strong> (reversed, wide at the front; Normal-Flipped-Normal makes a straight section), add a unit to its left or right, or remove it. Unit numbers show above the drawing (F = flipped).</li>
+</ul>
+<h2>Placing Singers</h2>
+<ul>
+  <li><strong>Not placed</strong> on the right lists everyone not on this plot, with circles to scale. Drag one onto a step: it snaps to the step and slides along it. Drag it back to the list to take it off.</li>
+  <li>Drag a placed circle along its step or to another step. Dropped away from any step, it stays where it was.</li>
+  <li>Keys with a circle selected: ← → slide it 3″ (Shift: 1′); ↑ ↓ move it to the step behind or in front, including the floor rows; Delete takes it off; Esc deselects.</li>
+  <li>Right-click a circle: its part for this plot only, Swap with…, or Back to Not placed.</li>
+  <li>Selecting several, and the Arrange tools, are in section 17.</li>
+</ul>
+<h2>Pianos, Director, Musicians and Labels</h2>
+<ul>
+  <li><strong>+ Add…</strong>: a <strong>Grand piano (6′6″)</strong>, an <strong>Upright piano</strong>, the <strong>Director</strong>, a <strong>Percussion</strong>, <strong>Strings</strong>, <strong>Brass</strong>, <strong>Woodwinds</strong> or <strong>Other musician</strong> chair, or a <strong>Text label</strong>.</li>
+  <li>Drag to move (3″ steps; Shift for free movement); arrows nudge 3″. Pianos and musicians' chairs turn with the curved handle above them (1° steps, Shift 15°); R turns 90°, Shift+R 15°. The director and labels turn from their right-click menu.</li>
+  <li>Double-click (or right-click ▸ Name…) a musician's chair to name it (Violin, Trumpet 1, Drums). Labels: Edit text….</li>
+  <li>Delete removes the selected one.</li>
+</ul>
+<h2>Use for All</h2>
+<p><strong>Use for All in &lt;performance&gt;</strong> copies this plot's risers, floor rows, pianos, director, chairs and labels to the performance's other riser plots. Who stands where isn't copied.</p>
+<a href="#" class="back-top">&#8593; top</a>
+</section>
+<section id="seating">
+<h1>11. Seating Charts</h1>
+<p>A seating chart is a stage plot set to <strong>Seating chart</strong>: chairs for the choir room, for taking roll. A new chart is 4 rows of 10 with a centre aisle. Chairs are 24″ apart and rows 3′ apart.</p>
+<h2>The Seating Window</h2>
+<p><strong>Seating: 4 rows, 40 chairs, straight, centre aisle</strong> above the drawing opens it.</p>
+<ul>
+  <li><strong>Rows</strong>: Straight, or a Gentle, Medium or Deep curve (the front row spans 60°, 90° or 120°).</li>
+  <li><strong>Aisles</strong>: No aisles or Centre aisle. Aisles can go anywhere with a right-click (below).</li>
+  <li><strong>Chairs in each row</strong>: − / + or type the number for each row; <strong>Set All</strong>; <strong>− Back row</strong> / <strong>+ Row at the back</strong>. Row 1 is the front. Fewer chairs come off the right end (Director View); it asks if anyone sits there.</li>
+</ul>
+<h2>On the Drawing</h2>
+<ul>
+  <li>Drag members onto chairs, one per chair. A drop onto someone lands on the nearest empty chair; dragging from a chair onto someone swaps the two.</li>
+  <li>← → move to the next chair, ↑ ↓ to the row behind or in front (a taken chair swaps). Delete or dragging back to the list takes a member off.</li>
+  <li>Right-click a chair (or whoever sits on it): add a chair to its left or right, remove it; add or remove an aisle beside it; add a row in front or behind, remove the row.</li>
+  <li><strong>Names under chairs</strong>: first name and last initial under every chair. Point at a chair for "Row 2, seat 5".</li>
+  <li>The same + Add…, Arrange (Flip, Mirror, Swap, Height Order, Auto-Arrange) and Use for All as risers. FRONT replaces AUDIENCE.</li>
+</ul>
+<p>Show Choir files have seating charts too, under <strong>Seating Charts</strong> at the foot of the song list (+ to add one).</p>
+<a href="#" class="back-top">&#8593; top</a>
+</section>
+<section id="showchoir">
+<h1>12. Show Choir: Songs and Positions</h1>
+<p><strong>Blocking</strong> in the header. A Show Choir file is <strong>Song › Position</strong>. A position is where everyone is at one point in the song.</p>
+<ul>
+  <li><strong>+ Song</strong> (Ctrl+Shift+P) adds a song with its first position. <strong>+ Position</strong> (Ctrl+Shift+N) adds one after the selected position, a copy of where everyone is.</li>
+  <li>The position's header: where it is (City Lights · position 2 of 4), its name, a <strong>Measure #</strong> box (17, or 17–24), <strong>+ Position</strong>, <strong>Duplicate</strong> and <strong>Copy To…</strong> (into another song). The list shows "m. 17–24 · 32 on stage".</li>
+  <li>A song's card: name, notes, its positions, + Position, <strong>Duplicate Song</strong>, ▲ ▼.</li>
+  <li><strong>Ensemble settings</strong>: name, MiKast, voice parts and <strong>Platforms…</strong> (section 16).</li>
+  <li>Drag positions and songs up or down to reorder them; ✕ on a row deletes it (it asks). ↑ / ↓ move through the list, ← / → fold a song.</li>
+  <li><strong>Seating Charts</strong> (for the choir room) sit at the foot of the list: the same charts as Choir (section 11).</li>
+</ul>
+<p>The floor itself (stage, wings, number line, placing) is in section 14; the platforms in section 16.</p>
+<a href="#" class="back-top">&#8593; top</a>
+</section>
+<section id="dramatic">
+<h1>13. Dramatic: Acts, Scenes and Beats</h1>
+<p><strong>Blocking</strong> in the header. A Dramatic file is <strong>Act › Scene › Beat</strong>. A beat is where everyone is at one moment of the scene.</p>
+<ul>
+  <li><strong>+ Act</strong> (Ctrl+Shift+P) adds Act n with Scene 1 and Beat 1. <strong>+ Scene</strong> (Ctrl+Shift+M) goes after the selected scene, with its Beat 1 and a copy of the previous scene's set pieces. <strong>+ Beat</strong> (Ctrl+Shift+N) goes after the selected beat, a copy of where everyone is.</li>
+  <li>Each card has Name, Notes and what's inside, <strong>Duplicate</strong> (Ctrl+D), <strong>Copy To…</strong> (a scene into another act, a beat into another scene) and ▲ ▼. Drag rows to reorder; ✕ deletes (it asks and says what goes with it).</li>
+  <li>The list shows how many are on stage in each beat. ← / → fold acts and scenes.</li>
+  <li><strong>Production settings</strong>: name, MiKast, and the billings.</li>
+</ul>
+<h2>Roles in This Scene</h2>
+<p>A member's role can change for one scene (Policeman in Act 2, Scene 3):</p>
+<ul>
+  <li>On the <strong>scene's card</strong>, <strong>Roles in this scene</strong> lists everyone with a box: type the role for this scene; empty means their usual role. Tab moves to the next box.</li>
+  <li>Or right-click a circle in a beat: <strong>Role in this scene…</strong>, and <strong>Back to "usual role"</strong>.</li>
+  <li>Every beat of the scene, its prints, video and share use the scene's roles. Labels are worked out again, so others can change too (Beverley with Beulah: Bev and Beu).</li>
+</ul>
+<a href="#" class="back-top">&#8593; top</a>
+</section>
+<section id="floor">
+<h1>14. The Open Floor</h1>
+<p>Show Choir positions and Dramatic beats use the open floor: a stage with a wing on each side. <strong>Everyone active is on stage or in a wing in every position or beat.</strong> New members land in the Stage Right wing.</p>
+<h2>The Tools Row</h2>
+<ul>
+  <li><strong>Stage: 40′ × 24′</strong> opens the Stage window: <strong>Width</strong>, <strong>Depth</strong> (downstage edge to the back) and <strong>Each wing</strong>, in feet, for the whole file. Dramatic starts at 40′ × 24′ with 10′ wings; Show Choir at 40′ × 30′, and can't be smaller than its platform set.</li>
+  <li><strong>Number Line…</strong> (below), <strong>Platforms</strong> (Show Choir, section 16), <strong>+ Set Piece…</strong> and <strong>Use This Set In…</strong> (section 15), <strong>Arrange ▾</strong> (section 17).</li>
+  <li>Check boxes: <strong>Center line</strong> (a dashed line up from 0), <strong>Guides</strong> (faint lines up the stage from each mark), <strong>Snap to numbers</strong>, <strong>Snap to grid</strong>, and <strong>Names</strong> (first and last name under every circle).</li>
+</ul>
+<h2>Placing</h2>
+<ul>
+  <li>Drag a circle anywhere on the stage, or into a wing to put that person off stage (drawn lighter). Where they stand in the wing (its upstage or downstage end) is kept, to show which entrance they use.</li>
+  <li><strong>Snap to numbers</strong>: across the stage a dragged circle goes to the nearest number-line mark; up and down stays free. <strong>Snap to grid</strong>: both ways on the grid.</li>
+  <li>Arrows nudge the selected circle 3″ (Shift: 1′). Right-click a circle: its part or billing for this position or beat, <strong>To the Stage Left wing</strong>, <strong>To the Stage Right wing</strong>, Swap with…, and in Dramatic files the role for this scene.</li>
+  <li>Drag on empty floor to draw a selection box; move the drawing with the middle mouse button or Space-drag.</li>
+  <li>The list beside the drawing has everyone in part order with where they stand ("SR 4", "SL wing"). Drag a name onto the stage to place them; the names of people on stage are dimmed.</li>
+  <li>Point at a circle: "Ann Lee · SL 4, 6′ upstage", and on a platform which one.</li>
+</ul>
+<h2>The Number Line</h2>
+<p>The marks along the downstage edge that performers find their places by. <strong>0 is center stage.</strong> Stage left is the performers' left: on the right of the drawing in Director View. The Number Line window has a live preview.</p>
+<ul>
+  <li><strong>Marks every</strong> 2′ or 4′. <strong>Center</strong>: 0, or anything you type (C, CS).</li>
+  <li><strong>Stage right</strong> and <strong>Stage left</strong> each have their own labels: <strong>Feet from center</strong> (2, 4, 6…, or 4, 8, 12… at 4′), <strong>Numbers</strong>, <strong>Even numbers</strong>, <strong>Odd numbers</strong> or <strong>Letters</strong> (each with Start at), or <strong>Custom</strong> (labels typed in order out from center, separated by commas).</li>
+  <li><strong>Also along the upstage edge</strong>, <strong>Guides up the stage</strong>, <strong>Snap to numbers</strong>.</li>
+  <li>Dramatic: the marks run to the edges of the stage. Show Choir: across the platform set and out to any add-on beside it, each side on its own.</li>
+  <li>The number line is in every print, share PDF and video.</li>
+</ul>
+<h2>Transition</h2>
+<p><strong>Transition</strong> at the foot of the list: None, or ¼ to 3 s. When you click from one position or beat to another, everyone moves in a straight line to their new place over that time. Play has its own Move time (section 18).</p>
+<a href="#" class="back-top">&#8593; top</a>
+</section>
+<section id="setpieces">
+<h1>15. Set Pieces</h1>
+<p>Placeholder shapes for scenery, drawn in gray under the circles. They belong to the <strong>scene</strong> (the <strong>song</strong> in Show Choir): every beat of the scene shows the same pieces, and changing one in any beat changes it for all.</p>
+<table class="ref-table"><thead><tr><th>Shape</th><th>Starts as</th><th>For</th></tr></thead><tbody>
+<tr><td>Rectangle</td><td>6′ × 3′</td><td>Tables, beds, sofas, platforms</td></tr>
+<tr><td>Round</td><td>4′ across</td><td>Round tables, columns, wells</td></tr>
+<tr><td>Wall / flat</td><td>8′ × 4″</td><td>Walls, doors, flats</td></tr>
+<tr><td>Stairs</td><td>4′ × 3′, with treads and an arrow up</td><td>Stair units</td></tr>
+<tr><td>Arc</td><td>8′ wide</td><td>Curved walls and benches</td></tr>
+<tr><td>Text label</td><td>Text</td><td>"Door", "Window", notes on the floor</td></tr>
+</tbody></table>
+<ul>
+  <li><strong>+ Set Piece…</strong> adds one. Its <strong>Name</strong> and size (Width / Depth; Across for Round; Length / Thick for a wall) show at the bottom left of the drawing while it's selected. Double-click or right-click ▸ Name… to name it.</li>
+  <li>Drag to move; turn with the handle above it (1°, Shift 15°), or R / Shift+R. Names tilt with the piece up to 60°, then lie flat.</li>
+  <li><strong>Lock in Place</strong> (right-click): a small padlock shows (on screen only), and the piece can't be dragged, turned, resized or deleted until you Unlock it.</li>
+  <li><strong>Copy</strong> (Ctrl+C) and <strong>Paste</strong> (Ctrl+V), or right-click empty floor ▸ Paste here. A copy pastes into any scene, song, beat or position in the same session.</li>
+  <li><strong>Use This Set In…</strong> puts this scene's pieces into other scenes: All, This act, After this one, or the ones ticked. <strong>Replace their set</strong>, or <strong>Add these pieces</strong> to it. Undo doesn't reach the other scenes.</li>
+  <li>A new scene starts with a copy of the previous scene's pieces. In Play and Video, a new scene's set shows from the start of the move into it.</li>
+</ul>
+<a href="#" class="back-top">&#8593; top</a>
+</section>
+<section id="platforms">
+<h1>16. Show Choir Platforms</h1>
+<p>Show Choir files stand on a platform set, the same for every position of every song. <strong>Platforms…</strong> on the Ensemble settings card, or <strong>Platforms: 4 × 4 · 2 add-ons · 1 stair unit</strong> in a position's tools, opens the Platforms window. It is the only place the set changes.</p>
+<h2>The Base Set</h2>
+<ul>
+  <li><strong>Rows</strong> and <strong>Across</strong> of 4′×8′ platforms, the 8′ side to the audience: 4 × 4 is 32′ wide × 16′ deep, centered on 0. Up to 6 rows and 8 across.</li>
+  <li><strong>Front edge</strong>: feet upstage of the downstage edge (10′ to start).</li>
+  <li><strong>Heights, back to front</strong>: each row 8″ to 48″ (8″, 16″, 24″, 32″ to start, Row 1 at the front).</li>
+  <li>Row 1 is the front row; platform 1 is at stage right. Point at a platform for "Row 3, platform 2 · 24″".</li>
+</ul>
+<h2>Add-ons and Stairs</h2>
+<ul>
+  <li><strong>+ 2′×4′</strong>, <strong>+ 4′×4′</strong>, <strong>+ 4′×8′</strong>, each with its own height. Drag one <strong>beside the set</strong> (it snaps to the set's edges and a 1′ grid) or <strong>onto a row</strong> to stack it there: its label then reads the total (16″ + 8″ = 24″).</li>
+  <li>Click an add-on to change its height, <strong>Turn 90°</strong> (R) or delete it (Delete). Arrows move it 1′ (Shift 4′). Overlapping add-ons show red.</li>
+  <li><strong>Stairs SR</strong> / <strong>Stairs SL</strong> for any row 24″ or higher: 8″ risers and 9″ treads, the platform as the top step, 4′ wide.</li>
+  <li>Ctrl+Z / Ctrl+Y undo inside the window; Enter is OK, Esc Cancel. OK is one undoable change in the position showing.</li>
+  <li>If the set reaches past the stage, the window says so and OK makes the stage bigger.</li>
+  <li>Add-ons beside the set extend the number line on their side; stacked ones and stairs don't.</li>
+</ul>
+<a href="#" class="back-top">&#8593; top</a>
+</section>
+<section id="arrange">
+<h1>17. Formation Tools</h1>
+<p>Tools for setting several people at once, in <strong>Arrange ▾</strong> above every drawing and on the right-click menu of a selection. Each is one Undo. Inactive members are never moved.</p>
+<h2>Selecting Several</h2>
+<ul>
+  <li><strong>Ctrl-click</strong> (or Shift-click) circles to add or take them out.</li>
+  <li><strong>A box</strong>: drag over empty floor (Show Choir, Dramatic), or <strong>Shift + drag</strong> on risers and seating charts. Ctrl + box adds to what's selected.</li>
+  <li><strong>Ctrl+A</strong>: everyone placed (on the floor, everyone on stage). <strong>Esc</strong> or a click on empty space clears it.</li>
+  <li><strong>Drag</strong> any one of the selected circles to move them all, keeping their spacing (one Undo). The circle you drag snaps as usual.
+    <ul>
+      <li><strong>Floor</strong>: everyone moves the same distance; anyone pushed off the drawing stops at the edge of the stage and wings.</li>
+      <li><strong>Risers</strong>: everyone moves the same steps up or down and the same distance along the step. If anyone would end up off the risers, nobody moves and a message says who.</li>
+      <li><strong>Seating charts</strong>: everyone moves the same rows and chairs. Someone not selected on a chair the group needs moves to one of the chairs the group left. If a chair isn't there, nobody moves.</li>
+      <li>Dropped on the Not placed list (risers, seating charts), they all go there.</li>
+    </ul></li>
+  <li>Delete with several selected on risers or seating charts sends them all to Not placed.</li>
+</ul>
+<h2>The Tools</h2>
+<table class="ref-table"><thead><tr><th>Tool</th><th>Risers</th><th>Seating</th><th>Show Choir floor</th><th>Dramatic floor</th></tr></thead><tbody>
+<tr><td>Stagger…</td><td>✓</td><td></td><td>✓</td><td>✓</td></tr>
+<tr><td>Space Along the Step… / Align &amp; Space…</td><td>✓</td><td></td><td>✓</td><td>✓</td></tr>
+<tr><td>Flip Across Center</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td></tr>
+<tr><td>Mirror Partner</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td></tr>
+<tr><td>Swap Members…</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td></tr>
+<tr><td>Height Order</td><td>✓</td><td>✓</td><td>✓</td><td></td></tr>
+<tr><td>Auto-Arrange by Part…</td><td>✓</td><td>✓</td><td>✓</td><td></td></tr>
+</tbody></table>
+<ul>
+  <li><strong>Stagger</strong> puts each row in the gaps of the row in front ("in windows"). Choose which row stays put (front or back) and the <strong>Spread</strong> (below). On the floor, rows are found by depth (within 1′); anyone in a wing is left out.</li>
+  <li><strong>Space Along the Step</strong> (risers): <strong>Even</strong> (the ends stay), <strong>Fixed</strong> (centre to centre, feet and inches), <strong>Shoulder to shoulder</strong> (by Icon size, with a small gap) or <strong>Spread across</strong>; and <strong>Center on the Risers</strong>.</li>
+  <li><strong>Align &amp; Space</strong> (floor): Even, Fixed or Shoulder to shoulder, across or up and downstage; align to the Stage Right edge, Center, Stage Left edge, Upstage or Downstage edge; <strong>Center on Stage</strong>. With Snap to numbers on, everyone ends on a number.</li>
+  <li><strong>Flip Across Center</strong>: the mirror image across center (on a seating chart, the same row counted from the other end).</li>
+  <li><strong>Mirror Partner</strong>: with two selected, move one opposite the other (the menu names who moves).</li>
+  <li><strong>Swap Members</strong>: select two and Swap, or right-click one ▸ <strong>Swap with…</strong> and click the other (Esc cancels). Places only: parts and roles stay with the person. Swap in this plot only, this one and the ones after it, or every plot in the performance (Show Choir: the rest of the song or the whole show; Dramatic also the rest of the act). It says how many plots before it swaps.</li>
+  <li><strong>Height Order</strong>: within each part, shortest to the front rows, tallest to the back, keeping their order along a row. It uses the height on the card, else MiKast's, else the Icon size. Running it twice changes nothing.</li>
+</ul>
+<h2>Auto-Arrange by Part</h2>
+<p>Fills the risers, seating chart or platforms by part letter: S1 and S2 make the S block, and so on, seen from the front.</p>
+<ul>
+  <li><strong>Who</strong>: Not placed only (on the floor, those in the wings), or Everyone.</li>
+  <li><strong>Layout</strong>: <strong>SATB</strong>, <strong>STBA</strong>, <strong>SBTA</strong> left to right; <strong>S &amp; A front, T &amp; B back</strong>; or <strong>Mixed quartets</strong> (each row starts two parts further on, so no part stands straight behind itself). <strong>Reverse</strong> gives the mirror image. Parts that don't start with S, A, T or B go at the end, and the window says so.</li>
+  <li><strong>Spread</strong>, <strong>Fill</strong> front to back or back to front, then <strong>Height Order</strong> (on) and <strong>Stagger</strong> (off).</li>
+  <li>The window counts S, A, T and B. The last settings are kept with the file.</li>
+</ul>
+<h2>Spread</h2>
+<ul>
+  <li><strong>Shoulder to shoulder</strong>: packed together in the middle.</li>
+  <li><strong>As wide as now</strong> (Stagger): each row evenly between its two end people.</li>
+  <li><strong>Whole riser set</strong> (Show Choir: whole platform set): each row evenly across its full length. Auto-Arrange gives each step a share in proportion to its length, so the longer back rows take more.</li>
+  <li><strong>Units __ to __</strong> (Show Choir: platform columns): the same, across those units only, numbered from the left in Director View.</li>
+  <li>A row too short for its people falls back to shoulder to shoulder.</li>
+</ul>
+<a href="#" class="back-top">&#8593; top</a>
+</section>
+<section id="play">
+<h1>18. Play</h1>
+<p>The play bar sits at the bottom right of every position and beat.</p>
+<ul>
+  <li><strong>▶ / ❚❚</strong> plays from the position or beat showing: everyone moves in a straight line to their next place, all at the same time, easing in and out, wings included. It holds, moves on, and stops on the last one. Pressed on the last one, it starts again.</li>
+  <li><strong>⏮ / ⏭</strong> step back or on one, with a move. The <strong>slider</strong> jumps straight there; drag it to scrub back and forth.</li>
+  <li><strong>Range</strong>: Scene, Act or Whole show (Show Choir: Song or Whole show). Crossing into a new scene shows its set pieces at the start of the move.</li>
+  <li><strong>Hold</strong> (1–20 s, starting at 6 s) and <strong>Move</strong> (½–5 s, starting at 2 s), kept with the file and shared with Video.</li>
+  <li>Tap <strong>Space</strong> to play or pause. A click on the drawing or the list, any key, or going to another card stops it on the beat it reached, ready to edit.</li>
+</ul>
+<a href="#" class="back-top">&#8593; top</a>
+</section>
+<section id="video">
+<h1>19. Video</h1>
+<p><strong>Video…</strong> on the play bar, or <strong>Utilities ▸ Video…</strong> (Show Choir and Dramatic).</p>
+<ul>
+  <li><strong>What</strong>: this scene, this act or the whole show (Show Choir: this song or the whole show), with how many beats each has.</li>
+  <li><strong>View</strong>: Director View, Performers' View, or Both (two files).</li>
+  <li><strong>Timing</strong>: Hold and Move, the same as the play bar's.</li>
+  <li><strong>Size</strong>: 1920 × 1080 or 1280 × 720, 30 frames a second.</li>
+  <li><strong>Title card</strong> (2 s, the name, the production and the view, fading into the first beat) and <strong>beat or position names in the corner</strong> (Show Choir adds the measure numbers).</li>
+  <li>The window says what this computer can make. <strong>MP4</strong> (H.264) plays on Windows, Mac, iPhone and Android; a computer that can't make it makes <strong>WebM</strong> instead.</li>
+  <li>The video starts on the first beat, holds it, then moves and holds through to the last. It is drawn frame by frame, so it is smooth on any computer; a progress bar shows the frames, with Cancel.</li>
+  <li>It goes into the file's <em>videos</em> folder, named for what it shows and its view (<em>Act 1 - Scene 1 - Director View.mp4</em>), then offers Open or Show in Folder. The file has to be saved first.</li>
+  <li>Everything on screen is in the video except the grid.</li>
+</ul>
+<a href="#" class="back-top">&#8593; top</a>
+</section>
+<section id="print">
+<h1>20. Printing and PDF</h1>
+<p><strong>Utilities ▸ Print &amp; PDF…</strong> (Ctrl+P), or <strong>Print…</strong> on a stage plot, a performance, a position or a beat. The choices are on the left and a live preview of the pages on the right. <strong>Print…</strong> sends it to a printer; <strong>Save PDF</strong> saves it in the file's <em>reports</em> folder, then offers Open or Show in Folder. Inactive members are left off.</p>
+<h2>Choir</h2>
+<ul>
+  <li><strong>What</strong>: this stage plot, chosen stage plots, or every stage plot in the performance.</li>
+  <li><strong>View</strong>: Director View, Performers' View, or Both (a page of each).</li>
+  <li><strong>Seating charts</strong>: Initials, or Full names under every chair, for roll. Riser charts print initials.</li>
+  <li><strong>Extras</strong>: the <strong>Part legend</strong> (with counts), and the <strong>Full Name &amp; Label Listing</strong> (everyone A–Z with their label, on its own page at the end).</li>
+  <li><strong>Paper</strong>: US Letter, Landscape or Portrait.</li>
+</ul>
+<h2>Show Choir and Dramatic</h2>
+<ul>
+  <li><strong>What</strong>: this beat, chosen beats, this scene, this act or the whole show (Show Choir: this position, chosen positions, this song or the whole show).</li>
+  <li><strong>View</strong>: Director, Performers', or Both.</li>
+  <li><strong>Circles</strong>: Labels only, or Full names under every circle.</li>
+  <li><strong>Extras</strong>: the Billing or Part legend (with "In the wings"); the <strong>Full Name &amp; Label Listing</strong>; <strong>Where everyone stands</strong> for each beat, at the end ("Bonnie: Petrina Bromley · SR 12, 4′ upstage", "on Row 2, platform 3 (16″)", "Stage Right wing").</li>
+  <li><strong>Paper</strong>: landscape, one a page; or portrait, one or two a page.</li>
+  <li>Each drawing is the screen's without the grid: stage, wings, number line, platforms, set pieces, the scene's roles, and the beat's notes. The stage sits in the same place page to page.</li>
+</ul>
+<p>PDFs are named for what's printed: <em>Fall Concert - Song 3.pdf</em>, <em>Act 1 - Scene 1.pdf</em>.</p>
+<p>The attendance roll book is its own printout: <strong>Utilities ▸ Attendance Grid…</strong> (see <a href="#mikast">22. MiKast Link</a>).</p>
+<a href="#" class="back-top">&#8593; top</a>
+</section>
+<section id="share">
+<h1>21. Sharing to Performers' Phones</h1>
+<p>A Performers' View PDF for performers' phones, through your own Google Drive, with a QR code to print. <strong>Utilities ▸ Share Performance…</strong>, or <strong>Share…</strong> on a performance.</p>
+<ul>
+  <li><strong>What to share</strong> (Show Choir, Dramatic): the whole show, this act or this scene (Show Choir: the whole show or this song). Each choice has its own PDF, Drive link and QR code. Choir shares the whole performance.</li>
+  <li><strong>1. Save the Share PDF</strong>: every plot in Performers' View with names under the circles, then who is where (Choir: by row; blocking: where everyone stands). It goes into the file's <em>share</em> folder. The window says when the plots have changed since it was saved.</li>
+  <li><strong>2. Put it on Google Drive</strong>: upload the PDF, then Share ▸ General access (your school, or Anyone with the link) ▸ Copy link, and paste it in. Only https links are taken; the link is kept with the file.</li>
+  <li><strong>3. QR code</strong>: shown on screen. <strong>Print Poster…</strong> prints a page with the name, "Where do I stand?" and a 5″ QR code; <strong>Save QR Image</strong> saves it as a picture.</li>
+  <li><strong>4. After changes</strong>: save the PDF again, then in Drive right-click the old file ▸ File information ▸ Manage versions ▸ Upload new version. The link and the printed QR code keep working.</li>
+  <li>Inactive members are left off.</li>
+</ul>
+<a href="#" class="back-top">&#8593; top</a>
+</section>
+<section id="mikast">
+<h1>22. M<span class="li">i</span>KAST Link</h1>
+<p>Members can come from one or more MiKast groups and be kept up to date. MiStage only <strong>reads</strong> MiKast: nothing is written back. It reads names, Section (the voice part), Role / track and Billing (Dramatic), active or not, and Height; never contact details, sign-in numbers or other measurements.</p>
+<ul>
+  <li><strong>+ Link to MiKast…</strong> on the Ensemble or Production settings card: choose the <em>.mikast</em> file, then a group (Concert Choir, Cast), then check the preview and Apply. More than one group can be linked; someone in two groups is one member.</li>
+  <li>Members already typed in are matched by first and last name when the name is unique on both sides.</li>
+  <li><strong>Re-sync</strong> shows a preview before anything changes: Added, Matched, Name changes, part or billing changes, Role changes, Height changes, Flagged, Back in MiKast, new parts. MiStage also checks each linked file when you open the file, and shows the preview if MiKast has changed.</li>
+  <li>A part, role, billing or height set by hand here is never changed by a re-sync. The card says "Typed here (MiKast says …)" with <strong>Use MiKast's</strong>.</li>
+  <li>MiKast members' names can't be edited here: change them in MiKast, then Re-sync.</li>
+  <li><strong>Flags</strong>: inactive in MiKast, no longer in a linked group, or deleted from MiKast. They are kept, and kept where they're placed, marked ⚠; their card offers <strong>Keep as Typed-in</strong> or <strong>Delete Member</strong>.</li>
+  <li>New members from MiKast land in Not placed (Choir) or the Stage Right wing (blocking). With no billing in MiKast, a Dramatic member comes in as Chorus.</li>
+  <li>Deleting a MiKast member here leaves them out of re-syncs; <strong>Bring Back</strong> on the settings card undoes that.</li>
+  <li><strong>Find File…</strong>: the MiKast file moved or its folder was renamed. <strong>Unlink</strong>: keep its members as typed in (with their places), or remove them.</li>
+</ul>
+<h2>Attendance</h2>
+<p>When students sign in with MiKast (the QR code on their phones, or the kiosk), MiStage can show it on a riser stage plot, a seating chart, or a Show Choir position or Dramatic beat. Click <strong>Attendance</strong> in the top row, beside Risers | Seating Chart (beside the beat's or position's name in blocking):</p>
+<table class="ref-table"><thead><tr><th>Circle</th><th>Means</th></tr></thead><tbody>
+<tr><td>Gray</td><td>Signed in (also someone who signed in without being called)</td></tr>
+<tr><td>Gray with an amber <strong>L</strong></td><td>Late</td></tr>
+<tr><td>Their part color</td><td>Not in yet, or Absent: the ones to look for</td></tr>
+<tr><td>Their color with a dashed ring and an <strong>E</strong></td><td>Excused</td></tr>
+<tr><td>A faint outline</td><td>Not called for this call</td></tr>
+<tr><td>Their color with a dotted ring</td><td>Typed in here, not from MiKast: there is no sign-in to show</td></tr>
+</tbody></table>
+<ul>
+  <li>A box on the drawing (bottom left; top left on the stage, clear of the play bar) shows the day, the call and the counts (<em>18 in · 2 late · 3 missing · 1 excused</em>). It opens on today's call that is on now (from an hour before it starts until it ends), else the next one today, else the last one today, and moves on by itself as the day goes. Pick another call, a date, or <strong>Days…</strong> (the days with calls) to look back.</li>
+  <li>New sign-ins show within a couple of seconds. Hover a circle for the time (<em>Late 7:04 PM</em>).</li>
+  <li>Someone called and missing who isn't on this chart has a red dot in Not placed. On the stage, the members list on the right marks everyone called and missing with a red bar, whether they are on stage or in a wing.</li>
+  <li>It stays on as you go from stage plot to stage plot, or beat to beat (and while Play runs), in Director or Performers' View. It changes nothing in the file, and never shows in Print &amp; PDF, Share or Video. Opening another file turns it off.</li>
+  <li><strong>MiKast must be open and sharing</strong> for phones and the kiosk to sign in: the poster's QR code goes to MiKast. MiStage only reads what MiKast writes, on the same computer (or a folder both can reach).</li>
+  <li>The calls come from the MiKast file as it was last <strong>saved</strong>: a new call shows here after it is saved in MiKast. The sign-ins themselves show at once.</li>
+</ul>
+<h2>Attendance Grid</h2>
+<p><strong>Utilities ▸ Attendance Grid…</strong> (in a file linked to MiKast) prints a roll book, the same as MiKast's: names down the left, one column per call across the top, always landscape.</p>
+<ul>
+  <li><strong>✓</strong> present, <strong>T</strong> tardy (late), <strong>X</strong> excused, <strong>blank</strong> absent, <strong>shaded</strong> not called for that call. Totals for each person at the right, and how many were there under each call.</li>
+  <li><strong>Who</strong>: everyone, or one voice part. <strong>Order</strong>: by last name, or by voice part. <strong>Paper</strong>: Letter (about 22 calls across a page) or Legal (about 30); more calls continue on further pages, with the names again.</li>
+  <li><strong>Dates</strong>: One day, Last 2 weeks, This month, Everything to date, or From… to…. The ranges that end today leave out today's calls that aren't over yet; One day and From… to… keep them, marked <em>to come</em>, so their empty boxes aren't read as absences.</li>
+  <li>Members typed in here (not from MiKast) aren't on it; a note says how many.</li>
+  <li><strong>Save PDF</strong> puts it in the file's <em>reports</em> folder (<em>Attendance To date.pdf</em>).</li>
+</ul>
+<a href="#" class="back-top">&#8593; top</a>
+</section>
+<section id="import">
+<h1>23. Importing and Exporting Members</h1>
+<p><strong>Utilities ▸ Import Members…</strong>: <strong>Choose CSV File…</strong>, or copy the cells in Excel or Google Sheets and paste them in.</p>
+<ul>
+  <li>Columns are matched by their headings: First name, Last name (or Full name, split for you), Voice part (Billing in Dramatic files), Role / track (Dramatic) and Notes. Change any match with its menu.</li>
+  <li>Voice parts are read the usual ways: Soprano 1 is S1, Tenor II is T2, Baritone is B1, Soprano alone is S1. Anything else becomes a new part, marked in the preview.</li>
+  <li>Billing reads Principal (or Lead), Supporting (or Featured) and Chorus (or Ensemble); none comes in as Chorus.</li>
+  <li>Names already in the file are skipped. The same name twice in the list is kept and flagged.</li>
+</ul>
+<p><strong>Utilities ▸ Export Members CSV</strong> saves everyone to <em>reports/Members.csv</em>, which opens in Excel, Numbers or Google Sheets.</p>
+<a href="#" class="back-top">&#8593; top</a>
+</section>
+<section id="trouble">
+<h1>24. Troubleshooting</h1>
+<table class="ref-table"><thead><tr><th>What you see</th><th>What to do</th></tr></thead><tbody>
+<tr><td>Attendance: no circles turn gray</td><td>Check the call in the box is today's. Phones sign in through MiKast: it must be open and sharing, and the phones on the same Wi-Fi. A call added in MiKast shows here once MiKast saves.</td></tr>
+<tr><td>Attendance: "save once in MiKast"</td><td>The MiKast file is from before calls were shared with other apps. Open it in MiKast and save.</td></tr>
+<tr><td>MiKast: … (file not found)</td><td>The MiKast file moved, or its folder was renamed. Ensemble (or Production) settings ▸ <strong>Find File…</strong> on each link, then <strong>Re-sync</strong>.</td></tr>
+<tr><td>Someone is missing from the drawing</td><td>They may be inactive (Members ▸ Show inactive), or in Not placed (Choir). In blocking, look in the wings.</td></tr>
+<tr><td>A circle shows ⚠</td><td>Two members can't be told apart in three letters, or MiKast flagged them. Type a Circle label, or see their card.</td></tr>
+<tr><td>Circles overlap</td><td>Arrange ▾ ▸ Space Along the Step or Align &amp; Space, or Stagger.</td></tr>
+<tr><td>The stage won't go smaller</td><td>Show Choir stages can't be smaller than the platform set; the Stage window says how small it can go.</td></tr>
+<tr><td>A set piece won't move</td><td>It is locked (padlock). Right-click ▸ Unlock.</td></tr>
+<tr><td>A video comes out as WebM</td><td>This computer can't make MP4. WebM plays in Chrome, Edge, Firefox, VLC and Windows Media Player, not in QuickTime or on iPhones.</td></tr>
+<tr><td>The QR code opens an old chart</td><td>Save the Share PDF again and use Drive's Upload new version (step 4), so the same link shows the new one.</td></tr>
+<tr><td>"… is open in another program. Close it and try again."</td><td>The PDF or CSV is open in a viewer or in Excel. Close it and save again.</td></tr>
+<tr><td>Where are my PDFs and videos?</td><td>In the file's <em>reports</em>, <em>share</em> and <em>videos</em> folders. After saving, Show in Folder opens them.</td></tr>
+</tbody></table>
+<a href="#" class="back-top">&#8593; top</a>
+</section>
+<section id="keys">
+<h1>Appendix A: Keys</h1>
+<table class="ref-table"><thead><tr><th>Key</th><th>Action</th></tr></thead><tbody>
+<tr><td>Ctrl+N / Ctrl+O</td><td>New (the start screen) / Open</td></tr>
+<tr><td>Ctrl+S / Ctrl+Shift+S</td><td>Save / Save As</td></tr>
+<tr><td>Ctrl+Shift+N</td><td>+ Member (Members); + Stage Plot, + Position or + Beat</td></tr>
+<tr><td>Ctrl+Shift+P</td><td>+ Performance, + Song or + Act</td></tr>
+<tr><td>Ctrl+Shift+M</td><td>+ Scene (Dramatic); + Position (Show Choir)</td></tr>
+<tr><td>Ctrl+D</td><td>Duplicate the selected item</td></tr>
+<tr><td>Ctrl+F</td><td>Search members</td></tr>
+<tr><td>Ctrl+P</td><td>Print &amp; PDF</td></tr>
+<tr><td>F1</td><td>This manual</td></tr>
+<tr><td>↑ / ↓, ← / →</td><td>Move through the list; fold or unfold</td></tr>
+<tr><td>Ctrl+Z / Ctrl+Y</td><td>Undo / Redo in the drawing (and the Platforms window)</td></tr>
+<tr><td>Ctrl+A, Esc</td><td>Select everyone placed / clear the selection</td></tr>
+<tr><td>Arrows</td><td>Risers: slide along the step (3″, Shift 1′), step behind / in front. Seating: next chair, row behind / in front. Floor: nudge 3″ (Shift 1′).</td></tr>
+<tr><td>Delete</td><td>Take the selected off (risers, seating); delete a selected piano, chair, label or set piece</td></tr>
+<tr><td>R / Shift+R</td><td>Turn the selected piano, chair or set piece 90° / 15°</td></tr>
+<tr><td>Ctrl+C / Ctrl+V</td><td>Copy / paste a set piece</td></tr>
+<tr><td>Space (tap)</td><td>Play / pause (Show Choir, Dramatic)</td></tr>
+<tr><td>Space-drag, middle button</td><td>Move the drawing</td></tr>
+<tr><td>Enter / Esc</td><td>OK / Cancel in a window</td></tr>
+</tbody></table>
+<a href="#" class="back-top">&#8593; top</a>
+</section>
+<section id="dims">
+<h1>Appendix B: Sizes</h1>
+<p>Riser sizes come from Wenger's published technical sheets and catalog. Nothing is guessed.</p>
+<table class="ref-table"><thead><tr><th>Item</th><th>Size</th></tr></thead><tbody>
+<tr><td>Choral riser step</td><td>18″ deep, 8″ rise</td></tr>
+<tr><td>3-step unit</td><td>4′5½″ at the front, 6′ at the back of the third step; 9½° sides</td></tr>
+<tr><td>4-step unit</td><td>6′6″ at the back of the fourth step</td></tr>
+<tr><td>Arc</td><td>Units end to end, meeting at 19°: Wenger's semicircular layouts (A2 to A9)</td></tr>
+<tr><td>Floor rows</td><td>2′ deep, 2′ past each end of the bottom step</td></tr>
+<tr><td>Grand piano</td><td>6′6″ long × 59″ wide</td></tr>
+<tr><td>Upright piano</td><td>59½″ wide × 24″ deep</td></tr>
+<tr><td>Seating chart</td><td>Chairs 24″ apart, rows 3′ apart, aisles 3′</td></tr>
+<tr><td>Show choir platform</td><td>4′ × 8′, the 8′ side to the audience; add-ons 2′×4′, 4′×4′ and 4′×8′</td></tr>
+<tr><td>Platform stairs</td><td>8″ risers, 9″ treads, 4′ wide</td></tr>
+<tr><td>Circles (Icon size)</td><td>Small 12″, Medium 18″, Large 21″</td></tr>
+</tbody></table>
+<p>The extra depth of a riser's footprint behind the top step is bracing and wheels, so it isn't drawn as standing room.</p>
+<a href="#" class="back-top">&#8593; top</a>
+</section>
+<section id="glossary">
+<h1>Appendix C: Glossary</h1>
+<table class="ref-table"><thead><tr><th>Word</th><th>Meaning</th></tr></thead><tbody>
+<tr><td>Ensemble / Production</td><td>A MiStage file: Choir and Show Choir files are Ensembles, Dramatic files Productions</td></tr>
+<tr><td>Stage plot</td><td>Choir: one riser chart or seating chart, usually one song</td></tr>
+<tr><td>Position</td><td>Show Choir: where everyone is at one point in a song, with its measure numbers</td></tr>
+<tr><td>Beat</td><td>Dramatic: where everyone is at one moment of a scene</td></tr>
+<tr><td>Not placed</td><td>Choir: members not on this stage plot</td></tr>
+<tr><td>Wing</td><td>The off-stage area each side of the open floor</td></tr>
+<tr><td>Number line</td><td>The marks along the downstage edge, 0 at center</td></tr>
+<tr><td>Set piece</td><td>A placeholder shape for scenery, kept with the scene</td></tr>
+<tr><td>Add-on</td><td>An extra show choir platform beside the set or stacked on it</td></tr>
+<tr><td>Billing</td><td>Principal, Supporting or Chorus: Dramatic files' colors</td></tr>
+<tr><td>Track</td><td>The role or roles an actor plays (Beverley / Annette)</td></tr>
+<tr><td>Director View / Performers' View</td><td>As the audience sees the stage / as the performers see it, looking out</td></tr>
+<tr><td>Stagger</td><td>Each row in the gaps of the row in front ("in windows")</td></tr>
+<tr><td>Spread</td><td>How wide a row is set: packed, as now, the whole set, or chosen units</td></tr>
+<tr><td>Hold / Move</td><td>How long each beat stays still / how long each move takes, in Play and Video</td></tr>
+</tbody></table>
+<a href="#" class="back-top">&#8593; top</a>
+</section>
+
+  </div>
+</div>
+
+<div class="manual-footer">MiStage &middot; All rights reserved &middot; Version 2026.01 &middot; Manual v3</div>
+
+<script>
+const sections = document.querySelectorAll('section[id]');
+const links = document.querySelectorAll('.sidebar a');
+const obs = new IntersectionObserver(entries => {
+  entries.forEach(e => {
+    if (e.isIntersecting) {
+      links.forEach(l => l.classList.remove('active'));
+      const a = document.querySelector('.sidebar a[href="#' + e.target.id + '"]');
+      if (a) a.classList.add('active');
+    }
+  });
+}, { rootMargin: '-20% 0px -70% 0px' });
+sections.forEach(s => obs.observe(s));
+</script>
+</body>
+</html>

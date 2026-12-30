@@ -1,0 +1,375 @@
+{
+  "format": "micue",
+  "version": 1,
+  "name": "Untitled Show",
+  "settings": {
+    "outputLabel": "",
+    "midiTriggers": {},
+    "midiOut": {
+      "devices": []
+    }
+  },
+  "cues": [
+    {
+      "id": "cmy88k7b8u4qef",
+      "number": "1",
+      "type": "audio",
+      "preWait": 0,
+      "then": "none",
+      "notes": "",
+      "name": "Walk-in music",
+      "audio": {
+        "path": "media/Walk-in music.wav",
+        "level": -12,
+        "fadeIn": 3,
+        "fadeOut": 0,
+        "start": 0,
+        "end": null,
+        "playCount": 0,
+        "fadeEachPass": false,
+        "normalize": true,
+        "loudness": {
+          "key": "0.000|22.000",
+          "sig": "970200/44100/1",
+          "lufs": -16.73,
+          "peakDb": -4.44
+        }
+      }
+    },
+    {
+      "id": "cmy88k8hhv201p",
+      "number": "2",
+      "type": "fade",
+      "preWait": 0,
+      "then": "none",
+      "notes": "",
+      "name": "Fade walk-in",
+      "fade": {
+        "target": "cmy88k7b8u4qef",
+        "level": -60,
+        "duration": 5,
+        "stopAtEnd": true
+      }
+    },
+    {
+      "id": "cmy88k8hippfkp",
+      "number": "3",
+      "type": "klick",
+      "preWait": 0,
+      "then": "none",
+      "notes": "",
+      "name": "Fair Phyllis: tempo",
+      "klick": {
+        "level": 0,
+        "num": 4,
+        "den": 4,
+        "bpm": 132,
+        "tempoNote": "q",
+        "division": "q",
+        "grouping": "",
+        "countIn": 1,
+        "firstBar": 1,
+        "length": 4,
+        "untilStopped": false,
+        "sound": "sine",
+        "voices": {
+          "accent": {
+            "on": true,
+            "note": "B6",
+            "level": 0
+          },
+          "beat": {
+            "on": true,
+            "note": "B5",
+            "level": -3
+          },
+          "sub": {
+            "on": true,
+            "note": "F#5",
+            "level": -10
+          }
+        },
+        "visualOnly": false,
+        "openView": false,
+        "changes": [],
+        "source": "click",
+        "trackAt": 0,
+        "trackFit": true,
+        "mutes": [],
+        "holds": [],
+        "rehearseFrom": null,
+        "midi": {
+          "start": [],
+          "events": []
+        }
+      },
+      "audio": {
+        "path": "",
+        "level": 0,
+        "fadeIn": 0,
+        "fadeOut": 0,
+        "start": 0,
+        "end": null,
+        "playCount": 1,
+        "fadeEachPass": false,
+        "normalize": true
+      }
+    },
+    {
+      "id": "cmy88k8hiad66c",
+      "number": "4",
+      "type": "memo",
+      "preWait": 0,
+      "then": "none",
+      "notes": "",
+      "name": "Senior recognition: mic 1 up"
+    },
+    {
+      "id": "cmy88k7b97chaa",
+      "number": "5",
+      "type": "audio",
+      "preWait": 0,
+      "then": "none",
+      "notes": "",
+      "name": "Awards fanfare",
+      "audio": {
+        "path": "media/Awards fanfare.wav",
+        "level": 0,
+        "fadeIn": 0,
+        "fadeOut": 0,
+        "start": 0,
+        "end": null,
+        "playCount": 1,
+        "fadeEachPass": false,
+        "normalize": true,
+        "loudness": {
+          "key": "0.000|5.250",
+          "sig": "231525/44100/1",
+          "lufs": -16.33,
+          "peakDb": -4.43
+        }
+      }
+    },
+    {
+      "id": "cmy88k7b9j7l9s",
+      "number": "6",
+      "type": "audio",
+      "preWait": 0,
+      "then": "none",
+      "notes": "",
+      "name": "Closing song accompaniment",
+      "audio": {
+        "path": "media/Closing song accompaniment.wav",
+        "level": 0,
+        "fadeIn": 0,
+        "fadeOut": 0,
+        "start": 0,
+        "end": null,
+        "playCount": 1,
+        "fadeEachPass": false,
+        "normalize": true,
+        "loudness": {
+          "key": "0.000|20.462",
+          "sig": "902353/44100/1",
+          "lufs": -14.93,
+          "peakDb": -4.44
+        }
+      }
+    }
+  ],
+  "pads": [
+    {
+      "id": "pad1",
+      "name": "",
+      "mode": "play",
+      "audio": {
+        "path": "",
+        "level": 0,
+        "fadeIn": 0,
+        "fadeOut": 0,
+        "start": 0,
+        "end": null,
+        "playCount": 1,
+        "fadeEachPass": false,
+        "normalize": true
+      }
+    },
+    {
+      "id": "pad2",
+      "name": "",
+      "mode": "play",
+      "audio": {
+        "path": "",
+        "level": 0,
+        "fadeIn": 0,
+        "fadeOut": 0,
+        "start": 0,
+        "end": null,
+        "playCount": 1,
+        "fadeEachPass": false,
+        "normalize": true
+      }
+    },
+    {
+      "id": "pad3",
+      "name": "",
+      "mode": "play",
+      "audio": {
+        "path": "",
+        "level": 0,
+        "fadeIn": 0,
+        "fadeOut": 0,
+        "start": 0,
+        "end": null,
+        "playCount": 1,
+        "fadeEachPass": false,
+        "normalize": true
+      }
+    },
+    {
+      "id": "pad4",
+      "name": "",
+      "mode": "play",
+      "audio": {
+        "path": "",
+        "level": 0,
+        "fadeIn": 0,
+        "fadeOut": 0,
+        "start": 0,
+        "end": null,
+        "playCount": 1,
+        "fadeEachPass": false,
+        "normalize": true
+      }
+    },
+    {
+      "id": "pad5",
+      "name": "",
+      "mode": "play",
+      "audio": {
+        "path": "",
+        "level": 0,
+        "fadeIn": 0,
+        "fadeOut": 0,
+        "start": 0,
+        "end": null,
+        "playCount": 1,
+        "fadeEachPass": false,
+        "normalize": true
+      }
+    },
+    {
+      "id": "pad6",
+      "name": "",
+      "mode": "play",
+      "audio": {
+        "path": "",
+        "level": 0,
+        "fadeIn": 0,
+        "fadeOut": 0,
+        "start": 0,
+        "end": null,
+        "playCount": 1,
+        "fadeEachPass": false,
+        "normalize": true
+      }
+    },
+    {
+      "id": "pad7",
+      "name": "",
+      "mode": "play",
+      "audio": {
+        "path": "",
+        "level": 0,
+        "fadeIn": 0,
+        "fadeOut": 0,
+        "start": 0,
+        "end": null,
+        "playCount": 1,
+        "fadeEachPass": false,
+        "normalize": true
+      }
+    },
+    {
+      "id": "pad8",
+      "name": "",
+      "mode": "play",
+      "audio": {
+        "path": "",
+        "level": 0,
+        "fadeIn": 0,
+        "fadeOut": 0,
+        "start": 0,
+        "end": null,
+        "playCount": 1,
+        "fadeEachPass": false,
+        "normalize": true
+      }
+    },
+    {
+      "id": "pad9",
+      "name": "",
+      "mode": "play",
+      "audio": {
+        "path": "",
+        "level": 0,
+        "fadeIn": 0,
+        "fadeOut": 0,
+        "start": 0,
+        "end": null,
+        "playCount": 1,
+        "fadeEachPass": false,
+        "normalize": true
+      }
+    },
+    {
+      "id": "pad10",
+      "name": "",
+      "mode": "play",
+      "audio": {
+        "path": "",
+        "level": 0,
+        "fadeIn": 0,
+        "fadeOut": 0,
+        "start": 0,
+        "end": null,
+        "playCount": 1,
+        "fadeEachPass": false,
+        "normalize": true
+      }
+    },
+    {
+      "id": "pad11",
+      "name": "",
+      "mode": "play",
+      "audio": {
+        "path": "",
+        "level": 0,
+        "fadeIn": 0,
+        "fadeOut": 0,
+        "start": 0,
+        "end": null,
+        "playCount": 1,
+        "fadeEachPass": false,
+        "normalize": true
+      }
+    },
+    {
+      "id": "pad12",
+      "name": "",
+      "mode": "play",
+      "audio": {
+        "path": "",
+        "level": 0,
+        "fadeIn": 0,
+        "fadeOut": 0,
+        "start": 0,
+        "end": null,
+        "playCount": 1,
+        "fadeEachPass": false,
+        "normalize": true
+      }
+    }
+  ],
+  "savedAt": "2026-12-29T04:58:40.039Z"
+}

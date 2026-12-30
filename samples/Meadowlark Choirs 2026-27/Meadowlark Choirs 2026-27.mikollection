@@ -1,0 +1,13 @@
+{
+  "format": "mikollection",
+  "version": 1,
+  "id": "f926252c-4011-4cc2-840c-884ad5eabc4a",
+  "kind": "choirs",
+  "created": "2026-12-29T04:57:58.141Z",
+  "library": {
+    "id": "hmy88jaoxfoicp",
+    "name": "Meadowlark Choral Library",
+    "path": "C:\\MiKollection Sample\\Meadowlark Choral Library\\Meadowlark Choral Library.mikhoral",
+    "rel": "../Meadowlark Choral Library/Meadowlark Choral Library.mikhoral"
+  }
+}

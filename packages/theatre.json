@@ -1,0 +1,13 @@
+{
+  "id": "mikollection-theatre",
+  "name": "MiKollection for Theatre",
+  "appId": "com.michaelpierson.mikollection.theatre",
+  "apps": ["mikast", "mistage", "mikue", "mikostume", "mikallbook"],
+  "guide": "MiKollection_Theatre_Guide_v1.html",
+  "sample": "Lanterns on Juniper Street",
+  "production": { "noun": "Production", "askName": [] },
+  "startTiles": {
+    "mistage": { "hide": ["choir", "showchoir"], "columns": 2 },
+    "mikostume": { "hide": ["choir", "showchoir"], "columns": 2 }
+  }
+}

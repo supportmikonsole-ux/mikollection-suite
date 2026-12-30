@@ -1,0 +1,7795 @@
+{
+  "format": "mikhoral",
+  "version": 7,
+  "id": "hmy88jaoxfoicp",
+  "name": "Meadowlark Choral Library",
+  "org": "Meadowlark High School",
+  "notes": "",
+  "fields": [
+    {
+      "id": "hmy88jaoxf50ly",
+      "name": "Title",
+      "type": "text",
+      "role": "title",
+      "options": [],
+      "list": true,
+      "hidden": false
+    },
+    {
+      "id": "hmy88jaoxq7t3l",
+      "name": "Composer",
+      "type": "text",
+      "role": "composer",
+      "options": [],
+      "list": true,
+      "hidden": false
+    },
+    {
+      "id": "hmy88jaoxu5ihp",
+      "name": "Arranger",
+      "type": "text",
+      "role": "arranger",
+      "options": [],
+      "list": true,
+      "hidden": false
+    },
+    {
+      "id": "hmy88jaox2i5uj",
+      "name": "Lyricist / Text source",
+      "type": "text",
+      "role": "lyricist",
+      "options": [],
+      "list": false,
+      "hidden": false
+    },
+    {
+      "id": "hmy88jaoxe8jr6",
+      "name": "Voicing",
+      "type": "choice",
+      "role": "voicing",
+      "options": [
+        "SATB",
+        "SAB",
+        "SSA",
+        "SSAA",
+        "SA",
+        "TTB",
+        "TTBB",
+        "TB",
+        "2-part",
+        "3-part",
+        "Unison"
+      ],
+      "list": true,
+      "hidden": false
+    },
+    {
+      "id": "hmy88jaoxkucuo",
+      "name": "Accompaniment",
+      "type": "choice",
+      "role": "accompaniment",
+      "options": [
+        "A cappella",
+        "Piano",
+        "Piano 4-hands",
+        "Organ",
+        "Guitar",
+        "Instruments",
+        "Track"
+      ],
+      "list": false,
+      "hidden": false
+    },
+    {
+      "id": "hmy88jaox3b3cx",
+      "name": "Language",
+      "type": "choice",
+      "role": "language",
+      "options": [
+        "English",
+        "Latin",
+        "Spanish",
+        "German",
+        "French",
+        "Italian",
+        "Hebrew"
+      ],
+      "list": false,
+      "hidden": false
+    },
+    {
+      "id": "hmy88jaoxuhu42",
+      "name": "Grade",
+      "type": "text",
+      "role": "grade",
+      "options": [],
+      "list": true,
+      "hidden": false
+    },
+    {
+      "id": "hmy88jaoxhu89b",
+      "name": "Length",
+      "type": "duration",
+      "role": "length",
+      "options": [],
+      "list": true,
+      "hidden": false
+    },
+    {
+      "id": "hmy88jaox1sj2j",
+      "name": "Publisher",
+      "type": "choice",
+      "role": "publisher",
+      "options": [],
+      "list": false,
+      "hidden": false
+    },
+    {
+      "id": "hmy88jaoxp931t",
+      "name": "Catalog #",
+      "type": "text",
+      "role": "catalog",
+      "options": [],
+      "list": false,
+      "hidden": false
+    },
+    {
+      "id": "hmy88jaox0f1cr",
+      "name": "Pepper #",
+      "type": "text",
+      "role": "pepper",
+      "options": [],
+      "list": false,
+      "hidden": false
+    },
+    {
+      "id": "hmy88jaox8y13q",
+      "name": "Prescribed list",
+      "type": "text",
+      "role": "prescribed",
+      "options": [],
+      "list": false,
+      "hidden": false
+    },
+    {
+      "id": "hmy88jaoxcv2pj",
+      "name": "Season / occasion",
+      "type": "tags",
+      "role": "season",
+      "options": [
+        "Fall",
+        "Winter",
+        "Holiday",
+        "Spring",
+        "Festival",
+        "Contest",
+        "Graduation",
+        "Sacred",
+        "Patriotic"
+      ],
+      "list": false,
+      "hidden": false
+    },
+    {
+      "id": "hmy88jaox825mo",
+      "name": "Location",
+      "type": "choice",
+      "role": "location",
+      "options": [],
+      "list": true,
+      "hidden": false
+    },
+    {
+      "id": "hmy88jaoxa1ru6",
+      "name": "Copies owned",
+      "type": "number",
+      "role": "copies",
+      "options": [],
+      "list": true,
+      "hidden": false
+    },
+    {
+      "id": "hmy88jaox38rcf",
+      "name": "Copy mode",
+      "type": "choice",
+      "role": "copyMode",
+      "options": [
+        "Numbered",
+        "Count only"
+      ],
+      "list": false,
+      "hidden": false
+    },
+    {
+      "id": "hmy88jaox92ipx",
+      "name": "Condition",
+      "type": "choice",
+      "role": "condition",
+      "options": [
+        "Good",
+        "Worn",
+        "Damaged"
+      ],
+      "list": false,
+      "hidden": false
+    },
+    {
+      "id": "hmy88jaox56tsd",
+      "name": "Licensing",
+      "type": "choice",
+      "role": "licensing",
+      "options": [
+        "Owned print",
+        "ePrint",
+        "Photocopy permission on file"
+      ],
+      "list": false,
+      "hidden": false
+    },
+    {
+      "id": "hmy88jaoxcdttd",
+      "name": "Notes",
+      "type": "long",
+      "role": "notes",
+      "options": [],
+      "list": false,
+      "hidden": false
+    }
+  ],
+  "titles": [
+    {
+      "id": "smct01",
+      "added": "2026-08-15T09:00:00.000Z",
+      "v": {
+        "hmy88jaoxf50ly": "Shenandoah",
+        "hmy88jaoxq7t3l": "American folk song",
+        "hmy88jaoxe8jr6": "SATB",
+        "hmy88jaoxkucuo": "A cappella",
+        "hmy88jaox3b3cx": "English",
+        "hmy88jaoxhu89b": "3:40",
+        "hmy88jaoxa1ru6": "40",
+        "hmy88jaoxcv2pj": [
+          "Spring"
+        ],
+        "hmy88jaox825mo": "Cabinet A",
+        "hmy88jaox38rcf": "Numbered"
+      },
+      "files": [],
+      "links": [],
+      "tid": "M000001",
+      "tidPrinted": false,
+      "copies": [
+        {
+          "n": 1,
+          "cond": "Good",
+          "status": "out",
+          "note": "",
+          "printed": false,
+          "loan": "hmy88jkbqmnfci",
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            },
+            {
+              "d": "2026-12-28",
+              "act": "out",
+              "who": "Adeline Tremaine",
+              "cond": "",
+              "note": "due 4/30/2027"
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "cond": "Good",
+          "status": "out",
+          "note": "",
+          "printed": false,
+          "loan": "hmy88jkbtyp9s8",
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            },
+            {
+              "d": "2026-12-28",
+              "act": "out",
+              "who": "Bianca Okonkwo",
+              "cond": "",
+              "note": "due 4/30/2027"
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "cond": "Good",
+          "status": "out",
+          "note": "",
+          "printed": false,
+          "loan": "hmy88jkbtgm1aj",
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            },
+            {
+              "d": "2026-12-28",
+              "act": "out",
+              "who": "Chloe Winslow",
+              "cond": "",
+              "note": "due 4/30/2027"
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "cond": "Good",
+          "status": "out",
+          "note": "",
+          "printed": false,
+          "loan": "hmy88jkbtspgch",
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            },
+            {
+              "d": "2026-12-28",
+              "act": "out",
+              "who": "Daphne Zielinski",
+              "cond": "",
+              "note": "due 4/30/2027"
+            }
+          ]
+        },
+        {
+          "n": 5,
+          "cond": "Good",
+          "status": "out",
+          "note": "",
+          "printed": false,
+          "loan": "hmy88jkbtou7oh",
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            },
+            {
+              "d": "2026-12-28",
+              "act": "out",
+              "who": "Elise Ellery",
+              "cond": "",
+              "note": "due 4/30/2027"
+            }
+          ]
+        },
+        {
+          "n": 6,
+          "cond": "Good",
+          "status": "out",
+          "note": "",
+          "printed": false,
+          "loan": "hmy88jkbt3qg8l",
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            },
+            {
+              "d": "2026-12-28",
+              "act": "out",
+              "who": "Freya Ingram",
+              "cond": "",
+              "note": "due 4/30/2027"
+            }
+          ]
+        },
+        {
+          "n": 7,
+          "cond": "Good",
+          "status": "out",
+          "note": "",
+          "printed": false,
+          "loan": "hmy88jkbtfctps",
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            },
+            {
+              "d": "2026-12-28",
+              "act": "out",
+              "who": "Greta Eastman",
+              "cond": "",
+              "note": "due 4/30/2027"
+            }
+          ]
+        },
+        {
+          "n": 8,
+          "cond": "Good",
+          "status": "out",
+          "note": "",
+          "printed": false,
+          "loan": "hmy88jkbtojuvb",
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            },
+            {
+              "d": "2026-12-28",
+              "act": "out",
+              "who": "Imogen Iwasaki",
+              "cond": "",
+              "note": "due 4/30/2027"
+            }
+          ]
+        },
+        {
+          "n": 9,
+          "cond": "Good",
+          "status": "out",
+          "note": "",
+          "printed": false,
+          "loan": "hmy88jkbtsrrh8",
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            },
+            {
+              "d": "2026-12-28",
+              "act": "out",
+              "who": "Jocelyn Cordova",
+              "cond": "",
+              "note": "due 4/30/2027"
+            }
+          ]
+        },
+        {
+          "n": 10,
+          "cond": "Good",
+          "status": "out",
+          "note": "",
+          "printed": false,
+          "loan": "hmy88jkbta3l2c",
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            },
+            {
+              "d": "2026-12-28",
+              "act": "out",
+              "who": "Keiko Rosewood",
+              "cond": "",
+              "note": "due 4/30/2027"
+            }
+          ]
+        },
+        {
+          "n": 11,
+          "cond": "Good",
+          "status": "out",
+          "note": "",
+          "printed": false,
+          "loan": "hmy88jkbttg12p",
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            },
+            {
+              "d": "2026-12-28",
+              "act": "out",
+              "who": "Leila Farnsworth",
+              "cond": "",
+              "note": "due 4/30/2027"
+            }
+          ]
+        },
+        {
+          "n": 12,
+          "cond": "Good",
+          "status": "out",
+          "note": "",
+          "printed": false,
+          "loan": "hmy88jkbtxxs8y",
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            },
+            {
+              "d": "2026-12-28",
+              "act": "out",
+              "who": "Maren Dalgaard",
+              "cond": "",
+              "note": "due 4/30/2027"
+            }
+          ]
+        },
+        {
+          "n": 13,
+          "cond": "Good",
+          "status": "out",
+          "note": "",
+          "printed": false,
+          "loan": "hmy88jkbtszr0j",
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            },
+            {
+              "d": "2026-12-28",
+              "act": "out",
+              "who": "Noemi Mbeki",
+              "cond": "",
+              "note": "due 4/30/2027"
+            }
+          ]
+        },
+        {
+          "n": 14,
+          "cond": "Good",
+          "status": "out",
+          "note": "",
+          "printed": false,
+          "loan": "hmy88jkbtisins",
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            },
+            {
+              "d": "2026-12-28",
+              "act": "out",
+              "who": "Opal Castillo",
+              "cond": "",
+              "note": "due 4/30/2027"
+            }
+          ]
+        },
+        {
+          "n": 15,
+          "cond": "Good",
+          "status": "out",
+          "note": "",
+          "printed": false,
+          "loan": "hmy88jkbt30jvo",
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            },
+            {
+              "d": "2026-12-28",
+              "act": "out",
+              "who": "Paige Bellamy",
+              "cond": "",
+              "note": "due 4/30/2027"
+            }
+          ]
+        },
+        {
+          "n": 16,
+          "cond": "Good",
+          "status": "out",
+          "note": "",
+          "printed": false,
+          "loan": "hmy88jkbtzimpi",
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            },
+            {
+              "d": "2026-12-28",
+              "act": "out",
+              "who": "Renata Northcott",
+              "cond": "",
+              "note": "due 4/30/2027"
+            }
+          ]
+        },
+        {
+          "n": 17,
+          "cond": "Good",
+          "status": "out",
+          "note": "",
+          "printed": false,
+          "loan": "hmy88jkbtvl9hi",
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            },
+            {
+              "d": "2026-12-28",
+              "act": "out",
+              "who": "Selah Lindholm",
+              "cond": "",
+              "note": "due 4/30/2027"
+            }
+          ]
+        },
+        {
+          "n": 18,
+          "cond": "Good",
+          "status": "out",
+          "note": "",
+          "printed": false,
+          "loan": "hmy88jkbtef69d",
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            },
+            {
+              "d": "2026-12-28",
+              "act": "out",
+              "who": "Tamsin Sandoval",
+              "cond": "",
+              "note": "due 4/30/2027"
+            }
+          ]
+        },
+        {
+          "n": 19,
+          "cond": "Good",
+          "status": "out",
+          "note": "",
+          "printed": false,
+          "loan": "hmy88jkbt7hg5g",
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            },
+            {
+              "d": "2026-12-28",
+              "act": "out",
+              "who": "Una Ashworth",
+              "cond": "",
+              "note": "due 4/30/2027"
+            }
+          ]
+        },
+        {
+          "n": 20,
+          "cond": "Good",
+          "status": "out",
+          "note": "",
+          "printed": false,
+          "loan": "hmy88jkbtdkic6",
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            },
+            {
+              "d": "2026-12-28",
+              "act": "out",
+              "who": "Anders Hollis",
+              "cond": "",
+              "note": "due 4/30/2027"
+            }
+          ]
+        },
+        {
+          "n": 21,
+          "cond": "Good",
+          "status": "out",
+          "note": "",
+          "printed": false,
+          "loan": "hmy88jkbtd4cel",
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            },
+            {
+              "d": "2026-12-28",
+              "act": "out",
+              "who": "Benedict Valencia",
+              "cond": "",
+              "note": "due 4/30/2027"
+            }
+          ]
+        },
+        {
+          "n": 22,
+          "cond": "Good",
+          "status": "out",
+          "note": "",
+          "printed": false,
+          "loan": "hmy88jkbtbry3s",
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            },
+            {
+              "d": "2026-12-28",
+              "act": "out",
+              "who": "Caleb Yamada",
+              "cond": "",
+              "note": "due 4/30/2027"
+            }
+          ]
+        },
+        {
+          "n": 23,
+          "cond": "Good",
+          "status": "out",
+          "note": "",
+          "printed": false,
+          "loan": "hmy88jkbtn0i5m",
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            },
+            {
+              "d": "2026-12-28",
+              "act": "out",
+              "who": "Dario Fairbanks",
+              "cond": "",
+              "note": "due 4/30/2027"
+            }
+          ]
+        },
+        {
+          "n": 24,
+          "cond": "Good",
+          "status": "out",
+          "note": "",
+          "printed": false,
+          "loan": "hmy88jkbt155yq",
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            },
+            {
+              "d": "2026-12-28",
+              "act": "out",
+              "who": "Ezra Quintero",
+              "cond": "",
+              "note": "due 4/30/2027"
+            }
+          ]
+        },
+        {
+          "n": 25,
+          "cond": "Good",
+          "status": "out",
+          "note": "",
+          "printed": false,
+          "loan": "hmy88jkbtfvvhk",
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            },
+            {
+              "d": "2026-12-28",
+              "act": "out",
+              "who": "Finn Delacroix",
+              "cond": "",
+              "note": "due 4/30/2027"
+            }
+          ]
+        },
+        {
+          "n": 26,
+          "cond": "Good",
+          "status": "out",
+          "note": "",
+          "printed": false,
+          "loan": "hmy88jkbt6drg6",
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            },
+            {
+              "d": "2026-12-28",
+              "act": "out",
+              "who": "Gideon Abernathy",
+              "cond": "",
+              "note": "due 4/30/2027"
+            }
+          ]
+        },
+        {
+          "n": 27,
+          "cond": "Good",
+          "status": "out",
+          "note": "",
+          "printed": false,
+          "loan": "hmy88jkbtxbwn5",
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            },
+            {
+              "d": "2026-12-28",
+              "act": "out",
+              "who": "Hugo Gupta",
+              "cond": "",
+              "note": "due 4/30/2027"
+            }
+          ]
+        },
+        {
+          "n": 28,
+          "cond": "Good",
+          "status": "out",
+          "note": "",
+          "printed": false,
+          "loan": "hmy88jkbtg3ttm",
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            },
+            {
+              "d": "2026-12-28",
+              "act": "out",
+              "who": "Isaac Grantham",
+              "cond": "",
+              "note": "due 4/30/2027"
+            }
+          ]
+        },
+        {
+          "n": 29,
+          "cond": "Good",
+          "status": "out",
+          "note": "",
+          "printed": false,
+          "loan": "hmy88jkbtlga0q",
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            },
+            {
+              "d": "2026-12-28",
+              "act": "out",
+              "who": "Jasper Pemberton",
+              "cond": "",
+              "note": "due 4/30/2027"
+            }
+          ]
+        },
+        {
+          "n": 30,
+          "cond": "Good",
+          "status": "out",
+          "note": "",
+          "printed": false,
+          "loan": "hmy88jkbtr3fb6",
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            },
+            {
+              "d": "2026-12-28",
+              "act": "out",
+              "who": "Kofi Jarvis",
+              "cond": "",
+              "note": "due 4/30/2027"
+            }
+          ]
+        },
+        {
+          "n": 31,
+          "cond": "Good",
+          "status": "out",
+          "note": "",
+          "printed": false,
+          "loan": "hmy88jkbtqsu8i",
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            },
+            {
+              "d": "2026-12-28",
+              "act": "out",
+              "who": "Lorenzo Underhill",
+              "cond": "",
+              "note": "due 4/30/2027"
+            }
+          ]
+        },
+        {
+          "n": 32,
+          "cond": "Good",
+          "status": "out",
+          "note": "",
+          "printed": false,
+          "loan": "hmy88jkbtm8ek8",
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            },
+            {
+              "d": "2026-12-28",
+              "act": "out",
+              "who": "Magnus Hathaway",
+              "cond": "",
+              "note": "due 4/30/2027"
+            }
+          ]
+        },
+        {
+          "n": 33,
+          "cond": "Good",
+          "status": "out",
+          "note": "",
+          "printed": false,
+          "loan": "hmy88jkbvpvu41",
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            },
+            {
+              "d": "2026-12-28",
+              "act": "out",
+              "who": "Nikhil Brightwell",
+              "cond": "",
+              "note": "due 4/30/2027"
+            }
+          ]
+        },
+        {
+          "n": 34,
+          "cond": "Good",
+          "status": "out",
+          "note": "",
+          "printed": false,
+          "loan": "hmy88jkbv9zlye",
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            },
+            {
+              "d": "2026-12-28",
+              "act": "out",
+              "who": "Otis Kettering",
+              "cond": "",
+              "note": "due 4/30/2027"
+            }
+          ]
+        },
+        {
+          "n": 35,
+          "cond": "Good",
+          "status": "in",
+          "note": "",
+          "printed": false,
+          "loan": null,
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "n": 36,
+          "cond": "Good",
+          "status": "in",
+          "note": "",
+          "printed": false,
+          "loan": null,
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "n": 37,
+          "cond": "Good",
+          "status": "in",
+          "note": "",
+          "printed": false,
+          "loan": null,
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "n": 38,
+          "cond": "Good",
+          "status": "in",
+          "note": "",
+          "printed": false,
+          "loan": null,
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "n": 39,
+          "cond": "Good",
+          "status": "in",
+          "note": "",
+          "printed": false,
+          "loan": null,
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "n": 40,
+          "cond": "Good",
+          "status": "in",
+          "note": "",
+          "printed": false,
+          "loan": null,
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            }
+          ]
+        }
+      ],
+      "purchases": []
+    },
+    {
+      "id": "smct02",
+      "added": "2026-08-15T09:00:00.000Z",
+      "v": {
+        "hmy88jaoxf50ly": "Deep River",
+        "hmy88jaoxq7t3l": "Spiritual",
+        "hmy88jaoxe8jr6": "SATB",
+        "hmy88jaoxkucuo": "Piano",
+        "hmy88jaox3b3cx": "English",
+        "hmy88jaoxhu89b": "3:15",
+        "hmy88jaoxa1ru6": "42",
+        "hmy88jaoxcv2pj": [
+          "Spring",
+          "Sacred"
+        ],
+        "hmy88jaox825mo": "Cabinet A",
+        "hmy88jaox38rcf": "Numbered"
+      },
+      "files": [],
+      "links": [],
+      "tid": "M000002",
+      "tidPrinted": false,
+      "copies": [
+        {
+          "n": 1,
+          "cond": "Good",
+          "status": "out",
+          "note": "",
+          "printed": false,
+          "loan": "hmy88jkbv2zdne",
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            },
+            {
+              "d": "2026-12-28",
+              "act": "out",
+              "who": "Adeline Tremaine",
+              "cond": "",
+              "note": "due 4/30/2027"
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "cond": "Good",
+          "status": "out",
+          "note": "",
+          "printed": false,
+          "loan": "hmy88jkbvqy3b3",
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            },
+            {
+              "d": "2026-12-28",
+              "act": "out",
+              "who": "Bianca Okonkwo",
+              "cond": "",
+              "note": "due 4/30/2027"
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "cond": "Good",
+          "status": "out",
+          "note": "",
+          "printed": false,
+          "loan": "hmy88jkbvwl34z",
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            },
+            {
+              "d": "2026-12-28",
+              "act": "out",
+              "who": "Chloe Winslow",
+              "cond": "",
+              "note": "due 4/30/2027"
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "cond": "Good",
+          "status": "out",
+          "note": "",
+          "printed": false,
+          "loan": "hmy88jkbvm4rr7",
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            },
+            {
+              "d": "2026-12-28",
+              "act": "out",
+              "who": "Daphne Zielinski",
+              "cond": "",
+              "note": "due 4/30/2027"
+            }
+          ]
+        },
+        {
+          "n": 5,
+          "cond": "Good",
+          "status": "out",
+          "note": "",
+          "printed": false,
+          "loan": "hmy88jkbvikgsh",
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            },
+            {
+              "d": "2026-12-28",
+              "act": "out",
+              "who": "Elise Ellery",
+              "cond": "",
+              "note": "due 4/30/2027"
+            }
+          ]
+        },
+        {
+          "n": 6,
+          "cond": "Good",
+          "status": "out",
+          "note": "",
+          "printed": false,
+          "loan": "hmy88jkbvbcn6s",
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            },
+            {
+              "d": "2026-12-28",
+              "act": "out",
+              "who": "Freya Ingram",
+              "cond": "",
+              "note": "due 4/30/2027"
+            }
+          ]
+        },
+        {
+          "n": 7,
+          "cond": "Good",
+          "status": "out",
+          "note": "",
+          "printed": false,
+          "loan": "hmy88jkbvw7g1x",
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            },
+            {
+              "d": "2026-12-28",
+              "act": "out",
+              "who": "Greta Eastman",
+              "cond": "",
+              "note": "due 4/30/2027"
+            }
+          ]
+        },
+        {
+          "n": 8,
+          "cond": "Good",
+          "status": "out",
+          "note": "",
+          "printed": false,
+          "loan": "hmy88jkbvwnxs5",
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            },
+            {
+              "d": "2026-12-28",
+              "act": "out",
+              "who": "Imogen Iwasaki",
+              "cond": "",
+              "note": "due 4/30/2027"
+            }
+          ]
+        },
+        {
+          "n": 9,
+          "cond": "Good",
+          "status": "out",
+          "note": "",
+          "printed": false,
+          "loan": "hmy88jkbvee4kt",
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            },
+            {
+              "d": "2026-12-28",
+              "act": "out",
+              "who": "Jocelyn Cordova",
+              "cond": "",
+              "note": "due 4/30/2027"
+            }
+          ]
+        },
+        {
+          "n": 10,
+          "cond": "Good",
+          "status": "out",
+          "note": "",
+          "printed": false,
+          "loan": "hmy88jkbv6ibgk",
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            },
+            {
+              "d": "2026-12-28",
+              "act": "out",
+              "who": "Keiko Rosewood",
+              "cond": "",
+              "note": "due 4/30/2027"
+            }
+          ]
+        },
+        {
+          "n": 11,
+          "cond": "Good",
+          "status": "out",
+          "note": "",
+          "printed": false,
+          "loan": "hmy88jkbv0jz65",
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            },
+            {
+              "d": "2026-12-28",
+              "act": "out",
+              "who": "Leila Farnsworth",
+              "cond": "",
+              "note": "due 4/30/2027"
+            }
+          ]
+        },
+        {
+          "n": 12,
+          "cond": "Good",
+          "status": "out",
+          "note": "",
+          "printed": false,
+          "loan": "hmy88jkbvih2f9",
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            },
+            {
+              "d": "2026-12-28",
+              "act": "out",
+              "who": "Maren Dalgaard",
+              "cond": "",
+              "note": "due 4/30/2027"
+            }
+          ]
+        },
+        {
+          "n": 13,
+          "cond": "Good",
+          "status": "out",
+          "note": "",
+          "printed": false,
+          "loan": "hmy88jkbvrvriv",
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            },
+            {
+              "d": "2026-12-28",
+              "act": "out",
+              "who": "Noemi Mbeki",
+              "cond": "",
+              "note": "due 4/30/2027"
+            }
+          ]
+        },
+        {
+          "n": 14,
+          "cond": "Good",
+          "status": "out",
+          "note": "",
+          "printed": false,
+          "loan": "hmy88jkbvqovrl",
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            },
+            {
+              "d": "2026-12-28",
+              "act": "out",
+              "who": "Opal Castillo",
+              "cond": "",
+              "note": "due 4/30/2027"
+            }
+          ]
+        },
+        {
+          "n": 15,
+          "cond": "Good",
+          "status": "out",
+          "note": "",
+          "printed": false,
+          "loan": "hmy88jkbv7tyb4",
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            },
+            {
+              "d": "2026-12-28",
+              "act": "out",
+              "who": "Paige Bellamy",
+              "cond": "",
+              "note": "due 4/30/2027"
+            }
+          ]
+        },
+        {
+          "n": 16,
+          "cond": "Good",
+          "status": "out",
+          "note": "",
+          "printed": false,
+          "loan": "hmy88jkbvqd1lx",
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            },
+            {
+              "d": "2026-12-28",
+              "act": "out",
+              "who": "Renata Northcott",
+              "cond": "",
+              "note": "due 4/30/2027"
+            }
+          ]
+        },
+        {
+          "n": 17,
+          "cond": "Good",
+          "status": "out",
+          "note": "",
+          "printed": false,
+          "loan": "hmy88jkbvgd2r4",
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            },
+            {
+              "d": "2026-12-28",
+              "act": "out",
+              "who": "Selah Lindholm",
+              "cond": "",
+              "note": "due 4/30/2027"
+            }
+          ]
+        },
+        {
+          "n": 18,
+          "cond": "Good",
+          "status": "out",
+          "note": "",
+          "printed": false,
+          "loan": "hmy88jkbv7nc4q",
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            },
+            {
+              "d": "2026-12-28",
+              "act": "out",
+              "who": "Tamsin Sandoval",
+              "cond": "",
+              "note": "due 4/30/2027"
+            }
+          ]
+        },
+        {
+          "n": 19,
+          "cond": "Good",
+          "status": "out",
+          "note": "",
+          "printed": false,
+          "loan": "hmy88jkbvx6zll",
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            },
+            {
+              "d": "2026-12-28",
+              "act": "out",
+              "who": "Una Ashworth",
+              "cond": "",
+              "note": "due 4/30/2027"
+            }
+          ]
+        },
+        {
+          "n": 20,
+          "cond": "Good",
+          "status": "out",
+          "note": "",
+          "printed": false,
+          "loan": "hmy88jkbvc332f",
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            },
+            {
+              "d": "2026-12-28",
+              "act": "out",
+              "who": "Anders Hollis",
+              "cond": "",
+              "note": "due 4/30/2027"
+            }
+          ]
+        },
+        {
+          "n": 21,
+          "cond": "Good",
+          "status": "out",
+          "note": "",
+          "printed": false,
+          "loan": "hmy88jkbvl9tgt",
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            },
+            {
+              "d": "2026-12-28",
+              "act": "out",
+              "who": "Benedict Valencia",
+              "cond": "",
+              "note": "due 4/30/2027"
+            }
+          ]
+        },
+        {
+          "n": 22,
+          "cond": "Good",
+          "status": "out",
+          "note": "",
+          "printed": false,
+          "loan": "hmy88jkbv0q1bo",
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            },
+            {
+              "d": "2026-12-28",
+              "act": "out",
+              "who": "Caleb Yamada",
+              "cond": "",
+              "note": "due 4/30/2027"
+            }
+          ]
+        },
+        {
+          "n": 23,
+          "cond": "Good",
+          "status": "out",
+          "note": "",
+          "printed": false,
+          "loan": "hmy88jkbvfqf9o",
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            },
+            {
+              "d": "2026-12-28",
+              "act": "out",
+              "who": "Dario Fairbanks",
+              "cond": "",
+              "note": "due 4/30/2027"
+            }
+          ]
+        },
+        {
+          "n": 24,
+          "cond": "Good",
+          "status": "out",
+          "note": "",
+          "printed": false,
+          "loan": "hmy88jkbvitze8",
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            },
+            {
+              "d": "2026-12-28",
+              "act": "out",
+              "who": "Ezra Quintero",
+              "cond": "",
+              "note": "due 4/30/2027"
+            }
+          ]
+        },
+        {
+          "n": 25,
+          "cond": "Good",
+          "status": "out",
+          "note": "",
+          "printed": false,
+          "loan": "hmy88jkbvg9gxy",
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            },
+            {
+              "d": "2026-12-28",
+              "act": "out",
+              "who": "Finn Delacroix",
+              "cond": "",
+              "note": "due 4/30/2027"
+            }
+          ]
+        },
+        {
+          "n": 26,
+          "cond": "Good",
+          "status": "out",
+          "note": "",
+          "printed": false,
+          "loan": "hmy88jkbvtxrk1",
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            },
+            {
+              "d": "2026-12-28",
+              "act": "out",
+              "who": "Gideon Abernathy",
+              "cond": "",
+              "note": "due 4/30/2027"
+            }
+          ]
+        },
+        {
+          "n": 27,
+          "cond": "Good",
+          "status": "out",
+          "note": "",
+          "printed": false,
+          "loan": "hmy88jkbvl9yfd",
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            },
+            {
+              "d": "2026-12-28",
+              "act": "out",
+              "who": "Hugo Gupta",
+              "cond": "",
+              "note": "due 4/30/2027"
+            }
+          ]
+        },
+        {
+          "n": 28,
+          "cond": "Good",
+          "status": "out",
+          "note": "",
+          "printed": false,
+          "loan": "hmy88jkbvsaohv",
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            },
+            {
+              "d": "2026-12-28",
+              "act": "out",
+              "who": "Isaac Grantham",
+              "cond": "",
+              "note": "due 4/30/2027"
+            }
+          ]
+        },
+        {
+          "n": 29,
+          "cond": "Good",
+          "status": "out",
+          "note": "",
+          "printed": false,
+          "loan": "hmy88jkbvhdhm5",
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            },
+            {
+              "d": "2026-12-28",
+              "act": "out",
+              "who": "Jasper Pemberton",
+              "cond": "",
+              "note": "due 4/30/2027"
+            }
+          ]
+        },
+        {
+          "n": 30,
+          "cond": "Good",
+          "status": "out",
+          "note": "",
+          "printed": false,
+          "loan": "hmy88jkbvf3re3",
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            },
+            {
+              "d": "2026-12-28",
+              "act": "out",
+              "who": "Kofi Jarvis",
+              "cond": "",
+              "note": "due 4/30/2027"
+            }
+          ]
+        },
+        {
+          "n": 31,
+          "cond": "Good",
+          "status": "out",
+          "note": "",
+          "printed": false,
+          "loan": "hmy88jkbv8xd4k",
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            },
+            {
+              "d": "2026-12-28",
+              "act": "out",
+              "who": "Lorenzo Underhill",
+              "cond": "",
+              "note": "due 4/30/2027"
+            }
+          ]
+        },
+        {
+          "n": 32,
+          "cond": "Good",
+          "status": "out",
+          "note": "",
+          "printed": false,
+          "loan": "hmy88jkbvibs8x",
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            },
+            {
+              "d": "2026-12-28",
+              "act": "out",
+              "who": "Magnus Hathaway",
+              "cond": "",
+              "note": "due 4/30/2027"
+            }
+          ]
+        },
+        {
+          "n": 33,
+          "cond": "Good",
+          "status": "out",
+          "note": "",
+          "printed": false,
+          "loan": "hmy88jkbv5k7rt",
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            },
+            {
+              "d": "2026-12-28",
+              "act": "out",
+              "who": "Nikhil Brightwell",
+              "cond": "",
+              "note": "due 4/30/2027"
+            }
+          ]
+        },
+        {
+          "n": 34,
+          "cond": "Good",
+          "status": "out",
+          "note": "",
+          "printed": false,
+          "loan": "hmy88jkbv4x60z",
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            },
+            {
+              "d": "2026-12-28",
+              "act": "out",
+              "who": "Otis Kettering",
+              "cond": "",
+              "note": "due 4/30/2027"
+            }
+          ]
+        },
+        {
+          "n": 35,
+          "cond": "Good",
+          "status": "in",
+          "note": "",
+          "printed": false,
+          "loan": null,
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "n": 36,
+          "cond": "Good",
+          "status": "in",
+          "note": "",
+          "printed": false,
+          "loan": null,
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "n": 37,
+          "cond": "Good",
+          "status": "in",
+          "note": "",
+          "printed": false,
+          "loan": null,
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "n": 38,
+          "cond": "Good",
+          "status": "in",
+          "note": "",
+          "printed": false,
+          "loan": null,
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "n": 39,
+          "cond": "Good",
+          "status": "in",
+          "note": "",
+          "printed": false,
+          "loan": null,
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "n": 40,
+          "cond": "Good",
+          "status": "in",
+          "note": "",
+          "printed": false,
+          "loan": null,
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "n": 41,
+          "cond": "Good",
+          "status": "in",
+          "note": "",
+          "printed": false,
+          "loan": null,
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "n": 42,
+          "cond": "Good",
+          "status": "in",
+          "note": "",
+          "printed": false,
+          "loan": null,
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            }
+          ]
+        }
+      ],
+      "purchases": []
+    },
+    {
+      "id": "smct03",
+      "added": "2026-08-15T09:00:00.000Z",
+      "v": {
+        "hmy88jaoxf50ly": "Sing We and Chant It",
+        "hmy88jaoxq7t3l": "Thomas Morley",
+        "hmy88jaoxe8jr6": "SATB",
+        "hmy88jaoxkucuo": "A cappella",
+        "hmy88jaox3b3cx": "English",
+        "hmy88jaoxhu89b": "1:35",
+        "hmy88jaoxa1ru6": "24",
+        "hmy88jaoxcv2pj": [
+          "Spring",
+          "Festival"
+        ],
+        "hmy88jaox825mo": "Cabinet A",
+        "hmy88jaox38rcf": "Numbered"
+      },
+      "files": [],
+      "links": [],
+      "tid": "M000003",
+      "tidPrinted": false,
+      "copies": [
+        {
+          "n": 1,
+          "cond": "Good",
+          "status": "in",
+          "note": "",
+          "printed": false,
+          "loan": null,
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "cond": "Good",
+          "status": "in",
+          "note": "",
+          "printed": false,
+          "loan": null,
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "cond": "Good",
+          "status": "in",
+          "note": "",
+          "printed": false,
+          "loan": null,
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "cond": "Good",
+          "status": "in",
+          "note": "",
+          "printed": false,
+          "loan": null,
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "n": 5,
+          "cond": "Good",
+          "status": "in",
+          "note": "",
+          "printed": false,
+          "loan": null,
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "n": 6,
+          "cond": "Good",
+          "status": "in",
+          "note": "",
+          "printed": false,
+          "loan": null,
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "n": 7,
+          "cond": "Good",
+          "status": "in",
+          "note": "",
+          "printed": false,
+          "loan": null,
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "n": 8,
+          "cond": "Good",
+          "status": "in",
+          "note": "",
+          "printed": false,
+          "loan": null,
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "n": 9,
+          "cond": "Good",
+          "status": "in",
+          "note": "",
+          "printed": false,
+          "loan": null,
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "n": 10,
+          "cond": "Good",
+          "status": "in",
+          "note": "",
+          "printed": false,
+          "loan": null,
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "n": 11,
+          "cond": "Good",
+          "status": "in",
+          "note": "",
+          "printed": false,
+          "loan": null,
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "n": 12,
+          "cond": "Good",
+          "status": "in",
+          "note": "",
+          "printed": false,
+          "loan": null,
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "n": 13,
+          "cond": "Good",
+          "status": "in",
+          "note": "",
+          "printed": false,
+          "loan": null,
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "n": 14,
+          "cond": "Good",
+          "status": "in",
+          "note": "",
+          "printed": false,
+          "loan": null,
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "n": 15,
+          "cond": "Good",
+          "status": "in",
+          "note": "",
+          "printed": false,
+          "loan": null,
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "n": 16,
+          "cond": "Good",
+          "status": "in",
+          "note": "",
+          "printed": false,
+          "loan": null,
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "n": 17,
+          "cond": "Good",
+          "status": "in",
+          "note": "",
+          "printed": false,
+          "loan": null,
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "n": 18,
+          "cond": "Good",
+          "status": "in",
+          "note": "",
+          "printed": false,
+          "loan": null,
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "n": 19,
+          "cond": "Good",
+          "status": "in",
+          "note": "",
+          "printed": false,
+          "loan": null,
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "n": 20,
+          "cond": "Good",
+          "status": "in",
+          "note": "",
+          "printed": false,
+          "loan": null,
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "n": 21,
+          "cond": "Good",
+          "status": "in",
+          "note": "",
+          "printed": false,
+          "loan": null,
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "n": 22,
+          "cond": "Good",
+          "status": "in",
+          "note": "",
+          "printed": false,
+          "loan": null,
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "n": 23,
+          "cond": "Good",
+          "status": "in",
+          "note": "",
+          "printed": false,
+          "loan": null,
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "n": 24,
+          "cond": "Good",
+          "status": "in",
+          "note": "",
+          "printed": false,
+          "loan": null,
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            }
+          ]
+        }
+      ],
+      "purchases": []
+    },
+    {
+      "id": "smct04",
+      "added": "2026-08-15T09:00:00.000Z",
+      "v": {
+        "hmy88jaoxf50ly": "Now Is the Month of Maying",
+        "hmy88jaoxq7t3l": "Thomas Morley",
+        "hmy88jaoxe8jr6": "SATB",
+        "hmy88jaoxkucuo": "A cappella",
+        "hmy88jaox3b3cx": "English",
+        "hmy88jaoxhu89b": "1:50",
+        "hmy88jaoxa1ru6": "24",
+        "hmy88jaoxcv2pj": [
+          "Spring",
+          "Festival"
+        ],
+        "hmy88jaox825mo": "Cabinet A",
+        "hmy88jaox38rcf": "Numbered"
+      },
+      "files": [],
+      "links": [],
+      "tid": "M000004",
+      "tidPrinted": false,
+      "copies": [
+        {
+          "n": 1,
+          "cond": "Good",
+          "status": "in",
+          "note": "",
+          "printed": false,
+          "loan": null,
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "cond": "Good",
+          "status": "in",
+          "note": "",
+          "printed": false,
+          "loan": null,
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "cond": "Good",
+          "status": "in",
+          "note": "",
+          "printed": false,
+          "loan": null,
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "cond": "Good",
+          "status": "in",
+          "note": "",
+          "printed": false,
+          "loan": null,
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "n": 5,
+          "cond": "Good",
+          "status": "in",
+          "note": "",
+          "printed": false,
+          "loan": null,
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "n": 6,
+          "cond": "Good",
+          "status": "in",
+          "note": "",
+          "printed": false,
+          "loan": null,
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "n": 7,
+          "cond": "Good",
+          "status": "in",
+          "note": "",
+          "printed": false,
+          "loan": null,
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "n": 8,
+          "cond": "Good",
+          "status": "in",
+          "note": "",
+          "printed": false,
+          "loan": null,
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "n": 9,
+          "cond": "Good",
+          "status": "in",
+          "note": "",
+          "printed": false,
+          "loan": null,
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "n": 10,
+          "cond": "Good",
+          "status": "in",
+          "note": "",
+          "printed": false,
+          "loan": null,
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "n": 11,
+          "cond": "Good",
+          "status": "in",
+          "note": "",
+          "printed": false,
+          "loan": null,
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "n": 12,
+          "cond": "Good",
+          "status": "in",
+          "note": "",
+          "printed": false,
+          "loan": null,
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "n": 13,
+          "cond": "Good",
+          "status": "in",
+          "note": "",
+          "printed": false,
+          "loan": null,
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "n": 14,
+          "cond": "Good",
+          "status": "in",
+          "note": "",
+          "printed": false,
+          "loan": null,
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "n": 15,
+          "cond": "Good",
+          "status": "in",
+          "note": "",
+          "printed": false,
+          "loan": null,
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "n": 16,
+          "cond": "Good",
+          "status": "in",
+          "note": "",
+          "printed": false,
+          "loan": null,
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "n": 17,
+          "cond": "Good",
+          "status": "in",
+          "note": "",
+          "printed": false,
+          "loan": null,
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "n": 18,
+          "cond": "Good",
+          "status": "in",
+          "note": "",
+          "printed": false,
+          "loan": null,
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "n": 19,
+          "cond": "Good",
+          "status": "in",
+          "note": "",
+          "printed": false,
+          "loan": null,
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "n": 20,
+          "cond": "Good",
+          "status": "in",
+          "note": "",
+          "printed": false,
+          "loan": null,
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "n": 21,
+          "cond": "Good",
+          "status": "in",
+          "note": "",
+          "printed": false,
+          "loan": null,
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "n": 22,
+          "cond": "Good",
+          "status": "in",
+          "note": "",
+          "printed": false,
+          "loan": null,
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "n": 23,
+          "cond": "Good",
+          "status": "in",
+          "note": "",
+          "printed": false,
+          "loan": null,
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "n": 24,
+          "cond": "Good",
+          "status": "in",
+          "note": "",
+          "printed": false,
+          "loan": null,
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            }
+          ]
+        }
+      ],
+      "purchases": []
+    },
+    {
+      "id": "smct05",
+      "added": "2026-08-15T09:00:00.000Z",
+      "v": {
+        "hmy88jaoxf50ly": "Fair Phyllis",
+        "hmy88jaoxq7t3l": "John Farmer",
+        "hmy88jaoxe8jr6": "SATB",
+        "hmy88jaoxkucuo": "A cappella",
+        "hmy88jaox3b3cx": "English",
+        "hmy88jaoxhu89b": "1:25",
+        "hmy88jaoxa1ru6": "20",
+        "hmy88jaoxcv2pj": [
+          "Festival"
+        ],
+        "hmy88jaox825mo": "Cabinet A",
+        "hmy88jaox38rcf": "Numbered"
+      },
+      "files": [],
+      "links": [],
+      "tid": "M000005",
+      "tidPrinted": false,
+      "copies": [
+        {
+          "n": 1,
+          "cond": "Good",
+          "status": "in",
+          "note": "",
+          "printed": false,
+          "loan": null,
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "cond": "Good",
+          "status": "in",
+          "note": "",
+          "printed": false,
+          "loan": null,
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "cond": "Good",
+          "status": "in",
+          "note": "",
+          "printed": false,
+          "loan": null,
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "cond": "Good",
+          "status": "in",
+          "note": "",
+          "printed": false,
+          "loan": null,
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "n": 5,
+          "cond": "Good",
+          "status": "in",
+          "note": "",
+          "printed": false,
+          "loan": null,
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "n": 6,
+          "cond": "Good",
+          "status": "in",
+          "note": "",
+          "printed": false,
+          "loan": null,
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "n": 7,
+          "cond": "Good",
+          "status": "in",
+          "note": "",
+          "printed": false,
+          "loan": null,
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "n": 8,
+          "cond": "Good",
+          "status": "in",
+          "note": "",
+          "printed": false,
+          "loan": null,
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "n": 9,
+          "cond": "Good",
+          "status": "in",
+          "note": "",
+          "printed": false,
+          "loan": null,
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "n": 10,
+          "cond": "Good",
+          "status": "in",
+          "note": "",
+          "printed": false,
+          "loan": null,
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "n": 11,
+          "cond": "Good",
+          "status": "in",
+          "note": "",
+          "printed": false,
+          "loan": null,
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "n": 12,
+          "cond": "Good",
+          "status": "in",
+          "note": "",
+          "printed": false,
+          "loan": null,
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "n": 13,
+          "cond": "Good",
+          "status": "in",
+          "note": "",
+          "printed": false,
+          "loan": null,
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "n": 14,
+          "cond": "Good",
+          "status": "in",
+          "note": "",
+          "printed": false,
+          "loan": null,
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "n": 15,
+          "cond": "Good",
+          "status": "in",
+          "note": "",
+          "printed": false,
+          "loan": null,
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "n": 16,
+          "cond": "Good",
+          "status": "in",
+          "note": "",
+          "printed": false,
+          "loan": null,
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "n": 17,
+          "cond": "Good",
+          "status": "in",
+          "note": "",
+          "printed": false,
+          "loan": null,
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "n": 18,
+          "cond": "Good",
+          "status": "in",
+          "note": "",
+          "printed": false,
+          "loan": null,
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "n": 19,
+          "cond": "Good",
+          "status": "in",
+          "note": "",
+          "printed": false,
+          "loan": null,
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "n": 20,
+          "cond": "Good",
+          "status": "in",
+          "note": "",
+          "printed": false,
+          "loan": null,
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            }
+          ]
+        }
+      ],
+      "purchases": []
+    },
+    {
+      "id": "smct06",
+      "added": "2026-08-15T09:00:00.000Z",
+      "v": {
+        "hmy88jaoxf50ly": "Ave verum corpus",
+        "hmy88jaoxq7t3l": "W. A. Mozart",
+        "hmy88jaoxe8jr6": "SATB",
+        "hmy88jaoxkucuo": "Organ",
+        "hmy88jaox3b3cx": "Latin",
+        "hmy88jaoxhu89b": "3:05",
+        "hmy88jaoxa1ru6": "45",
+        "hmy88jaoxcv2pj": [
+          "Sacred",
+          "Festival"
+        ],
+        "hmy88jaox825mo": "Cabinet A",
+        "hmy88jaox38rcf": "Numbered"
+      },
+      "files": [],
+      "links": [],
+      "tid": "M000006",
+      "tidPrinted": false,
+      "copies": [
+        {
+          "n": 1,
+          "cond": "Good",
+          "status": "in",
+          "note": "",
+          "printed": false,
+          "loan": null,
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "cond": "Good",
+          "status": "in",
+          "note": "",
+          "printed": false,
+          "loan": null,
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "cond": "Good",
+          "status": "in",
+          "note": "",
+          "printed": false,
+          "loan": null,
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "cond": "Good",
+          "status": "in",
+          "note": "",
+          "printed": false,
+          "loan": null,
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "n": 5,
+          "cond": "Good",
+          "status": "in",
+          "note": "",
+          "printed": false,
+          "loan": null,
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "n": 6,
+          "cond": "Good",
+          "status": "in",
+          "note": "",
+          "printed": false,
+          "loan": null,
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "n": 7,
+          "cond": "Good",
+          "status": "in",
+          "note": "",
+          "printed": false,
+          "loan": null,
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "n": 8,
+          "cond": "Good",
+          "status": "in",
+          "note": "",
+          "printed": false,
+          "loan": null,
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "n": 9,
+          "cond": "Good",
+          "status": "in",
+          "note": "",
+          "printed": false,
+          "loan": null,
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "n": 10,
+          "cond": "Good",
+          "status": "in",
+          "note": "",
+          "printed": false,
+          "loan": null,
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "n": 11,
+          "cond": "Good",
+          "status": "in",
+          "note": "",
+          "printed": false,
+          "loan": null,
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "n": 12,
+          "cond": "Good",
+          "status": "in",
+          "note": "",
+          "printed": false,
+          "loan": null,
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "n": 13,
+          "cond": "Good",
+          "status": "in",
+          "note": "",
+          "printed": false,
+          "loan": null,
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "n": 14,
+          "cond": "Good",
+          "status": "in",
+          "note": "",
+          "printed": false,
+          "loan": null,
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "n": 15,
+          "cond": "Good",
+          "status": "in",
+          "note": "",
+          "printed": false,
+          "loan": null,
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "n": 16,
+          "cond": "Good",
+          "status": "in",
+          "note": "",
+          "printed": false,
+          "loan": null,
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "n": 17,
+          "cond": "Good",
+          "status": "in",
+          "note": "",
+          "printed": false,
+          "loan": null,
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "n": 18,
+          "cond": "Good",
+          "status": "in",
+          "note": "",
+          "printed": false,
+          "loan": null,
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "n": 19,
+          "cond": "Good",
+          "status": "in",
+          "note": "",
+          "printed": false,
+          "loan": null,
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "n": 20,
+          "cond": "Good",
+          "status": "in",
+          "note": "",
+          "printed": false,
+          "loan": null,
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "n": 21,
+          "cond": "Good",
+          "status": "in",
+          "note": "",
+          "printed": false,
+          "loan": null,
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "n": 22,
+          "cond": "Good",
+          "status": "in",
+          "note": "",
+          "printed": false,
+          "loan": null,
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "n": 23,
+          "cond": "Good",
+          "status": "in",
+          "note": "",
+          "printed": false,
+          "loan": null,
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "n": 24,
+          "cond": "Good",
+          "status": "in",
+          "note": "",
+          "printed": false,
+          "loan": null,
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "n": 25,
+          "cond": "Good",
+          "status": "in",
+          "note": "",
+          "printed": false,
+          "loan": null,
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "n": 26,
+          "cond": "Good",
+          "status": "in",
+          "note": "",
+          "printed": false,
+          "loan": null,
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "n": 27,
+          "cond": "Good",
+          "status": "in",
+          "note": "",
+          "printed": false,
+          "loan": null,
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "n": 28,
+          "cond": "Good",
+          "status": "in",
+          "note": "",
+          "printed": false,
+          "loan": null,
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "n": 29,
+          "cond": "Good",
+          "status": "in",
+          "note": "",
+          "printed": false,
+          "loan": null,
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "n": 30,
+          "cond": "Good",
+          "status": "in",
+          "note": "",
+          "printed": false,
+          "loan": null,
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "n": 31,
+          "cond": "Good",
+          "status": "in",
+          "note": "",
+          "printed": false,
+          "loan": null,
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "n": 32,
+          "cond": "Good",
+          "status": "in",
+          "note": "",
+          "printed": false,
+          "loan": null,
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "n": 33,
+          "cond": "Good",
+          "status": "in",
+          "note": "",
+          "printed": false,
+          "loan": null,
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "n": 34,
+          "cond": "Good",
+          "status": "in",
+          "note": "",
+          "printed": false,
+          "loan": null,
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "n": 35,
+          "cond": "Good",
+          "status": "in",
+          "note": "",
+          "printed": false,
+          "loan": null,
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "n": 36,
+          "cond": "Good",
+          "status": "in",
+          "note": "",
+          "printed": false,
+          "loan": null,
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "n": 37,
+          "cond": "Good",
+          "status": "in",
+          "note": "",
+          "printed": false,
+          "loan": null,
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "n": 38,
+          "cond": "Good",
+          "status": "in",
+          "note": "",
+          "printed": false,
+          "loan": null,
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "n": 39,
+          "cond": "Good",
+          "status": "in",
+          "note": "",
+          "printed": false,
+          "loan": null,
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "n": 40,
+          "cond": "Good",
+          "status": "in",
+          "note": "",
+          "printed": false,
+          "loan": null,
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "n": 41,
+          "cond": "Good",
+          "status": "in",
+          "note": "",
+          "printed": false,
+          "loan": null,
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "n": 42,
+          "cond": "Good",
+          "status": "in",
+          "note": "",
+          "printed": false,
+          "loan": null,
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "n": 43,
+          "cond": "Good",
+          "status": "in",
+          "note": "",
+          "printed": false,
+          "loan": null,
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "n": 44,
+          "cond": "Good",
+          "status": "in",
+          "note": "",
+          "printed": false,
+          "loan": null,
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "n": 45,
+          "cond": "Good",
+          "status": "in",
+          "note": "",
+          "printed": false,
+          "loan": null,
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            }
+          ]
+        }
+      ],
+      "purchases": []
+    },
+    {
+      "id": "smct07",
+      "added": "2026-08-15T09:00:00.000Z",
+      "v": {
+        "hmy88jaoxf50ly": "Locus iste",
+        "hmy88jaoxq7t3l": "Anton Bruckner",
+        "hmy88jaoxe8jr6": "SATB",
+        "hmy88jaoxkucuo": "A cappella",
+        "hmy88jaox3b3cx": "Latin",
+        "hmy88jaoxhu89b": "2:50",
+        "hmy88jaoxa1ru6": "38",
+        "hmy88jaoxcv2pj": [
+          "Sacred",
+          "Festival"
+        ],
+        "hmy88jaox825mo": "Cabinet A",
+        "hmy88jaox38rcf": "Numbered"
+      },
+      "files": [],
+      "links": [],
+      "tid": "M000007",
+      "tidPrinted": false,
+      "copies": [
+        {
+          "n": 1,
+          "cond": "Good",
+          "status": "in",
+          "note": "",
+          "printed": false,
+          "loan": null,
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "cond": "Good",
+          "status": "in",
+          "note": "",
+          "printed": false,
+          "loan": null,
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "cond": "Good",
+          "status": "in",
+          "note": "",
+          "printed": false,
+          "loan": null,
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "cond": "Good",
+          "status": "in",
+          "note": "",
+          "printed": false,
+          "loan": null,
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "n": 5,
+          "cond": "Good",
+          "status": "in",
+          "note": "",
+          "printed": false,
+          "loan": null,
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "n": 6,
+          "cond": "Good",
+          "status": "in",
+          "note": "",
+          "printed": false,
+          "loan": null,
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "n": 7,
+          "cond": "Good",
+          "status": "in",
+          "note": "",
+          "printed": false,
+          "loan": null,
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "n": 8,
+          "cond": "Good",
+          "status": "in",
+          "note": "",
+          "printed": false,
+          "loan": null,
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "n": 9,
+          "cond": "Good",
+          "status": "in",
+          "note": "",
+          "printed": false,
+          "loan": null,
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "n": 10,
+          "cond": "Good",
+          "status": "in",
+          "note": "",
+          "printed": false,
+          "loan": null,
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "n": 11,
+          "cond": "Good",
+          "status": "in",
+          "note": "",
+          "printed": false,
+          "loan": null,
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "n": 12,
+          "cond": "Good",
+          "status": "in",
+          "note": "",
+          "printed": false,
+          "loan": null,
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "n": 13,
+          "cond": "Good",
+          "status": "in",
+          "note": "",
+          "printed": false,
+          "loan": null,
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "n": 14,
+          "cond": "Good",
+          "status": "in",
+          "note": "",
+          "printed": false,
+          "loan": null,
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "n": 15,
+          "cond": "Good",
+          "status": "in",
+          "note": "",
+          "printed": false,
+          "loan": null,
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "n": 16,
+          "cond": "Good",
+          "status": "in",
+          "note": "",
+          "printed": false,
+          "loan": null,
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "n": 17,
+          "cond": "Good",
+          "status": "in",
+          "note": "",
+          "printed": false,
+          "loan": null,
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "n": 18,
+          "cond": "Good",
+          "status": "in",
+          "note": "",
+          "printed": false,
+          "loan": null,
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "n": 19,
+          "cond": "Good",
+          "status": "in",
+          "note": "",
+          "printed": false,
+          "loan": null,
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "n": 20,
+          "cond": "Good",
+          "status": "in",
+          "note": "",
+          "printed": false,
+          "loan": null,
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "n": 21,
+          "cond": "Good",
+          "status": "in",
+          "note": "",
+          "printed": false,
+          "loan": null,
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "n": 22,
+          "cond": "Good",
+          "status": "in",
+          "note": "",
+          "printed": false,
+          "loan": null,
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "n": 23,
+          "cond": "Good",
+          "status": "in",
+          "note": "",
+          "printed": false,
+          "loan": null,
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "n": 24,
+          "cond": "Good",
+          "status": "in",
+          "note": "",
+          "printed": false,
+          "loan": null,
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "n": 25,
+          "cond": "Good",
+          "status": "in",
+          "note": "",
+          "printed": false,
+          "loan": null,
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "n": 26,
+          "cond": "Good",
+          "status": "in",
+          "note": "",
+          "printed": false,
+          "loan": null,
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "n": 27,
+          "cond": "Good",
+          "status": "in",
+          "note": "",
+          "printed": false,
+          "loan": null,
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "n": 28,
+          "cond": "Good",
+          "status": "in",
+          "note": "",
+          "printed": false,
+          "loan": null,
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "n": 29,
+          "cond": "Good",
+          "status": "in",
+          "note": "",
+          "printed": false,
+          "loan": null,
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "n": 30,
+          "cond": "Good",
+          "status": "in",
+          "note": "",
+          "printed": false,
+          "loan": null,
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "n": 31,
+          "cond": "Good",
+          "status": "in",
+          "note": "",
+          "printed": false,
+          "loan": null,
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "n": 32,
+          "cond": "Good",
+          "status": "in",
+          "note": "",
+          "printed": false,
+          "loan": null,
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "n": 33,
+          "cond": "Good",
+          "status": "in",
+          "note": "",
+          "printed": false,
+          "loan": null,
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "n": 34,
+          "cond": "Good",
+          "status": "in",
+          "note": "",
+          "printed": false,
+          "loan": null,
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "n": 35,
+          "cond": "Good",
+          "status": "in",
+          "note": "",
+          "printed": false,
+          "loan": null,
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "n": 36,
+          "cond": "Good",
+          "status": "in",
+          "note": "",
+          "printed": false,
+          "loan": null,
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "n": 37,
+          "cond": "Good",
+          "status": "in",
+          "note": "",
+          "printed": false,
+          "loan": null,
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "n": 38,
+          "cond": "Good",
+          "status": "in",
+          "note": "",
+          "printed": false,
+          "loan": null,
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            }
+          ]
+        }
+      ],
+      "purchases": []
+    },
+    {
+      "id": "smct08",
+      "added": "2026-08-15T09:00:00.000Z",
+      "v": {
+        "hmy88jaoxf50ly": "How Can I Keep from Singing",
+        "hmy88jaoxq7t3l": "Robert Lowry",
+        "hmy88jaoxe8jr6": "SATB",
+        "hmy88jaoxkucuo": "Piano",
+        "hmy88jaox3b3cx": "English",
+        "hmy88jaoxhu89b": "3:20",
+        "hmy88jaoxa1ru6": "44",
+        "hmy88jaoxcv2pj": [
+          "Spring"
+        ],
+        "hmy88jaox825mo": "Cabinet A",
+        "hmy88jaox38rcf": "Numbered"
+      },
+      "files": [],
+      "links": [],
+      "tid": "M000008",
+      "tidPrinted": false,
+      "copies": [
+        {
+          "n": 1,
+          "cond": "Good",
+          "status": "in",
+          "note": "",
+          "printed": false,
+          "loan": null,
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "cond": "Good",
+          "status": "in",
+          "note": "",
+          "printed": false,
+          "loan": null,
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "cond": "Good",
+          "status": "in",
+          "note": "",
+          "printed": false,
+          "loan": null,
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "cond": "Good",
+          "status": "in",
+          "note": "",
+          "printed": false,
+          "loan": null,
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "n": 5,
+          "cond": "Good",
+          "status": "in",
+          "note": "",
+          "printed": false,
+          "loan": null,
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "n": 6,
+          "cond": "Good",
+          "status": "in",
+          "note": "",
+          "printed": false,
+          "loan": null,
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "n": 7,
+          "cond": "Good",
+          "status": "in",
+          "note": "",
+          "printed": false,
+          "loan": null,
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "n": 8,
+          "cond": "Good",
+          "status": "in",
+          "note": "",
+          "printed": false,
+          "loan": null,
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "n": 9,
+          "cond": "Good",
+          "status": "in",
+          "note": "",
+          "printed": false,
+          "loan": null,
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "n": 10,
+          "cond": "Good",
+          "status": "in",
+          "note": "",
+          "printed": false,
+          "loan": null,
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "n": 11,
+          "cond": "Good",
+          "status": "in",
+          "note": "",
+          "printed": false,
+          "loan": null,
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "n": 12,
+          "cond": "Good",
+          "status": "in",
+          "note": "",
+          "printed": false,
+          "loan": null,
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "n": 13,
+          "cond": "Good",
+          "status": "in",
+          "note": "",
+          "printed": false,
+          "loan": null,
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "n": 14,
+          "cond": "Good",
+          "status": "in",
+          "note": "",
+          "printed": false,
+          "loan": null,
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "n": 15,
+          "cond": "Good",
+          "status": "in",
+          "note": "",
+          "printed": false,
+          "loan": null,
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "n": 16,
+          "cond": "Good",
+          "status": "in",
+          "note": "",
+          "printed": false,
+          "loan": null,
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "n": 17,
+          "cond": "Good",
+          "status": "in",
+          "note": "",
+          "printed": false,
+          "loan": null,
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "n": 18,
+          "cond": "Good",
+          "status": "in",
+          "note": "",
+          "printed": false,
+          "loan": null,
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "n": 19,
+          "cond": "Good",
+          "status": "in",
+          "note": "",
+          "printed": false,
+          "loan": null,
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "n": 20,
+          "cond": "Good",
+          "status": "in",
+          "note": "",
+          "printed": false,
+          "loan": null,
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "n": 21,
+          "cond": "Good",
+          "status": "in",
+          "note": "",
+          "printed": false,
+          "loan": null,
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "n": 22,
+          "cond": "Good",
+          "status": "in",
+          "note": "",
+          "printed": false,
+          "loan": null,
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "n": 23,
+          "cond": "Good",
+          "status": "in",
+          "note": "",
+          "printed": false,
+          "loan": null,
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "n": 24,
+          "cond": "Good",
+          "status": "in",
+          "note": "",
+          "printed": false,
+          "loan": null,
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "n": 25,
+          "cond": "Good",
+          "status": "in",
+          "note": "",
+          "printed": false,
+          "loan": null,
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "n": 26,
+          "cond": "Good",
+          "status": "in",
+          "note": "",
+          "printed": false,
+          "loan": null,
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "n": 27,
+          "cond": "Good",
+          "status": "in",
+          "note": "",
+          "printed": false,
+          "loan": null,
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "n": 28,
+          "cond": "Good",
+          "status": "in",
+          "note": "",
+          "printed": false,
+          "loan": null,
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "n": 29,
+          "cond": "Good",
+          "status": "in",
+          "note": "",
+          "printed": false,
+          "loan": null,
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "n": 30,
+          "cond": "Good",
+          "status": "in",
+          "note": "",
+          "printed": false,
+          "loan": null,
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "n": 31,
+          "cond": "Good",
+          "status": "in",
+          "note": "",
+          "printed": false,
+          "loan": null,
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "n": 32,
+          "cond": "Good",
+          "status": "in",
+          "note": "",
+          "printed": false,
+          "loan": null,
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "n": 33,
+          "cond": "Good",
+          "status": "in",
+          "note": "",
+          "printed": false,
+          "loan": null,
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "n": 34,
+          "cond": "Good",
+          "status": "in",
+          "note": "",
+          "printed": false,
+          "loan": null,
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "n": 35,
+          "cond": "Good",
+          "status": "in",
+          "note": "",
+          "printed": false,
+          "loan": null,
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "n": 36,
+          "cond": "Good",
+          "status": "in",
+          "note": "",
+          "printed": false,
+          "loan": null,
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "n": 37,
+          "cond": "Good",
+          "status": "in",
+          "note": "",
+          "printed": false,
+          "loan": null,
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "n": 38,
+          "cond": "Good",
+          "status": "in",
+          "note": "",
+          "printed": false,
+          "loan": null,
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "n": 39,
+          "cond": "Good",
+          "status": "in",
+          "note": "",
+          "printed": false,
+          "loan": null,
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "n": 40,
+          "cond": "Good",
+          "status": "in",
+          "note": "",
+          "printed": false,
+          "loan": null,
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "n": 41,
+          "cond": "Good",
+          "status": "in",
+          "note": "",
+          "printed": false,
+          "loan": null,
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "n": 42,
+          "cond": "Good",
+          "status": "in",
+          "note": "",
+          "printed": false,
+          "loan": null,
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "n": 43,
+          "cond": "Good",
+          "status": "in",
+          "note": "",
+          "printed": false,
+          "loan": null,
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "n": 44,
+          "cond": "Good",
+          "status": "in",
+          "note": "",
+          "printed": false,
+          "loan": null,
+          "log": [
+            {
+              "d": "2026-12-28",
+              "act": "added",
+              "who": "",
+              "cond": "",
+              "note": ""
+            }
+          ]
+        }
+      ],
+      "purchases": []
+    },
+    {
+      "id": "smct09",
+      "added": "2026-08-15T09:00:00.000Z",
+      "v": {
+        "hmy88jaoxf50ly": "Danny Boy",
+        "hmy88jaoxq7t3l": "Irish air",
+        "hmy88jaoxe8jr6": "TTBB",
+        "hmy88jaoxkucuo": "A cappella",
+        "hmy88jaox3b3cx": "English",
+        "hmy88jaoxhu89b": "3:30",
+        "hmy88jaoxa1ru6": "22",
+        "hmy88jaoxcv2pj": [
+          "Spring"
+        ],
+        "hmy88jaox825mo": "Cabinet A",
+        "hmy88jaox38rcf": "Count only"
+      },
+      "files": [],
+      "links": [],
+      "tid": "M000009",
+      "tidPrinted": false,
+      "copies": [],
+      "purchases": []
+    },
+    {
+      "id": "smct10",
+      "added": "2026-08-15T09:00:00.000Z",
+      "v": {
+        "hmy88jaoxf50ly": "The Water Is Wide",
+        "hmy88jaoxq7t3l": "Scottish folk song",
+        "hmy88jaoxe8jr6": "SSA",
+        "hmy88jaoxkucuo": "Piano",
+        "hmy88jaox3b3cx": "English",
+        "hmy88jaoxhu89b": "3:10",
+        "hmy88jaoxa1ru6": "28",
+        "hmy88jaoxcv2pj": [
+          "Spring"
+        ],
+        "hmy88jaox825mo": "Cabinet B",
+        "hmy88jaox38rcf": "Count only"
+      },
+      "files": [],
+      "links": [],
+      "tid": "M000010",
+      "tidPrinted": false,
+      "copies": [],
+      "purchases": []
+    },
+    {
+      "id": "smct11",
+      "added": "2026-08-15T09:00:00.000Z",
+      "v": {
+        "hmy88jaoxf50ly": "Simple Gifts",
+        "hmy88jaoxq7t3l": "Joseph Brackett",
+        "hmy88jaoxe8jr6": "SATB",
+        "hmy88jaoxkucuo": "Piano",
+        "hmy88jaox3b3cx": "English",
+        "hmy88jaoxhu89b": "2:20",
+        "hmy88jaoxa1ru6": "40",
+        "hmy88jaoxcv2pj": [
+          "Fall"
+        ],
+        "hmy88jaox825mo": "Cabinet B",
+        "hmy88jaox38rcf": "Count only"
+      },
+      "files": [],
+      "links": [],
+      "tid": "M000011",
+      "tidPrinted": false,
+      "copies": [],
+      "purchases": []
+    },
+    {
+      "id": "smct12",
+      "added": "2026-08-15T09:00:00.000Z",
+      "v": {
+        "hmy88jaoxf50ly": "For the Beauty of the Earth",
+        "hmy88jaoxq7t3l": "Conrad Kocher",
+        "hmy88jaoxe8jr6": "SATB",
+        "hmy88jaoxkucuo": "Piano",
+        "hmy88jaox3b3cx": "English",
+        "hmy88jaoxhu89b": "2:45",
+        "hmy88jaoxa1ru6": "36",
+        "hmy88jaoxcv2pj": [
+          "Fall",
+          "Sacred"
+        ],
+        "hmy88jaox825mo": "Cabinet B",
+        "hmy88jaox38rcf": "Count only"
+      },
+      "files": [],
+      "links": [],
+      "tid": "M000012",
+      "tidPrinted": false,
+      "copies": [],
+      "purchases": []
+    },
+    {
+      "id": "smct13",
+      "added": "2026-08-15T09:00:00.000Z",
+      "v": {
+        "hmy88jaoxf50ly": "Come, Ye Thankful People",
+        "hmy88jaoxq7t3l": "George Elvey",
+        "hmy88jaoxe8jr6": "SATB",
+        "hmy88jaoxkucuo": "Organ",
+        "hmy88jaox3b3cx": "English",
+        "hmy88jaoxhu89b": "2:30",
+        "hmy88jaoxa1ru6": "35",
+        "hmy88jaoxcv2pj": [
+          "Fall"
+        ],
+        "hmy88jaox825mo": "Cabinet B",
+        "hmy88jaox38rcf": "Count only"
+      },
+      "files": [],
+      "links": [],
+      "tid": "M000013",
+      "tidPrinted": false,
+      "copies": [],
+      "purchases": []
+    },
+    {
+      "id": "smct14",
+      "added": "2026-08-15T09:00:00.000Z",
+      "v": {
+        "hmy88jaoxf50ly": "Dona nobis pacem",
+        "hmy88jaoxq7t3l": "Traditional round",
+        "hmy88jaoxe8jr6": "3-part",
+        "hmy88jaoxkucuo": "A cappella",
+        "hmy88jaox3b3cx": "Latin",
+        "hmy88jaoxhu89b": "2:10",
+        "hmy88jaoxa1ru6": "50",
+        "hmy88jaoxcv2pj": [
+          "Fall",
+          "Sacred"
+        ],
+        "hmy88jaox825mo": "Cabinet B",
+        "hmy88jaox38rcf": "Count only"
+      },
+      "files": [],
+      "links": [],
+      "tid": "M000014",
+      "tidPrinted": false,
+      "copies": [],
+      "purchases": []
+    },
+    {
+      "id": "smct15",
+      "added": "2026-08-15T09:00:00.000Z",
+      "v": {
+        "hmy88jaoxf50ly": "Carol of the Bells",
+        "hmy88jaoxq7t3l": "Mykola Leontovych",
+        "hmy88jaoxe8jr6": "SATB",
+        "hmy88jaoxkucuo": "A cappella",
+        "hmy88jaox3b3cx": "English",
+        "hmy88jaoxhu89b": "1:30",
+        "hmy88jaoxa1ru6": "40",
+        "hmy88jaoxcv2pj": [
+          "Holiday"
+        ],
+        "hmy88jaox825mo": "Cabinet B",
+        "hmy88jaox38rcf": "Count only"
+      },
+      "files": [],
+      "links": [],
+      "tid": "M000015",
+      "tidPrinted": false,
+      "copies": [],
+      "purchases": []
+    },
+    {
+      "id": "smct16",
+      "added": "2026-08-15T09:00:00.000Z",
+      "v": {
+        "hmy88jaoxf50ly": "In the Bleak Midwinter",
+        "hmy88jaoxq7t3l": "Gustav Holst",
+        "hmy88jaoxe8jr6": "SATB",
+        "hmy88jaoxkucuo": "Organ",
+        "hmy88jaox3b3cx": "English",
+        "hmy88jaoxhu89b": "3:35",
+        "hmy88jaoxa1ru6": "42",
+        "hmy88jaoxcv2pj": [
+          "Holiday",
+          "Winter"
+        ],
+        "hmy88jaox825mo": "Cabinet B",
+        "hmy88jaox38rcf": "Count only"
+      },
+      "files": [],
+      "links": [],
+      "tid": "M000016",
+      "tidPrinted": false,
+      "copies": [],
+      "purchases": []
+    },
+    {
+      "id": "smct17",
+      "added": "2026-08-15T09:00:00.000Z",
+      "v": {
+        "hmy88jaoxf50ly": "Riu, riu, chiu",
+        "hmy88jaoxq7t3l": "Spanish villancico",
+        "hmy88jaoxe8jr6": "SATB",
+        "hmy88jaoxkucuo": "A cappella",
+        "hmy88jaox3b3cx": "Spanish",
+        "hmy88jaoxhu89b": "2:15",
+        "hmy88jaoxa1ru6": "30",
+        "hmy88jaoxcv2pj": [
+          "Holiday"
+        ],
+        "hmy88jaox825mo": "Cabinet B",
+        "hmy88jaox38rcf": "Count only"
+      },
+      "files": [],
+      "links": [],
+      "tid": "M000017",
+      "tidPrinted": false,
+      "copies": [],
+      "purchases": []
+    },
+    {
+      "id": "smct18",
+      "added": "2026-08-15T09:00:00.000Z",
+      "v": {
+        "hmy88jaoxf50ly": "Lo, How a Rose",
+        "hmy88jaoxq7t3l": "Michael Praetorius",
+        "hmy88jaoxe8jr6": "SATB",
+        "hmy88jaoxkucuo": "A cappella",
+        "hmy88jaox3b3cx": "English",
+        "hmy88jaoxhu89b": "2:25",
+        "hmy88jaoxa1ru6": "40",
+        "hmy88jaoxcv2pj": [
+          "Holiday"
+        ],
+        "hmy88jaox825mo": "Cabinet B",
+        "hmy88jaox38rcf": "Count only"
+      },
+      "files": [],
+      "links": [],
+      "tid": "M000018",
+      "tidPrinted": false,
+      "copies": [],
+      "purchases": []
+    },
+    {
+      "id": "smct19",
+      "added": "2026-08-15T09:00:00.000Z",
+      "v": {
+        "hmy88jaoxf50ly": "Loch Lomond",
+        "hmy88jaoxq7t3l": "Scottish folk song",
+        "hmy88jaoxe8jr6": "SATB",
+        "hmy88jaoxkucuo": "Piano",
+        "hmy88jaox3b3cx": "English",
+        "hmy88jaoxhu89b": "3:00",
+        "hmy88jaoxa1ru6": "34",
+        "hmy88jaoxcv2pj": [
+          "Spring"
+        ],
+        "hmy88jaox825mo": "Cabinet C",
+        "hmy88jaox38rcf": "Count only"
+      },
+      "files": [],
+      "links": [],
+      "tid": "M000019",
+      "tidPrinted": false,
+      "copies": [],
+      "purchases": []
+    },
+    {
+      "id": "smct20",
+      "added": "2026-08-15T09:00:00.000Z",
+      "v": {
+        "hmy88jaoxf50ly": "All Through the Night",
+        "hmy88jaoxq7t3l": "Welsh folk song",
+        "hmy88jaoxe8jr6": "SSAA",
+        "hmy88jaoxkucuo": "A cappella",
+        "hmy88jaox3b3cx": "English",
+        "hmy88jaoxhu89b": "2:40",
+        "hmy88jaoxa1ru6": "26",
+        "hmy88jaoxcv2pj": [
+          "Winter"
+        ],
+        "hmy88jaox825mo": "Cabinet C",
+        "hmy88jaox38rcf": "Count only"
+      },
+      "files": [],
+      "links": [],
+      "tid": "M000020",
+      "tidPrinted": false,
+      "copies": [],
+      "purchases": []
+    },
+    {
+      "id": "smct21",
+      "added": "2026-08-15T09:00:00.000Z",
+      "v": {
+        "hmy88jaoxf50ly": "Swing Low, Sweet Chariot",
+        "hmy88jaoxq7t3l": "Spiritual",
+        "hmy88jaoxe8jr6": "SATB",
+        "hmy88jaoxkucuo": "A cappella",
+        "hmy88jaox3b3cx": "English",
+        "hmy88jaoxhu89b": "2:55",
+        "hmy88jaoxa1ru6": "40",
+        "hmy88jaoxcv2pj": [
+          "Spring"
+        ],
+        "hmy88jaox825mo": "Cabinet C",
+        "hmy88jaox38rcf": "Count only"
+      },
+      "files": [],
+      "links": [],
+      "tid": "M000021",
+      "tidPrinted": false,
+      "copies": [],
+      "purchases": []
+    },
+    {
+      "id": "smct22",
+      "added": "2026-08-15T09:00:00.000Z",
+      "v": {
+        "hmy88jaoxf50ly": "Cantate Domino",
+        "hmy88jaoxq7t3l": "Giuseppe Pitoni",
+        "hmy88jaoxe8jr6": "SATB",
+        "hmy88jaoxkucuo": "A cappella",
+        "hmy88jaox3b3cx": "Latin",
+        "hmy88jaoxhu89b": "1:20",
+        "hmy88jaoxa1ru6": "32",
+        "hmy88jaoxcv2pj": [
+          "Festival",
+          "Sacred"
+        ],
+        "hmy88jaox825mo": "Cabinet C",
+        "hmy88jaox38rcf": "Count only"
+      },
+      "files": [],
+      "links": [],
+      "tid": "M000022",
+      "tidPrinted": false,
+      "copies": [],
+      "purchases": []
+    },
+    {
+      "id": "smct23",
+      "added": "2026-08-15T09:00:00.000Z",
+      "v": {
+        "hmy88jaoxf50ly": "If Ye Love Me",
+        "hmy88jaoxq7t3l": "Thomas Tallis",
+        "hmy88jaoxe8jr6": "SATB",
+        "hmy88jaoxkucuo": "A cappella",
+        "hmy88jaox3b3cx": "English",
+        "hmy88jaoxhu89b": "2:05",
+        "hmy88jaoxa1ru6": "36",
+        "hmy88jaoxcv2pj": [
+          "Sacred",
+          "Festival"
+        ],
+        "hmy88jaox825mo": "Cabinet C",
+        "hmy88jaox38rcf": "Count only"
+      },
+      "files": [],
+      "links": [],
+      "tid": "M000023",
+      "tidPrinted": false,
+      "copies": [],
+      "purchases": []
+    },
+    {
+      "id": "smct24",
+      "added": "2026-08-15T09:00:00.000Z",
+      "v": {
+        "hmy88jaoxf50ly": "Weep, O Mine Eyes",
+        "hmy88jaoxq7t3l": "John Bennet",
+        "hmy88jaoxe8jr6": "SATB",
+        "hmy88jaoxkucuo": "A cappella",
+        "hmy88jaox3b3cx": "English",
+        "hmy88jaoxhu89b": "2:15",
+        "hmy88jaoxa1ru6": "20",
+        "hmy88jaoxcv2pj": [
+          "Festival"
+        ],
+        "hmy88jaox825mo": "Cabinet C",
+        "hmy88jaox38rcf": "Count only"
+      },
+      "files": [],
+      "links": [],
+      "tid": "M000024",
+      "tidPrinted": false,
+      "copies": [],
+      "purchases": []
+    },
+    {
+      "id": "smct25",
+      "added": "2026-08-15T09:00:00.000Z",
+      "v": {
+        "hmy88jaoxf50ly": "Auld Lang Syne",
+        "hmy88jaoxq7t3l": "Scottish folk song",
+        "hmy88jaoxe8jr6": "SATB",
+        "hmy88jaoxkucuo": "Piano",
+        "hmy88jaox3b3cx": "English",
+        "hmy88jaoxhu89b": "2:10",
+        "hmy88jaoxa1ru6": "45",
+        "hmy88jaoxcv2pj": [
+          "Winter"
+        ],
+        "hmy88jaox825mo": "Cabinet C",
+        "hmy88jaox38rcf": "Count only"
+      },
+      "files": [],
+      "links": [],
+      "tid": "M000025",
+      "tidPrinted": false,
+      "copies": [],
+      "purchases": []
+    },
+    {
+      "id": "smct26",
+      "added": "2026-08-15T09:00:00.000Z",
+      "v": {
+        "hmy88jaoxf50ly": "Beautiful Dreamer",
+        "hmy88jaoxq7t3l": "Stephen Foster",
+        "hmy88jaoxe8jr6": "SSA",
+        "hmy88jaoxkucuo": "Piano",
+        "hmy88jaox3b3cx": "English",
+        "hmy88jaoxhu89b": "2:35",
+        "hmy88jaoxa1ru6": "24",
+        "hmy88jaoxcv2pj": [
+          "Spring"
+        ],
+        "hmy88jaox825mo": "Cabinet C",
+        "hmy88jaox38rcf": "Count only"
+      },
+      "files": [],
+      "links": [],
+      "tid": "M000026",
+      "tidPrinted": false,
+      "copies": [],
+      "purchases": []
+    },
+    {
+      "id": "smct27",
+      "added": "2026-08-15T09:00:00.000Z",
+      "v": {
+        "hmy88jaoxf50ly": "Star of the County Down",
+        "hmy88jaoxq7t3l": "Irish folk song",
+        "hmy88jaoxe8jr6": "TTB",
+        "hmy88jaoxkucuo": "Piano",
+        "hmy88jaox3b3cx": "English",
+        "hmy88jaoxhu89b": "2:30",
+        "hmy88jaoxa1ru6": "20",
+        "hmy88jaoxcv2pj": [
+          "Spring"
+        ],
+        "hmy88jaox825mo": "Cabinet C",
+        "hmy88jaox38rcf": "Count only"
+      },
+      "files": [],
+      "links": [],
+      "tid": "M000027",
+      "tidPrinted": false,
+      "copies": [],
+      "purchases": []
+    }
+  ],
+  "searches": [],
+  "importMaps": [],
+  "idLetters": "M",
+  "nextId": 28,
+  "loans": [
+    {
+      "id": "hmy88jkbqmnfci",
+      "titleId": "smct01",
+      "who": {
+        "kind": "mikast",
+        "link": "hmy88jjp5a4zc8",
+        "pid": "smcp01",
+        "name": "Adeline Tremaine",
+        "section": "S1"
+      },
+      "out": "2026-12-28",
+      "due": "2027-04-30",
+      "note": "",
+      "copies": [
+        1
+      ],
+      "count": 0,
+      "back": []
+    },
+    {
+      "id": "hmy88jkbtyp9s8",
+      "titleId": "smct01",
+      "who": {
+        "kind": "mikast",
+        "link": "hmy88jjp5a4zc8",
+        "pid": "smcp02",
+        "name": "Bianca Okonkwo",
+        "section": "S1"
+      },
+      "out": "2026-12-28",
+      "due": "2027-04-30",
+      "note": "",
+      "copies": [
+        2
+      ],
+      "count": 0,
+      "back": []
+    },
+    {
+      "id": "hmy88jkbtgm1aj",
+      "titleId": "smct01",
+      "who": {
+        "kind": "mikast",
+        "link": "hmy88jjp5a4zc8",
+        "pid": "smcp03",
+        "name": "Chloe Winslow",
+        "section": "S1"
+      },
+      "out": "2026-12-28",
+      "due": "2027-04-30",
+      "note": "",
+      "copies": [
+        3
+      ],
+      "count": 0,
+      "back": []
+    },
+    {
+      "id": "hmy88jkbtspgch",
+      "titleId": "smct01",
+      "who": {
+        "kind": "mikast",
+        "link": "hmy88jjp5a4zc8",
+        "pid": "smcp04",
+        "name": "Daphne Zielinski",
+        "section": "S1"
+      },
+      "out": "2026-12-28",
+      "due": "2027-04-30",
+      "note": "",
+      "copies": [
+        4
+      ],
+      "count": 0,
+      "back": []
+    },
+    {
+      "id": "hmy88jkbtou7oh",
+      "titleId": "smct01",
+      "who": {
+        "kind": "mikast",
+        "link": "hmy88jjp5a4zc8",
+        "pid": "smcp05",
+        "name": "Elise Ellery",
+        "section": "S1"
+      },
+      "out": "2026-12-28",
+      "due": "2027-04-30",
+      "note": "",
+      "copies": [
+        5
+      ],
+      "count": 0,
+      "back": []
+    },
+    {
+      "id": "hmy88jkbt3qg8l",
+      "titleId": "smct01",
+      "who": {
+        "kind": "mikast",
+        "link": "hmy88jjp5a4zc8",
+        "pid": "smcp06",
+        "name": "Freya Ingram",
+        "section": "S2"
+      },
+      "out": "2026-12-28",
+      "due": "2027-04-30",
+      "note": "",
+      "copies": [
+        6
+      ],
+      "count": 0,
+      "back": []
+    },
+    {
+      "id": "hmy88jkbtfctps",
+      "titleId": "smct01",
+      "who": {
+        "kind": "mikast",
+        "link": "hmy88jjp5a4zc8",
+        "pid": "smcp07",
+        "name": "Greta Eastman",
+        "section": "S2"
+      },
+      "out": "2026-12-28",
+      "due": "2027-04-30",
+      "note": "",
+      "copies": [
+        7
+      ],
+      "count": 0,
+      "back": []
+    },
+    {
+      "id": "hmy88jkbtojuvb",
+      "titleId": "smct01",
+      "who": {
+        "kind": "mikast",
+        "link": "hmy88jjp5a4zc8",
+        "pid": "smcp08",
+        "name": "Imogen Iwasaki",
+        "section": "S2"
+      },
+      "out": "2026-12-28",
+      "due": "2027-04-30",
+      "note": "",
+      "copies": [
+        8
+      ],
+      "count": 0,
+      "back": []
+    },
+    {
+      "id": "hmy88jkbtsrrh8",
+      "titleId": "smct01",
+      "who": {
+        "kind": "mikast",
+        "link": "hmy88jjp5a4zc8",
+        "pid": "smcp09",
+        "name": "Jocelyn Cordova",
+        "section": "S2"
+      },
+      "out": "2026-12-28",
+      "due": "2027-04-30",
+      "note": "",
+      "copies": [
+        9
+      ],
+      "count": 0,
+      "back": []
+    },
+    {
+      "id": "hmy88jkbta3l2c",
+      "titleId": "smct01",
+      "who": {
+        "kind": "mikast",
+        "link": "hmy88jjp5a4zc8",
+        "pid": "smcp10",
+        "name": "Keiko Rosewood",
+        "section": "S2"
+      },
+      "out": "2026-12-28",
+      "due": "2027-04-30",
+      "note": "",
+      "copies": [
+        10
+      ],
+      "count": 0,
+      "back": []
+    },
+    {
+      "id": "hmy88jkbttg12p",
+      "titleId": "smct01",
+      "who": {
+        "kind": "mikast",
+        "link": "hmy88jjp5a4zc8",
+        "pid": "smcp11",
+        "name": "Leila Farnsworth",
+        "section": "A1"
+      },
+      "out": "2026-12-28",
+      "due": "2027-04-30",
+      "note": "",
+      "copies": [
+        11
+      ],
+      "count": 0,
+      "back": []
+    },
+    {
+      "id": "hmy88jkbtxxs8y",
+      "titleId": "smct01",
+      "who": {
+        "kind": "mikast",
+        "link": "hmy88jjp5a4zc8",
+        "pid": "smcp12",
+        "name": "Maren Dalgaard",
+        "section": "A1"
+      },
+      "out": "2026-12-28",
+      "due": "2027-04-30",
+      "note": "",
+      "copies": [
+        12
+      ],
+      "count": 0,
+      "back": []
+    },
+    {
+      "id": "hmy88jkbtszr0j",
+      "titleId": "smct01",
+      "who": {
+        "kind": "mikast",
+        "link": "hmy88jjp5a4zc8",
+        "pid": "smcp13",
+        "name": "Noemi Mbeki",
+        "section": "A1"
+      },
+      "out": "2026-12-28",
+      "due": "2027-04-30",
+      "note": "",
+      "copies": [
+        13
+      ],
+      "count": 0,
+      "back": []
+    },
+    {
+      "id": "hmy88jkbtisins",
+      "titleId": "smct01",
+      "who": {
+        "kind": "mikast",
+        "link": "hmy88jjp5a4zc8",
+        "pid": "smcp14",
+        "name": "Opal Castillo",
+        "section": "A1"
+      },
+      "out": "2026-12-28",
+      "due": "2027-04-30",
+      "note": "",
+      "copies": [
+        14
+      ],
+      "count": 0,
+      "back": []
+    },
+    {
+      "id": "hmy88jkbt30jvo",
+      "titleId": "smct01",
+      "who": {
+        "kind": "mikast",
+        "link": "hmy88jjp5a4zc8",
+        "pid": "smcp15",
+        "name": "Paige Bellamy",
+        "section": "A1"
+      },
+      "out": "2026-12-28",
+      "due": "2027-04-30",
+      "note": "",
+      "copies": [
+        15
+      ],
+      "count": 0,
+      "back": []
+    },
+    {
+      "id": "hmy88jkbtzimpi",
+      "titleId": "smct01",
+      "who": {
+        "kind": "mikast",
+        "link": "hmy88jjp5a4zc8",
+        "pid": "smcp16",
+        "name": "Renata Northcott",
+        "section": "A2"
+      },
+      "out": "2026-12-28",
+      "due": "2027-04-30",
+      "note": "",
+      "copies": [
+        16
+      ],
+      "count": 0,
+      "back": []
+    },
+    {
+      "id": "hmy88jkbtvl9hi",
+      "titleId": "smct01",
+      "who": {
+        "kind": "mikast",
+        "link": "hmy88jjp5a4zc8",
+        "pid": "smcp17",
+        "name": "Selah Lindholm",
+        "section": "A2"
+      },
+      "out": "2026-12-28",
+      "due": "2027-04-30",
+      "note": "",
+      "copies": [
+        17
+      ],
+      "count": 0,
+      "back": []
+    },
+    {
+      "id": "hmy88jkbtef69d",
+      "titleId": "smct01",
+      "who": {
+        "kind": "mikast",
+        "link": "hmy88jjp5a4zc8",
+        "pid": "smcp18",
+        "name": "Tamsin Sandoval",
+        "section": "A2"
+      },
+      "out": "2026-12-28",
+      "due": "2027-04-30",
+      "note": "",
+      "copies": [
+        18
+      ],
+      "count": 0,
+      "back": []
+    },
+    {
+      "id": "hmy88jkbt7hg5g",
+      "titleId": "smct01",
+      "who": {
+        "kind": "mikast",
+        "link": "hmy88jjp5a4zc8",
+        "pid": "smcp19",
+        "name": "Una Ashworth",
+        "section": "A2"
+      },
+      "out": "2026-12-28",
+      "due": "2027-04-30",
+      "note": "",
+      "copies": [
+        19
+      ],
+      "count": 0,
+      "back": []
+    },
+    {
+      "id": "hmy88jkbtdkic6",
+      "titleId": "smct01",
+      "who": {
+        "kind": "mikast",
+        "link": "hmy88jjp5a4zc8",
+        "pid": "smcp20",
+        "name": "Anders Hollis",
+        "section": "T1"
+      },
+      "out": "2026-12-28",
+      "due": "2027-04-30",
+      "note": "",
+      "copies": [
+        20
+      ],
+      "count": 0,
+      "back": []
+    },
+    {
+      "id": "hmy88jkbtd4cel",
+      "titleId": "smct01",
+      "who": {
+        "kind": "mikast",
+        "link": "hmy88jjp5a4zc8",
+        "pid": "smcp21",
+        "name": "Benedict Valencia",
+        "section": "T1"
+      },
+      "out": "2026-12-28",
+      "due": "2027-04-30",
+      "note": "",
+      "copies": [
+        21
+      ],
+      "count": 0,
+      "back": []
+    },
+    {
+      "id": "hmy88jkbtbry3s",
+      "titleId": "smct01",
+      "who": {
+        "kind": "mikast",
+        "link": "hmy88jjp5a4zc8",
+        "pid": "smcp22",
+        "name": "Caleb Yamada",
+        "section": "T1"
+      },
+      "out": "2026-12-28",
+      "due": "2027-04-30",
+      "note": "",
+      "copies": [
+        22
+      ],
+      "count": 0,
+      "back": []
+    },
+    {
+      "id": "hmy88jkbtn0i5m",
+      "titleId": "smct01",
+      "who": {
+        "kind": "mikast",
+        "link": "hmy88jjp5a4zc8",
+        "pid": "smcp23",
+        "name": "Dario Fairbanks",
+        "section": "T1"
+      },
+      "out": "2026-12-28",
+      "due": "2027-04-30",
+      "note": "",
+      "copies": [
+        23
+      ],
+      "count": 0,
+      "back": []
+    },
+    {
+      "id": "hmy88jkbt155yq",
+      "titleId": "smct01",
+      "who": {
+        "kind": "mikast",
+        "link": "hmy88jjp5a4zc8",
+        "pid": "smcp24",
+        "name": "Ezra Quintero",
+        "section": "T2"
+      },
+      "out": "2026-12-28",
+      "due": "2027-04-30",
+      "note": "",
+      "copies": [
+        24
+      ],
+      "count": 0,
+      "back": []
+    },
+    {
+      "id": "hmy88jkbtfvvhk",
+      "titleId": "smct01",
+      "who": {
+        "kind": "mikast",
+        "link": "hmy88jjp5a4zc8",
+        "pid": "smcp25",
+        "name": "Finn Delacroix",
+        "section": "T2"
+      },
+      "out": "2026-12-28",
+      "due": "2027-04-30",
+      "note": "",
+      "copies": [
+        25
+      ],
+      "count": 0,
+      "back": []
+    },
+    {
+      "id": "hmy88jkbt6drg6",
+      "titleId": "smct01",
+      "who": {
+        "kind": "mikast",
+        "link": "hmy88jjp5a4zc8",
+        "pid": "smcp26",
+        "name": "Gideon Abernathy",
+        "section": "T2"
+      },
+      "out": "2026-12-28",
+      "due": "2027-04-30",
+      "note": "",
+      "copies": [
+        26
+      ],
+      "count": 0,
+      "back": []
+    },
+    {
+      "id": "hmy88jkbtxbwn5",
+      "titleId": "smct01",
+      "who": {
+        "kind": "mikast",
+        "link": "hmy88jjp5a4zc8",
+        "pid": "smcp27",
+        "name": "Hugo Gupta",
+        "section": "B1"
+      },
+      "out": "2026-12-28",
+      "due": "2027-04-30",
+      "note": "",
+      "copies": [
+        27
+      ],
+      "count": 0,
+      "back": []
+    },
+    {
+      "id": "hmy88jkbtg3ttm",
+      "titleId": "smct01",
+      "who": {
+        "kind": "mikast",
+        "link": "hmy88jjp5a4zc8",
+        "pid": "smcp28",
+        "name": "Isaac Grantham",
+        "section": "B1"
+      },
+      "out": "2026-12-28",
+      "due": "2027-04-30",
+      "note": "",
+      "copies": [
+        28
+      ],
+      "count": 0,
+      "back": []
+    },
+    {
+      "id": "hmy88jkbtlga0q",
+      "titleId": "smct01",
+      "who": {
+        "kind": "mikast",
+        "link": "hmy88jjp5a4zc8",
+        "pid": "smcp29",
+        "name": "Jasper Pemberton",
+        "section": "B1"
+      },
+      "out": "2026-12-28",
+      "due": "2027-04-30",
+      "note": "",
+      "copies": [
+        29
+      ],
+      "count": 0,
+      "back": []
+    },
+    {
+      "id": "hmy88jkbtr3fb6",
+      "titleId": "smct01",
+      "who": {
+        "kind": "mikast",
+        "link": "hmy88jjp5a4zc8",
+        "pid": "smcp30",
+        "name": "Kofi Jarvis",
+        "section": "B1"
+      },
+      "out": "2026-12-28",
+      "due": "2027-04-30",
+      "note": "",
+      "copies": [
+        30
+      ],
+      "count": 0,
+      "back": []
+    },
+    {
+      "id": "hmy88jkbtqsu8i",
+      "titleId": "smct01",
+      "who": {
+        "kind": "mikast",
+        "link": "hmy88jjp5a4zc8",
+        "pid": "smcp31",
+        "name": "Lorenzo Underhill",
+        "section": "B2"
+      },
+      "out": "2026-12-28",
+      "due": "2027-04-30",
+      "note": "",
+      "copies": [
+        31
+      ],
+      "count": 0,
+      "back": []
+    },
+    {
+      "id": "hmy88jkbtm8ek8",
+      "titleId": "smct01",
+      "who": {
+        "kind": "mikast",
+        "link": "hmy88jjp5a4zc8",
+        "pid": "smcp32",
+        "name": "Magnus Hathaway",
+        "section": "B2"
+      },
+      "out": "2026-12-28",
+      "due": "2027-04-30",
+      "note": "",
+      "copies": [
+        32
+      ],
+      "count": 0,
+      "back": []
+    },
+    {
+      "id": "hmy88jkbvpvu41",
+      "titleId": "smct01",
+      "who": {
+        "kind": "mikast",
+        "link": "hmy88jjp5a4zc8",
+        "pid": "smcp33",
+        "name": "Nikhil Brightwell",
+        "section": "B2"
+      },
+      "out": "2026-12-28",
+      "due": "2027-04-30",
+      "note": "",
+      "copies": [
+        33
+      ],
+      "count": 0,
+      "back": []
+    },
+    {
+      "id": "hmy88jkbv9zlye",
+      "titleId": "smct01",
+      "who": {
+        "kind": "mikast",
+        "link": "hmy88jjp5a4zc8",
+        "pid": "smcp34",
+        "name": "Otis Kettering",
+        "section": "B2"
+      },
+      "out": "2026-12-28",
+      "due": "2027-04-30",
+      "note": "",
+      "copies": [
+        34
+      ],
+      "count": 0,
+      "back": []
+    },
+    {
+      "id": "hmy88jkbv2zdne",
+      "titleId": "smct02",
+      "who": {
+        "kind": "mikast",
+        "link": "hmy88jjp5a4zc8",
+        "pid": "smcp01",
+        "name": "Adeline Tremaine",
+        "section": "S1"
+      },
+      "out": "2026-12-28",
+      "due": "2027-04-30",
+      "note": "",
+      "copies": [
+        1
+      ],
+      "count": 0,
+      "back": []
+    },
+    {
+      "id": "hmy88jkbvqy3b3",
+      "titleId": "smct02",
+      "who": {
+        "kind": "mikast",
+        "link": "hmy88jjp5a4zc8",
+        "pid": "smcp02",
+        "name": "Bianca Okonkwo",
+        "section": "S1"
+      },
+      "out": "2026-12-28",
+      "due": "2027-04-30",
+      "note": "",
+      "copies": [
+        2
+      ],
+      "count": 0,
+      "back": []
+    },
+    {
+      "id": "hmy88jkbvwl34z",
+      "titleId": "smct02",
+      "who": {
+        "kind": "mikast",
+        "link": "hmy88jjp5a4zc8",
+        "pid": "smcp03",
+        "name": "Chloe Winslow",
+        "section": "S1"
+      },
+      "out": "2026-12-28",
+      "due": "2027-04-30",
+      "note": "",
+      "copies": [
+        3
+      ],
+      "count": 0,
+      "back": []
+    },
+    {
+      "id": "hmy88jkbvm4rr7",
+      "titleId": "smct02",
+      "who": {
+        "kind": "mikast",
+        "link": "hmy88jjp5a4zc8",
+        "pid": "smcp04",
+        "name": "Daphne Zielinski",
+        "section": "S1"
+      },
+      "out": "2026-12-28",
+      "due": "2027-04-30",
+      "note": "",
+      "copies": [
+        4
+      ],
+      "count": 0,
+      "back": []
+    },
+    {
+      "id": "hmy88jkbvikgsh",
+      "titleId": "smct02",
+      "who": {
+        "kind": "mikast",
+        "link": "hmy88jjp5a4zc8",
+        "pid": "smcp05",
+        "name": "Elise Ellery",
+        "section": "S1"
+      },
+      "out": "2026-12-28",
+      "due": "2027-04-30",
+      "note": "",
+      "copies": [
+        5
+      ],
+      "count": 0,
+      "back": []
+    },
+    {
+      "id": "hmy88jkbvbcn6s",
+      "titleId": "smct02",
+      "who": {
+        "kind": "mikast",
+        "link": "hmy88jjp5a4zc8",
+        "pid": "smcp06",
+        "name": "Freya Ingram",
+        "section": "S2"
+      },
+      "out": "2026-12-28",
+      "due": "2027-04-30",
+      "note": "",
+      "copies": [
+        6
+      ],
+      "count": 0,
+      "back": []
+    },
+    {
+      "id": "hmy88jkbvw7g1x",
+      "titleId": "smct02",
+      "who": {
+        "kind": "mikast",
+        "link": "hmy88jjp5a4zc8",
+        "pid": "smcp07",
+        "name": "Greta Eastman",
+        "section": "S2"
+      },
+      "out": "2026-12-28",
+      "due": "2027-04-30",
+      "note": "",
+      "copies": [
+        7
+      ],
+      "count": 0,
+      "back": []
+    },
+    {
+      "id": "hmy88jkbvwnxs5",
+      "titleId": "smct02",
+      "who": {
+        "kind": "mikast",
+        "link": "hmy88jjp5a4zc8",
+        "pid": "smcp08",
+        "name": "Imogen Iwasaki",
+        "section": "S2"
+      },
+      "out": "2026-12-28",
+      "due": "2027-04-30",
+      "note": "",
+      "copies": [
+        8
+      ],
+      "count": 0,
+      "back": []
+    },
+    {
+      "id": "hmy88jkbvee4kt",
+      "titleId": "smct02",
+      "who": {
+        "kind": "mikast",
+        "link": "hmy88jjp5a4zc8",
+        "pid": "smcp09",
+        "name": "Jocelyn Cordova",
+        "section": "S2"
+      },
+      "out": "2026-12-28",
+      "due": "2027-04-30",
+      "note": "",
+      "copies": [
+        9
+      ],
+      "count": 0,
+      "back": []
+    },
+    {
+      "id": "hmy88jkbv6ibgk",
+      "titleId": "smct02",
+      "who": {
+        "kind": "mikast",
+        "link": "hmy88jjp5a4zc8",
+        "pid": "smcp10",
+        "name": "Keiko Rosewood",
+        "section": "S2"
+      },
+      "out": "2026-12-28",
+      "due": "2027-04-30",
+      "note": "",
+      "copies": [
+        10
+      ],
+      "count": 0,
+      "back": []
+    },
+    {
+      "id": "hmy88jkbv0jz65",
+      "titleId": "smct02",
+      "who": {
+        "kind": "mikast",
+        "link": "hmy88jjp5a4zc8",
+        "pid": "smcp11",
+        "name": "Leila Farnsworth",
+        "section": "A1"
+      },
+      "out": "2026-12-28",
+      "due": "2027-04-30",
+      "note": "",
+      "copies": [
+        11
+      ],
+      "count": 0,
+      "back": []
+    },
+    {
+      "id": "hmy88jkbvih2f9",
+      "titleId": "smct02",
+      "who": {
+        "kind": "mikast",
+        "link": "hmy88jjp5a4zc8",
+        "pid": "smcp12",
+        "name": "Maren Dalgaard",
+        "section": "A1"
+      },
+      "out": "2026-12-28",
+      "due": "2027-04-30",
+      "note": "",
+      "copies": [
+        12
+      ],
+      "count": 0,
+      "back": []
+    },
+    {
+      "id": "hmy88jkbvrvriv",
+      "titleId": "smct02",
+      "who": {
+        "kind": "mikast",
+        "link": "hmy88jjp5a4zc8",
+        "pid": "smcp13",
+        "name": "Noemi Mbeki",
+        "section": "A1"
+      },
+      "out": "2026-12-28",
+      "due": "2027-04-30",
+      "note": "",
+      "copies": [
+        13
+      ],
+      "count": 0,
+      "back": []
+    },
+    {
+      "id": "hmy88jkbvqovrl",
+      "titleId": "smct02",
+      "who": {
+        "kind": "mikast",
+        "link": "hmy88jjp5a4zc8",
+        "pid": "smcp14",
+        "name": "Opal Castillo",
+        "section": "A1"
+      },
+      "out": "2026-12-28",
+      "due": "2027-04-30",
+      "note": "",
+      "copies": [
+        14
+      ],
+      "count": 0,
+      "back": []
+    },
+    {
+      "id": "hmy88jkbv7tyb4",
+      "titleId": "smct02",
+      "who": {
+        "kind": "mikast",
+        "link": "hmy88jjp5a4zc8",
+        "pid": "smcp15",
+        "name": "Paige Bellamy",
+        "section": "A1"
+      },
+      "out": "2026-12-28",
+      "due": "2027-04-30",
+      "note": "",
+      "copies": [
+        15
+      ],
+      "count": 0,
+      "back": []
+    },
+    {
+      "id": "hmy88jkbvqd1lx",
+      "titleId": "smct02",
+      "who": {
+        "kind": "mikast",
+        "link": "hmy88jjp5a4zc8",
+        "pid": "smcp16",
+        "name": "Renata Northcott",
+        "section": "A2"
+      },
+      "out": "2026-12-28",
+      "due": "2027-04-30",
+      "note": "",
+      "copies": [
+        16
+      ],
+      "count": 0,
+      "back": []
+    },
+    {
+      "id": "hmy88jkbvgd2r4",
+      "titleId": "smct02",
+      "who": {
+        "kind": "mikast",
+        "link": "hmy88jjp5a4zc8",
+        "pid": "smcp17",
+        "name": "Selah Lindholm",
+        "section": "A2"
+      },
+      "out": "2026-12-28",
+      "due": "2027-04-30",
+      "note": "",
+      "copies": [
+        17
+      ],
+      "count": 0,
+      "back": []
+    },
+    {
+      "id": "hmy88jkbv7nc4q",
+      "titleId": "smct02",
+      "who": {
+        "kind": "mikast",
+        "link": "hmy88jjp5a4zc8",
+        "pid": "smcp18",
+        "name": "Tamsin Sandoval",
+        "section": "A2"
+      },
+      "out": "2026-12-28",
+      "due": "2027-04-30",
+      "note": "",
+      "copies": [
+        18
+      ],
+      "count": 0,
+      "back": []
+    },
+    {
+      "id": "hmy88jkbvx6zll",
+      "titleId": "smct02",
+      "who": {
+        "kind": "mikast",
+        "link": "hmy88jjp5a4zc8",
+        "pid": "smcp19",
+        "name": "Una Ashworth",
+        "section": "A2"
+      },
+      "out": "2026-12-28",
+      "due": "2027-04-30",
+      "note": "",
+      "copies": [
+        19
+      ],
+      "count": 0,
+      "back": []
+    },
+    {
+      "id": "hmy88jkbvc332f",
+      "titleId": "smct02",
+      "who": {
+        "kind": "mikast",
+        "link": "hmy88jjp5a4zc8",
+        "pid": "smcp20",
+        "name": "Anders Hollis",
+        "section": "T1"
+      },
+      "out": "2026-12-28",
+      "due": "2027-04-30",
+      "note": "",
+      "copies": [
+        20
+      ],
+      "count": 0,
+      "back": []
+    },
+    {
+      "id": "hmy88jkbvl9tgt",
+      "titleId": "smct02",
+      "who": {
+        "kind": "mikast",
+        "link": "hmy88jjp5a4zc8",
+        "pid": "smcp21",
+        "name": "Benedict Valencia",
+        "section": "T1"
+      },
+      "out": "2026-12-28",
+      "due": "2027-04-30",
+      "note": "",
+      "copies": [
+        21
+      ],
+      "count": 0,
+      "back": []
+    },
+    {
+      "id": "hmy88jkbv0q1bo",
+      "titleId": "smct02",
+      "who": {
+        "kind": "mikast",
+        "link": "hmy88jjp5a4zc8",
+        "pid": "smcp22",
+        "name": "Caleb Yamada",
+        "section": "T1"
+      },
+      "out": "2026-12-28",
+      "due": "2027-04-30",
+      "note": "",
+      "copies": [
+        22
+      ],
+      "count": 0,
+      "back": []
+    },
+    {
+      "id": "hmy88jkbvfqf9o",
+      "titleId": "smct02",
+      "who": {
+        "kind": "mikast",
+        "link": "hmy88jjp5a4zc8",
+        "pid": "smcp23",
+        "name": "Dario Fairbanks",
+        "section": "T1"
+      },
+      "out": "2026-12-28",
+      "due": "2027-04-30",
+      "note": "",
+      "copies": [
+        23
+      ],
+      "count": 0,
+      "back": []
+    },
+    {
+      "id": "hmy88jkbvitze8",
+      "titleId": "smct02",
+      "who": {
+        "kind": "mikast",
+        "link": "hmy88jjp5a4zc8",
+        "pid": "smcp24",
+        "name": "Ezra Quintero",
+        "section": "T2"
+      },
+      "out": "2026-12-28",
+      "due": "2027-04-30",
+      "note": "",
+      "copies": [
+        24
+      ],
+      "count": 0,
+      "back": []
+    },
+    {
+      "id": "hmy88jkbvg9gxy",
+      "titleId": "smct02",
+      "who": {
+        "kind": "mikast",
+        "link": "hmy88jjp5a4zc8",
+        "pid": "smcp25",
+        "name": "Finn Delacroix",
+        "section": "T2"
+      },
+      "out": "2026-12-28",
+      "due": "2027-04-30",
+      "note": "",
+      "copies": [
+        25
+      ],
+      "count": 0,
+      "back": []
+    },
+    {
+      "id": "hmy88jkbvtxrk1",
+      "titleId": "smct02",
+      "who": {
+        "kind": "mikast",
+        "link": "hmy88jjp5a4zc8",
+        "pid": "smcp26",
+        "name": "Gideon Abernathy",
+        "section": "T2"
+      },
+      "out": "2026-12-28",
+      "due": "2027-04-30",
+      "note": "",
+      "copies": [
+        26
+      ],
+      "count": 0,
+      "back": []
+    },
+    {
+      "id": "hmy88jkbvl9yfd",
+      "titleId": "smct02",
+      "who": {
+        "kind": "mikast",
+        "link": "hmy88jjp5a4zc8",
+        "pid": "smcp27",
+        "name": "Hugo Gupta",
+        "section": "B1"
+      },
+      "out": "2026-12-28",
+      "due": "2027-04-30",
+      "note": "",
+      "copies": [
+        27
+      ],
+      "count": 0,
+      "back": []
+    },
+    {
+      "id": "hmy88jkbvsaohv",
+      "titleId": "smct02",
+      "who": {
+        "kind": "mikast",
+        "link": "hmy88jjp5a4zc8",
+        "pid": "smcp28",
+        "name": "Isaac Grantham",
+        "section": "B1"
+      },
+      "out": "2026-12-28",
+      "due": "2027-04-30",
+      "note": "",
+      "copies": [
+        28
+      ],
+      "count": 0,
+      "back": []
+    },
+    {
+      "id": "hmy88jkbvhdhm5",
+      "titleId": "smct02",
+      "who": {
+        "kind": "mikast",
+        "link": "hmy88jjp5a4zc8",
+        "pid": "smcp29",
+        "name": "Jasper Pemberton",
+        "section": "B1"
+      },
+      "out": "2026-12-28",
+      "due": "2027-04-30",
+      "note": "",
+      "copies": [
+        29
+      ],
+      "count": 0,
+      "back": []
+    },
+    {
+      "id": "hmy88jkbvf3re3",
+      "titleId": "smct02",
+      "who": {
+        "kind": "mikast",
+        "link": "hmy88jjp5a4zc8",
+        "pid": "smcp30",
+        "name": "Kofi Jarvis",
+        "section": "B1"
+      },
+      "out": "2026-12-28",
+      "due": "2027-04-30",
+      "note": "",
+      "copies": [
+        30
+      ],
+      "count": 0,
+      "back": []
+    },
+    {
+      "id": "hmy88jkbv8xd4k",
+      "titleId": "smct02",
+      "who": {
+        "kind": "mikast",
+        "link": "hmy88jjp5a4zc8",
+        "pid": "smcp31",
+        "name": "Lorenzo Underhill",
+        "section": "B2"
+      },
+      "out": "2026-12-28",
+      "due": "2027-04-30",
+      "note": "",
+      "copies": [
+        31
+      ],
+      "count": 0,
+      "back": []
+    },
+    {
+      "id": "hmy88jkbvibs8x",
+      "titleId": "smct02",
+      "who": {
+        "kind": "mikast",
+        "link": "hmy88jjp5a4zc8",
+        "pid": "smcp32",
+        "name": "Magnus Hathaway",
+        "section": "B2"
+      },
+      "out": "2026-12-28",
+      "due": "2027-04-30",
+      "note": "",
+      "copies": [
+        32
+      ],
+      "count": 0,
+      "back": []
+    },
+    {
+      "id": "hmy88jkbv5k7rt",
+      "titleId": "smct02",
+      "who": {
+        "kind": "mikast",
+        "link": "hmy88jjp5a4zc8",
+        "pid": "smcp33",
+        "name": "Nikhil Brightwell",
+        "section": "B2"
+      },
+      "out": "2026-12-28",
+      "due": "2027-04-30",
+      "note": "",
+      "copies": [
+        33
+      ],
+      "count": 0,
+      "back": []
+    },
+    {
+      "id": "hmy88jkbv4x60z",
+      "titleId": "smct02",
+      "who": {
+        "kind": "mikast",
+        "link": "hmy88jjp5a4zc8",
+        "pid": "smcp34",
+        "name": "Otis Kettering",
+        "section": "B2"
+      },
+      "out": "2026-12-28",
+      "due": "2027-04-30",
+      "note": "",
+      "copies": [
+        34
+      ],
+      "count": 0,
+      "back": []
+    }
+  ],
+  "mikastLinks": [
+    {
+      "id": "hmy88jjp5a4zc8",
+      "path": "C:\\MiKollection Sample\\Meadowlark Choirs 2026-27\\MiKast\\Meadowlark Choirs 2026-27\\Meadowlark Choirs 2026-27.mikast",
+      "prodId": "smcrostermeadow",
+      "name": "Meadowlark Choirs 2026-27"
+    }
+  ],
+  "calcCols": [
+    "@out",
+    "@avail"
+  ],
+  "boxes": [],
+  "programs": [
+    {
+      "id": "smcpspring",
+      "name": "Spring Concert: Rivers and Roads",
+      "schoolYear": "2026–27",
+      "venue": "Meadowlark High School Auditorium",
+      "notes": "",
+      "status": "planning",
+      "performedAt": "",
+      "dates": [
+        {
+          "d": "2027-04-22",
+          "t": "19:00"
+        }
+      ],
+      "changeover": "0:30",
+      "choirs": [
+        {
+          "id": "sc1",
+          "name": "Concert Choir",
+          "mk": "hmy88jjp5a4zc8:smcgconc",
+          "size": 34
+        },
+        {
+          "id": "sc2",
+          "name": "Chamber Choir",
+          "mk": "hmy88jjp5a4zc8:smcgcham",
+          "size": 16
+        }
+      ],
+      "items": [
+        {
+          "id": "smci1",
+          "kind": "speech",
+          "titleId": "",
+          "text": "Welcome",
+          "choirIds": [],
+          "soloists": "",
+          "accomp": "",
+          "notes": "",
+          "length": "2:00"
+        },
+        {
+          "id": "smci2",
+          "kind": "title",
+          "titleId": "smct08",
+          "text": "",
+          "choirIds": [
+            "sc1"
+          ],
+          "soloists": "",
+          "accomp": "Malcolm Reyes-Hart, piano",
+          "notes": "",
+          "length": ""
+        },
+        {
+          "id": "smci3",
+          "kind": "title",
+          "titleId": "smct01",
+          "text": "",
+          "choirIds": [
+            "sc1"
+          ],
+          "soloists": "",
+          "accomp": "",
+          "notes": "",
+          "length": ""
+        },
+        {
+          "id": "smci4",
+          "kind": "title",
+          "titleId": "smct07",
+          "text": "",
+          "choirIds": [
+            "sc1"
+          ],
+          "soloists": "",
+          "accomp": "",
+          "notes": "",
+          "length": ""
+        },
+        {
+          "id": "smci5",
+          "kind": "risers",
+          "titleId": "",
+          "text": "Chamber Choir comes forward",
+          "choirIds": [],
+          "soloists": "",
+          "accomp": "",
+          "notes": "",
+          "length": "1:00"
+        },
+        {
+          "id": "smci6",
+          "kind": "title",
+          "titleId": "smct03",
+          "text": "",
+          "choirIds": [
+            "sc2"
+          ],
+          "soloists": "",
+          "accomp": "",
+          "notes": "",
+          "length": ""
+        },
+        {
+          "id": "smci7",
+          "kind": "title",
+          "titleId": "smct05",
+          "text": "",
+          "choirIds": [
+            "sc2"
+          ],
+          "soloists": "",
+          "accomp": "",
+          "notes": "",
+          "length": ""
+        },
+        {
+          "id": "smci8",
+          "kind": "title",
+          "titleId": "smct04",
+          "text": "",
+          "choirIds": [
+            "sc2"
+          ],
+          "soloists": "",
+          "accomp": "",
+          "notes": "",
+          "length": ""
+        },
+        {
+          "id": "smci9",
+          "kind": "awards",
+          "titleId": "",
+          "text": "Senior recognition",
+          "choirIds": [],
+          "soloists": "",
+          "accomp": "",
+          "notes": "",
+          "length": "6:00"
+        },
+        {
+          "id": "smci10",
+          "kind": "title",
+          "titleId": "smct02",
+          "text": "",
+          "choirIds": [
+            "sc1"
+          ],
+          "soloists": "Leila Farnsworth",
+          "accomp": "",
+          "notes": "",
+          "length": ""
+        },
+        {
+          "id": "smci11",
+          "kind": "title",
+          "titleId": "smct19",
+          "text": "",
+          "choirIds": [
+            "sc1"
+          ],
+          "soloists": "",
+          "accomp": "Malcolm Reyes-Hart, piano",
+          "notes": "",
+          "length": ""
+        }
+      ],
+      "booklet": null
+    }
+  ],
+  "festivals": [],
+  "festivalDefaults": null,
+  "pml": null,
+  "wish": [],
+  "orders": [],
+  "orderSettings": {
+    "spare": 10,
+    "vendors": [
+      {
+        "name": "J.W. Pepper",
+        "item": "https://www.jwpepper.com/{n}.item",
+        "search": "https://www.jwpepper.com/s?q={q}",
+        "words": "credit"
+      },
+      {
+        "name": "earthsongs",
+        "item": "https://earthsongschoralmusic.com/product/{n}/",
+        "search": "https://earthsongschoralmusic.com/?s={q}&post_type=product",
+        "words": "credit"
+      },
+      {
+        "name": "Endeavor Music Publishing",
+        "item": "https://endeavormusicpublishing.com/shop?search={n}",
+        "search": "https://endeavormusicpublishing.com/shop?search={q}",
+        "words": "title"
+      },
+      {
+        "name": "Sheet Music Plus",
+        "item": "https://www.sheetmusicplus.com/en/product/item-{n}.html",
+        "search": "https://www.sheetmusicplus.com/en/explore?q={q}",
+        "words": "voicing"
+      }
+    ]
+  },
+  "history": [
+    {
+      "id": "smch2",
+      "titleId": "smct02",
+      "date": "2023-04-20",
+      "choirs": [
+        "Concert Choir"
+      ],
+      "event": "Spring Concert",
+      "programId": ""
+    },
+    {
+      "id": "smch4",
+      "titleId": "smct04",
+      "date": "2024-04-18",
+      "choirs": [
+        "Chamber Choir"
+      ],
+      "event": "Spring Concert",
+      "programId": ""
+    },
+    {
+      "id": "smch5",
+      "titleId": "smct05",
+      "date": "2025-04-24",
+      "choirs": [
+        "Chamber Choir"
+      ],
+      "event": "Spring Concert",
+      "programId": ""
+    },
+    {
+      "id": "smch6",
+      "titleId": "smct06",
+      "date": "2025-10-23",
+      "choirs": [
+        "Concert Choir"
+      ],
+      "event": "Fall Concert",
+      "programId": ""
+    },
+    {
+      "id": "smch8",
+      "titleId": "smct08",
+      "date": "2022-04-21",
+      "choirs": [
+        "Concert Choir"
+      ],
+      "event": "Spring Concert",
+      "programId": ""
+    },
+    {
+      "id": "smch10",
+      "titleId": "smct10",
+      "date": "2024-04-18",
+      "choirs": [
+        "Concert Choir"
+      ],
+      "event": "Spring Concert",
+      "programId": ""
+    },
+    {
+      "id": "smch11",
+      "titleId": "smct11",
+      "date": "2026-10-22",
+      "choirs": [
+        "Concert Choir"
+      ],
+      "event": "Fall Concert",
+      "programId": ""
+    },
+    {
+      "id": "smch12",
+      "titleId": "smct12",
+      "date": "2026-10-22",
+      "choirs": [
+        "Concert Choir"
+      ],
+      "event": "Fall Concert",
+      "programId": ""
+    },
+    {
+      "id": "smch13",
+      "titleId": "smct13",
+      "date": "2026-10-22",
+      "choirs": [
+        "Concert Choir"
+      ],
+      "event": "Fall Concert",
+      "programId": ""
+    },
+    {
+      "id": "smch14",
+      "titleId": "smct14",
+      "date": "2026-10-22",
+      "choirs": [
+        "Concert Choir"
+      ],
+      "event": "Fall Concert",
+      "programId": ""
+    },
+    {
+      "id": "smch15",
+      "titleId": "smct15",
+      "date": "2025-12-11",
+      "choirs": [
+        "Concert Choir"
+      ],
+      "event": "Winter Concert",
+      "programId": ""
+    },
+    {
+      "id": "smch16",
+      "titleId": "smct16",
+      "date": "2026-12-10",
+      "choirs": [
+        "Concert Choir"
+      ],
+      "event": "Winter Concert",
+      "programId": ""
+    },
+    {
+      "id": "smch17",
+      "titleId": "smct17",
+      "date": "2026-12-10",
+      "choirs": [
+        "Concert Choir"
+      ],
+      "event": "Winter Concert",
+      "programId": ""
+    },
+    {
+      "id": "smch18",
+      "titleId": "smct18",
+      "date": "2024-12-12",
+      "choirs": [
+        "Concert Choir"
+      ],
+      "event": "Winter Concert",
+      "programId": ""
+    },
+    {
+      "id": "smch19",
+      "titleId": "smct19",
+      "date": "2023-04-20",
+      "choirs": [
+        "Concert Choir"
+      ],
+      "event": "Spring Concert",
+      "programId": ""
+    },
+    {
+      "id": "smch21",
+      "titleId": "smct21",
+      "date": "2022-04-21",
+      "choirs": [
+        "Concert Choir"
+      ],
+      "event": "Spring Concert",
+      "programId": ""
+    },
+    {
+      "id": "smch22",
+      "titleId": "smct22",
+      "date": "2025-04-24",
+      "choirs": [
+        "Chamber Choir"
+      ],
+      "event": "Spring Concert",
+      "programId": ""
+    }
+  ],
+  "recentYears": 4,
+  "bookletDefaults": {
+    "format": "letter",
+    "style": "classic",
+    "logo": "",
+    "staff": "",
+    "thanks": "",
+    "sponsors": "",
+    "ads": [],
+    "backLine": "",
+    "noteTitle": "",
+    "sections": {}
+  },
+  "savedAt": "2026-12-29T04:58:08.706Z"
+}

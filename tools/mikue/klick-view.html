@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta http-equiv="Content-Security-Policy"
+      content="default-src 'self' file:; script-src 'self' file:; style-src 'self' file: 'unsafe-inline'; font-src 'self' file: data:; img-src 'self' file: data:">
+<title>MiKue · Klick View</title>
+<link rel="stylesheet" href="mi-fonts.css">
+<link rel="stylesheet" href="mi-theme.css">
+<link rel="stylesheet" href="klick-view.css">
+</head>
+<body class="idle dim">
+
+<header class="kv-head">
+  <div class="mi-brand-name kv-brand">M<span class="mi-brand-i">i</span>KLICK</div>
+  <div class="kv-meta" id="kvMeta"></div>
+  <div class="kv-muted" id="kvMuted" title="The click is muted; beats still show here">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9h4l5-4v14l-5-4H4z" fill="currentColor"/><path d="M16 9l5 6M21 9l-5 6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    Visual only
+  </div>
+</header>
+
+<main class="kv-now">
+  <div class="kv-title">
+    <div class="kv-state" id="kvState"></div>
+    <div class="kv-cue" id="kvCue">No Klick cue running</div>
+  </div>
+  <div class="kv-row">
+    <div class="kv-measure">
+      <div class="kv-num" id="kvNum">–</div>
+      <div class="kv-label" id="kvLabel">Waiting for GO</div>
+    </div>
+    <div class="kv-beats" id="kvBeats" aria-hidden="true"></div>
+  </div>
+  <!-- Patch changes (MIDI out, 2026-11-21): the next one, or the one just sent -->
+  <div class="kv-patch off" id="kvPatch"><span class="kv-patch-k" id="kvPatchK">Next patch</span><span class="kv-patch-at" id="kvPatchAt"></span><span class="kv-patch-v" id="kvPatchV"></span></div>
+  <button class="mi-btn mi-btn-go kv-release" id="kvRelease" title="Go on after the hold (GO, Space or a pedal does this too)">Release hold</button>
+</main>
+
+<section class="kv-strip" id="kvStrip">
+  <canvas id="kvCanvas"></canvas>
+</section>
+
+<footer class="kv-transport">
+  <button class="mi-btn kv-btn" id="kvRestart" title="Back to the start of the count-in (Home)">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 5v14" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/><path d="M18 6l-8 6 8 6z" fill="currentColor"/></svg>
+    Restart</button>
+  <button class="mi-btn kv-btn" id="kvPrev" title="Back one measure (←)">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    Measure</button>
+  <button class="mi-btn kv-btn" id="kvNext" title="Forward one measure (→)">
+    Measure
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+  <button class="mi-btn kv-btn" id="kvVisual" title="Mute or unmute the click; the beat keeps showing here">Visual only</button>
+  <button class="mi-btn kv-btn kv-resend" id="kvResend" title="Send every keyboard its current patch again (after a sound was changed by hand)">Resend patches</button>
+  <!-- Sound pads (2026-12-07): opens the show's pads here, always live -->
+  <button class="mi-btn kv-btn kv-padsbtn" id="kvPads" title="Sound pads: click a pad to fire it">Pads</button>
+  <!-- Dim (2026-12-18): darker grays instead of white, for a screen the audience can see -->
+  <button class="mi-btn kv-btn kv-dimbtn on" id="kvDim" title="Dim: darker grays instead of white (for a screen facing the audience)">Dim</button>
+  <div class="kv-fill"></div>
+  <!-- Stop sits beside ◀ Cue (2026-12-18) -->
+  <button class="mi-btn mi-btn-stop kv-btn" id="kvStop" title="Stop this Klick cue">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="6" width="12" height="12" rx="1.5" fill="currentColor"/></svg>
+    Stop</button>
+  <!-- Pick a cue (2026-12-18): moves standby up or down the list without playing it -->
+  <button class="mi-btn kv-btn kv-cuebtn" id="kvCuePrev" title="Cue up the cue before (↑). GO or Start Song plays it.">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    Cue</button>
+  <div class="kv-next" id="kvNextLine"><span class="kv-next-k">Next</span><span class="kv-next-v" id="kvNextName">—</span></div>
+  <button class="mi-btn kv-btn kv-cuebtn" id="kvCueNext" title="Cue up the next cue (↓). GO or Start Song plays it.">
+    Cue
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+  <button class="mi-btn mi-btn-go kv-btn kv-nextbtn" id="kvNextSong" title="Stop this song and start the next Klick cue" disabled>
+    Next Song
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 6l8 6-8 6z" fill="currentColor"/><path d="M17 6v12" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg></button>
+  <div class="kv-keys">SPACE = GO · ESC = STOP ALL · ← → = MEASURE · ↑ ↓ = PICK CUE · DRAG THE STRIP TO SCRUB · KEY TRIGGERS AND PEDALS WORK HERE TOO</div>
+</footer>
+
+<!-- Sound pads (2026-12-07): the show's pads, fired in the main window; slides in from the right like MiKue's Pads panel -->
+<aside class="mi-side-panel kv-pads" id="kvPadsPanel" aria-label="Pads">
+  <div class="mi-sp-header">
+    <div class="mi-sp-title">Pads</div>
+    <button class="mi-btn-close" id="kvPadsClose">Close</button>
+  </div>
+  <div class="kv-pads-body mi-scroll">
+    <div class="pad-grid" id="kvPadGrid"></div>
+    <div class="pad-hint" id="kvPadHint">Click a pad to fire it. Toggle pads fade out on a second click.</div>
+  </div>
+</aside>
+
+<script src="klick-time.js"></script>
+<script src="klick-view.js"></script>
+</body>
+</html>

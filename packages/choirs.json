@@ -1,0 +1,20 @@
+{
+  "id": "mikollection-choirs",
+  "name": "MiKollection for Choirs",
+  "appId": "com.michaelpierson.mikollection.choirs",
+  "apps": ["mikast", "mistage", "mikue", "mikostume", "mikhoral"],
+  "guide": "MiKollection_Choirs_Guide_v1.html",
+  "sample": "Meadowlark Choirs 2026-27",
+  "sampleLibrary": "Meadowlark Choral Library",
+  "production": { "noun": "School Year", "askName": ["mistage", "mikue"], "outside": ["mikhoral"] },
+  "about": { "mikast": "Singers & groups" },
+  "dialogWords": { "mikast": [["Production", "Roster"], ["production", "roster"]] },
+  "fileWords": { "mikast": {
+    "signin-page.html": [["stage manager", "director"]],
+    "signin-main.js": [["Ask the stage manager.", "Ask the director."]]
+  } },
+  "startTiles": {
+    "mistage": { "hide": ["dramatic"], "columns": 3 },
+    "mikostume": { "hide": ["production"], "columns": 3 }
+  }
+}

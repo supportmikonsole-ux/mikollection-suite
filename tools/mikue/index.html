@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta http-equiv="Content-Security-Policy"
+      content="default-src 'self' file:; script-src 'self' file:; style-src 'self' file: 'unsafe-inline'; font-src 'self' file: data:; img-src 'self' file: data: https://freesound.org https://cdn.freesound.org; media-src 'self' file: blob: data:; connect-src 'self' http://localhost:* http://127.0.0.1:*">
+<title>MiKue</title>
+<link rel="stylesheet" href="mi-fonts.css">
+<link rel="stylesheet" href="mi-theme.css">
+<link rel="stylesheet" href="mikue.css">
+</head>
+<body>
+
+<div id="frame">
+<div class="mi-console" id="console">
+  <!-- Brushed aluminum texture (same filter as MiKonsole) -->
+  <div class="mi-console-texture">
+    <svg xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice">
+      <defs>
+        <filter id="hbrush" x="0%" y="0%" width="100%" height="100%" color-interpolation-filters="sRGB" primitiveUnits="userSpaceOnUse">
+          <feTurbulence type="turbulence" baseFrequency="0.003 0.33" numOctaves="3" seed="29" result="scratches"/>
+          <feColorMatrix type="saturate" values="0" in="scratches" result="gs"/>
+          <feComponentTransfer in="gs" result="cs">
+            <feFuncR type="linear" slope="2.6" intercept="-0.75"/>
+            <feFuncG type="linear" slope="2.6" intercept="-0.75"/>
+            <feFuncB type="linear" slope="2.6" intercept="-0.75"/>
+          </feComponentTransfer>
+          <feTurbulence type="turbulence" baseFrequency="0.001 0.25" numOctaves="1" seed="7" result="bands"/>
+          <feColorMatrix type="saturate" values="0" in="bands" result="gb"/>
+          <feComponentTransfer in="gb" result="cb">
+            <feFuncR type="linear" slope="0.5" intercept="-0.08"/>
+            <feFuncG type="linear" slope="0.5" intercept="-0.08"/>
+            <feFuncB type="linear" slope="0.5" intercept="-0.08"/>
+          </feComponentTransfer>
+          <feBlend in="cs" in2="cb" mode="screen" result="combined"/>
+          <feTurbulence type="fractalNoise" baseFrequency="0.55" numOctaves="4" seed="17" result="grain"/>
+          <feColorMatrix type="saturate" values="0" in="grain" result="gg"/>
+          <feBlend in="combined" in2="gg" mode="screen" result="full"/>
+          <feBlend in="SourceGraphic" in2="full" mode="soft-light" result="out"/>
+          <feComposite in="out" in2="SourceGraphic" operator="in"/>
+        </filter>
+      </defs>
+      <rect width="100%" height="100%" fill="#2c2c2c"/>
+      <rect width="100%" height="100%" filter="url(#hbrush)" opacity="0.11" fill="#949292"/>
+    </svg>
+  </div>
+
+  <div id="consoleInner">
+    <!-- ── Header ─────────────────────────────────────────────────── -->
+    <div class="mi-header">
+      <div class="mi-header-left">
+      <div class="mi-brand">
+        <svg width="40" height="50" viewBox="0 0 32 40" fill="none" style="display:block;flex-shrink:0">
+          <path d="M6 15 H11 L18 9 V31 L11 25 H6 Z" stroke="#d4a84b" stroke-width="1.5" stroke-linejoin="round"/>
+          <path d="M22 15.5 Q25 20 22 24.5" stroke="#d4a84b" stroke-width="1.5" stroke-linecap="round"/>
+          <path d="M25 12 Q30 20 25 28" stroke="#d4a84b" stroke-width="1.5" stroke-linecap="round" opacity="0.6"/>
+          <rect x="6" y="15" width="5" height="10" fill="#d4a84b" opacity="0.3"/>
+        </svg>
+        <div>
+          <div class="mi-brand-name">M<span class="mi-brand-i">i</span>KUE</div>
+          <div class="mi-brand-sub">Sound Cue Player</div>
+        </div>
+      </div>
+
+      <!-- File area: same look as MiKonsole's file bar, in the header -->
+      <div class="mi-file">
+        <div class="mi-file-label">Show</div>
+        <div class="mi-file-name" id="showName" title="Not saved yet">Untitled Show</div>
+        <button class="mi-file-btn" id="btnNew" title="New show (Ctrl+N)">New</button>
+        <button class="mi-file-btn" id="btnOpen" title="Open a show (Ctrl+O)">Open</button>
+        <button class="mi-file-btn" id="btnSave" title="Save (Ctrl+S)">Save</button>
+        <button class="mi-file-btn" id="btnSaveAs" title="Save under a new name (Ctrl+Shift+S)">Save As</button>
+        <div class="mi-file-status" id="fileStatus">unsaved</div>
+      </div>
+      </div>
+
+      <div class="mi-status-bar">
+        <div class="mi-status" id="mkStatus" title="Link to MiKonsole through its phone-remote relay">
+          <span class="mi-dot"></span><span id="mkStatusText">MiKonsole: off</span>
+        </div>
+        <div class="hdr-sep"></div>
+        <!-- Out moved to the meters box; Pads + Freesound moved to the cue toolbar (Mike, 2026-11-14) -->
+        <button class="mi-btn kl-route-btn" id="btnKlickRoute" title="MiKlick: Klick View and where the click goes">Klick · Mix</button>
+        <div class="hdr-sep"></div>
+        <div class="seg" role="group" aria-label="Mode">
+          <button class="mi-btn seg-btn" id="btnEditMode">Edit</button>
+          <button class="mi-btn seg-btn" id="btnShowMode">Show</button>
+        </div>
+        <div class="hdr-sep"></div>
+        <!-- Utilities menu (2026.01 step 2: like the other apps; replaces the ? button) -->
+        <div class="mi-menu" id="utilWrap">
+          <button class="mi-btn" id="btnUtil" aria-haspopup="true" aria-expanded="false" title="Manual, version">Utilities <span class="menu-caret">▾</span></button>
+          <div class="menu-list" id="utilMenu" role="menu">
+            <button class="menu-item" role="menuitem" id="miNormalize"><span>Normalize…</span><span class="menu-hint">loudness</span></button>
+            <button class="menu-item" role="menuitem" id="miManual"><span>User Manual</span><span class="menu-hint">F1</span></button>
+            <button class="menu-item" role="menuitem" id="miAbout"><span>About MiKue</span><span class="menu-hint">version</span></button>
+          </div>
+        </div>
+        <div class="hdr-sep"></div>
+        <button class="mi-btn mi-btn-exit" id="btnExit">Exit</button>
+      </div>
+    </div>
+
+    <!-- ── Body ───────────────────────────────────────────────────── -->
+    <div id="body">
+      <!-- Transport column -->
+      <div id="transport">
+        <!-- Now Playing is the big line; Standby sits under it, smaller (Mike, 2026-11-14) -->
+        <div class="standby np-idle" id="npBox">
+          <div class="mi-label">Now Playing</div>
+          <div class="np-main">
+            <div class="np-num" id="npNum"></div>
+            <div class="standby-text">
+              <div class="np-name" id="npName">Nothing playing</div>
+              <div class="standby-meta" id="npMeta"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Standby as a ticket; round brass GO with Stop All beside it (2026.02 reskin) -->
+        <div class="mi-ticket sb-sub">
+          <div class="mi-ticket-stub">
+            <div class="mi-ticket-label">Standby</div>
+            <div class="standby-num" id="standbyNum">-</div>
+          </div>
+          <div class="mi-ticket-body">
+            <div class="standby-name" id="standbyName">No cues</div>
+            <div class="standby-meta" id="standbyMeta"></div>
+            <div class="standby-notes" id="standbyNotes"></div>
+          </div>
+        </div>
+
+        <div class="mi-go-row">
+          <button class="mi-btn-go mi-go-round" id="btnGo">GO</button>
+          <div class="mi-go-side">
+            <div class="mi-armed">Armed</div>
+            <button class="mi-btn mi-btn-stop" id="btnStopAll" title="Fade everything out over 1 s. Press again to stop instantly.">Stop All</button>
+            <div class="hint">SPACE&nbsp;=&nbsp;GO<br>ESC&nbsp;=&nbsp;STOP&nbsp;ALL (twice&nbsp;=&nbsp;instant)<br>↑↓&nbsp;=&nbsp;STANDBY</div>
+          </div>
+        </div>
+
+        <div class="playing">
+          <div class="section-head"><span class="mi-label">Playing</span><span class="mi-label" id="playingCount"></span></div>
+          <div class="playing-list mi-scroll" id="playingList"></div>
+        </div>
+
+        <div class="meters">
+          <!-- Output device, above the meters it feeds (Mike, 2026-11-14) -->
+          <label class="out-wrap meter-out" title="Audio output device">
+            <span class="mi-label">Out</span>
+            <select id="outputSelect" class="mi-select"></select>
+          </label>
+          <div class="meter-row"><span class="mi-label">L</span><div class="meter"><div class="meter-fill" id="meterL"></div><div class="meter-peak" id="peakL"></div></div></div>
+          <div class="meter-row"><span class="mi-label">R</span><div class="meter"><div class="meter-fill" id="meterR"></div><div class="meter-peak" id="peakR"></div></div></div>
+          <div class="meter-scale"><span>-60</span><span>-40</span><span>-20</span><span>-10</span><span>-6</span><span>0</span></div>
+          <!-- Show-wide Normalize (normalize.js; Mike, 2026-12-05): its row comes out of the Playing box's height -->
+          <label class="f-check meter-norm" title="Play tracks at matched loudness (Edit mode to change)">
+            <input type="checkbox" id="normMaster" checked> Normalize <span class="meter-norm-t" id="normMasterTarget">−20 LUFS</span>
+          </label>
+        </div>
+      </div>
+
+      <!-- Cue list column -->
+      <div id="cuelistWrap">
+        <div class="toolbar" id="toolbar">
+          <!-- Show-mode banner: shares the row with Pads (2026-11-16); hidden in Edit mode -->
+          <div class="show-lock tb-keep" id="showLock">SHOW MODE · editing locked</div>
+          <button class="mi-btn add-btn mk-iconkey t-audio" data-add="audio" title="Add an audio cue"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9h4l5-4v14l-5-4H4z M16 9a4 4 0 0 1 0 6 M18.5 6.5a7.5 7.5 0 0 1 0 11"/></svg><span>Audio</span></button>
+          <button class="mi-btn add-btn mk-iconkey t-fade" data-add="fade" title="Add a fade cue"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h4l10 12h4 M3 18h18"/></svg><span>Fade</span></button>
+          <button class="mi-btn add-btn mk-iconkey t-stop" data-add="stop" title="Add a stop cue"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6h12v12H6z"/></svg><span>Stop</span></button>
+          <button class="mi-btn add-btn mk-iconkey t-memo" data-add="memo" title="Add a memo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h14v16H5z M8 9h8 M8 13h8 M8 17h5"/></svg><span>Memo</span></button>
+          <button class="mi-btn add-btn mk-iconkey t-mk" data-add="mikonsole" title="Add a MiKonsole cue"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4v16 M12 4v16 M18 4v16 M4 14h4 M10 8h4 M16 12h4"/></svg><span>M<span class="kl-i">i</span>Konsole</span></button>
+          <button class="mi-btn add-btn mk-iconkey t-klick" data-add="klick" title="Add a Klick cue"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3h6l4 18H5z M12 17l4-10"/></svg><span>Klick</span></button>
+          <button class="mi-btn add-btn mk-iconkey t-midi" data-add="midi" title="Add a MIDI cue: patch changes for your keyboards"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18v12H3z M6 6v7h3V6 M10.5 6v7h3V6 M15 6v7h3V6 M7.5 13v5 M12 13v5 M16.5 13v5"/></svg><span>MIDI</span></button>
+          <div class="tb-sep"></div>
+          <button class="mi-btn" id="btnInspect">Inspect</button>
+          <button class="mi-btn" id="btnRenumber" title="Renumber every cue 1, 2, 3… in list order (asks first)">Renumber</button>
+          <!-- Allow Overlap (2026-12-07): off (default) = a GO fades out the cue playing; saved in the show -->
+          <label class="f-check tb-check" title="Off: GO fades out the cue that's playing, so one plays at a time. On: cues play over each other."><input type="checkbox" id="chkOverlap"> Allow Overlap</label>
+          <div class="tb-fill"></div>
+          <!-- Pads + Freesound, right-justified (moved from the header; cue count removed; Mike, 2026-11-14) -->
+          <button class="mi-btn tb-keep" id="btnPads" title="Sound pads: click to fire, usable in Show mode">Pads</button>
+          <button class="mi-btn" id="btnFs" title="Find sound effects on freesound.org">Freesound</button>
+        </div>
+
+        <div class="cue-head">
+          <div>#</div><div>Type</div><div>Name</div><div>Target / File</div>
+          <div class="r">Pre-wait</div><div class="r">Length</div><div>Then</div><div></div>
+        </div>
+        <div class="mi-frame cue-frame"><div class="cue-list mi-scroll" id="cueList"></div></div>
+
+        <!-- Waveform dock (Edit mode) -->
+        <div class="wave-dock" id="waveDock">
+          <div class="wave-bar">
+            <span class="mi-label">Waveform</span>
+            <span class="wave-title" id="waveTitle"></span>
+            <span class="wave-info" id="waveInfo"></span>
+            <div class="tb-fill"></div>
+            <label class="out-wrap" title="Where Preview plays. Headphones let you audition without the house speakers.">
+              <span class="mi-label">Preview out</span>
+              <select id="previewSelect" class="mi-select"></select>
+            </label>
+            <button class="mi-btn" id="btnWaveFit" title="Zoom out to the whole file">Fit</button>
+            <button class="mi-btn wave-preview" id="btnPreview">▶ Preview</button>
+            <button class="wave-collapse" id="btnWaveCollapse" title="Hide the waveform">▾</button>
+          </div>
+          <div class="wave-canvas-wrap">
+            <canvas id="waveCanvas"></canvas>
+            <div class="wave-empty" id="waveEmpty">Select an audio cue to see its waveform.</div>
+          </div>
+          <div class="wave-hint">Drag S / E to trim · drag the ◆ diamonds to set fades · click to set where Preview starts · drag to scroll · wheel to zoom (Shift+wheel scrolls)</div>
+        </div>
+
+        <!-- Inspector: overlay side panel, closes only with its own button -->
+        <div class="mi-side-panel" id="inspector">
+          <div class="mi-sp-header">
+            <div class="mi-sp-title">Cue <span id="inspNum"></span></div>
+            <div class="tb-fill"></div>
+            <button class="mi-btn kl-help-btn hidden" id="btnKlickHelp">Help</button>
+            <button class="mi-btn-close" id="btnInspClose">Close</button>
+          </div>
+          <div class="insp-body mi-scroll" id="inspBody"></div>
+        </div>
+
+        <!-- Freesound: search and add sounds (Edit mode) -->
+        <div class="mi-side-panel" id="fsPanel">
+          <div class="mi-sp-header">
+            <div class="mi-sp-title">Freesound</div>
+            <button class="mi-btn-close" id="btnFsClose">Close</button>
+          </div>
+          <div class="fs-body">
+            <div class="fs-key hidden" id="fsKeyBox"></div>
+            <div class="fs-search">
+              <input class="mi-input" id="fsQuery" placeholder="Search sounds: thunder, doorbell, crowd…" spellcheck="false">
+              <button class="mi-btn" id="btnFsSearch">Search</button>
+            </div>
+            <div class="fs-filters">
+              <label><span class="mi-label">Length</span>
+                <select class="mi-select" id="fsDur">
+                  <option value="0">Any</option><option value="5">Under 5 s</option><option value="10" selected>Under 10 s</option>
+                  <option value="30">Under 30 s</option><option value="60">Under 1 min</option><option value="300">Under 5 min</option>
+                </select></label>
+              <label><span class="mi-label">License</span>
+                <select class="mi-select" id="fsLic">
+                  <option value="safe" selected>CC0 + Attribution</option><option value="cc0">CC0 only</option><option value="all">All (incl. NonCommercial)</option>
+                </select></label>
+              <label><span class="mi-label">Sort</span>
+                <select class="mi-select" id="fsSort">
+                  <option value="score" selected>Best match</option><option value="rating">Top rated</option><option value="downloads">Most downloaded</option><option value="shortest">Shortest</option>
+                </select></label>
+            </div>
+            <div class="fs-status" id="fsStatus"></div>
+            <div class="fs-results mi-scroll" id="fsResults"></div>
+            <div class="fs-foot">
+              <button class="mi-btn" id="btnFsCredits">Sound Credits…</button>
+              <div class="tb-fill"></div>
+              <span class="mi-label" id="fsKeyInfo"></span>
+              <button class="fs-link" id="btnFsKey">API key…</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Sound pads: overlay side panel, stays usable in Show mode -->
+        <div class="mi-side-panel" id="padsPanel">
+          <div class="mi-sp-header">
+            <div class="mi-sp-title">Pads</div>
+            <button class="mi-btn-close" id="btnPadsClose">Close</button>
+          </div>
+          <div class="pads-body mi-scroll">
+            <div class="pad-grid" id="padGrid"></div>
+            <div class="pad-hint">Click a pad to fire it. <span class="edit-only">Click ✎ to set one up, or drag an audio file onto it. Drag a pad to move it.</span></div>
+            <div class="pad-editor" id="padEditor"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+</div>
+
+<!-- Click output pop-up (MiKlick routing + offset) -->
+<div class="kl-pop" id="klickOffsetPop" role="dialog" aria-label="Click output">
+  <div class="kl-pop-title">M<span class="kl-i">i</span>KLICK</div>
+  <div class="kl-pop-top">
+    <button class="mi-btn kl-pop-view" id="btnKlickView" title="Measure number and beats for the conductor, in its own window">Klick View</button>
+    <button class="mi-btn kl-pop-view" id="btnKeyTriggers" title="Bind keys, Bluetooth pedals or clickers to GO, Next Song and more">Key Triggers…</button>
+    <button class="mi-btn kl-pop-view" id="btnMidiTriggers" title="Bind MIDI pedals, notes or controllers to GO, Next Song and more">MIDI…</button>
+  </div>
+  <div class="kl-pop-sub">Click output</div>
+  <div class="kl-pop-row"><select id="klickRouteSelect" class="mi-select"></select></div>
+  <div class="kl-pop-note" id="klickRouteNote"></div>
+  <div class="kl-pop-dev" id="klickDevRows">
+  <div class="kl-pop-sub">Click offset</div>
+  <div class="kl-pop-row">
+    <input class="mi-input" type="number" step="1" min="-500" max="500" id="klickOffsetNum">
+    <span class="mi-label">ms</span>
+    <input type="range" min="-200" max="200" step="1" id="klickOffsetRange">
+  </div>
+  <div class="kl-pop-note">Two audio devices don’t play at exactly the same moment. Play the test, then move the offset until the high click (click device) and the low click (show output) land together. Positive = click later.</div>
+  </div>
+  <div class="kl-pop-btns">
+    <button class="mi-btn" id="btnKlickTest">▶ Test 4 s</button>
+    <div class="tb-fill"></div>
+    <button class="mi-btn-close" id="btnKlickPopClose">Close</button>
+  </div>
+</div>
+
+<!-- Key Triggers (same as MiKonsole's) -->
+<div class="kt-overlay" id="ktOverlay">
+  <div class="kt-modal" role="dialog" aria-label="Key Triggers">
+    <div class="kt-head">
+      <div>
+        <div class="kt-title">Key Triggers</div>
+        <div class="kt-sub">Bind any key or pedal to a MiKue action</div>
+      </div>
+      <button class="mi-btn-close" id="btnKtClose">Close</button>
+    </div>
+    <div class="kt-info">Click <strong>Learn</strong> next to an action, then press the key or pedal you want to assign. Works with any keyboard, Bluetooth pedal, foot switch or presentation clicker, with MiKue or Klick View in front. Saved with the show.</div>
+    <div class="kt-rows mi-scroll" id="ktRows"></div>
+    <div class="kt-foot">
+      <div class="kt-indicator" id="ktIndicator"><span class="kt-dot"></span><span id="ktIndicatorLabel">waiting for input…</span></div>
+      <button class="mi-btn mi-btn-stop" id="btnKtClearAll">Clear All</button>
+    </div>
+  </div>
+</div>
+
+<!-- MIDI triggers (like MiKonsole's MIDI window) -->
+<div class="kt-overlay" id="midiOverlay">
+  <div class="kt-modal" role="dialog" aria-label="MIDI">
+    <div class="kt-head">
+      <div>
+        <div class="kt-title">MIDI</div>
+        <div class="kt-sub">Triggers coming in, patch changes going out to your keyboards</div>
+      </div>
+      <button class="mi-btn-close" id="btnMidiClose">Close</button>
+    </div>
+    <!-- Tabs (MIDI out Phase 1, 2026-11-21): Triggers = the window as it was; Keyboards = midi-out.js -->
+    <div class="mo-tabs" role="tablist">
+      <button class="mi-btn mo-tab on" data-mo-tab="in" role="tab">Triggers · MIDI in</button>
+      <button class="mi-btn mo-tab" data-mo-tab="out" role="tab">Keyboards · MIDI out</button>
+    </div>
+    <div class="midi-pane" id="midiInPane">
+    <div class="midi-status">
+      <span class="midi-dot" id="midiStatusDot"></span>
+      <span id="midiStatusText">MIDI is off.</span>
+      <div class="tb-fill"></div>
+      <label class="midi-ch"><span class="mi-label">Channel</span>
+        <select class="mi-select" id="midiChannelSel">
+          <option value="0">All</option><option value="1">1</option><option value="2">2</option><option value="3">3</option><option value="4">4</option><option value="5">5</option><option value="6">6</option><option value="7">7</option><option value="8">8</option><option value="9">9</option><option value="10">10</option><option value="11">11</option><option value="12">12</option><option value="13">13</option><option value="14">14</option><option value="15">15</option><option value="16">16</option>
+        </select></label>
+      <button class="mi-btn" id="btnMidiEnable">Enable MIDI</button>
+    </div>
+    <div class="kt-info">Click <strong>Learn</strong> next to an action, then press the pedal or play the note. Notes fire on Note On; pedals that send a controller (CC) fire once per press. Saved with the show; a show with MIDI triggers turns MIDI on when it opens.</div>
+    <div class="kt-rows mi-scroll" id="midiRows"></div>
+    <div class="kt-foot">
+      <div class="kt-indicator" id="midiIndicator"><span class="kt-dot"></span><span id="midiIndicatorLabel">waiting for input…</span></div>
+      <button class="mi-btn mi-btn-stop" id="btnMidiClearAll">Clear All</button>
+    </div>
+    </div>
+    <div class="midi-pane hidden" id="midiOutPane">
+      <div class="midi-status">
+        <span class="midi-dot" id="moStatusDot"></span>
+        <span id="moStatusText">MIDI is off.</span>
+        <div class="tb-fill"></div>
+        <button class="mi-btn" id="btnMoEnable">Enable MIDI</button>
+      </div>
+      <div class="kt-info">Add each keyboard MiKue changes patches on: the MIDI <strong>port</strong> it’s connected to and the <strong>channel</strong> it receives on, then its patches. <strong>Learn</strong> fills a patch in from the keyboard: click it, then choose the sound on the keyboard. MIDI cues send the patches on GO. Saved with the show.</div>
+      <div class="kt-rows mi-scroll" id="moDevs"></div>
+      <div class="kt-foot">
+        <div class="kt-indicator" id="moIndicator"><span class="kt-dot"></span><span id="moIndicatorLabel">waiting…</span></div>
+        <div class="tb-fill"></div>
+        <button class="mi-btn" id="btnMoResend" title="Send every keyboard its current patch again (after a sound was changed by hand)">Resend patches</button>
+        <button class="mi-btn" id="btnMoAddDev">+ Keyboard</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Modal -->
+<div class="modal-overlay" id="modalOverlay">
+  <div class="modal">
+    <div class="modal-msg" id="modalMsg"></div>
+    <div class="modal-detail" id="modalDetail"></div>
+    <div class="modal-btns" id="modalBtns"></div>
+  </div>
+</div>
+
+<!-- Start screen (2026.01 step 2): shown when the app opens, and for New -->
+<div class="start-overlay" id="startOverlay">
+  <div class="start-box" id="startBody"></div>
+</div>
+<div id="toasts"></div>
+
+<script src="cue-engine.js"></script>
+<script src="klick-time.js"></script>
+<script src="klick-engine.js"></script>
+<script src="klick-detect.js"></script>
+<script src="mikonsole-link.js"></script>
+<script src="wave.js"></script>
+<script src="app.js"></script>
+<script src="normalize.js"></script>
+<script src="klick-app.js"></script>
+<script src="key-triggers.js"></script>
+<script src="midi-triggers.js"></script>
+<script src="midi-out.js"></script>
+<script src="mi-menubar.js"></script>
+</body>
+</html>

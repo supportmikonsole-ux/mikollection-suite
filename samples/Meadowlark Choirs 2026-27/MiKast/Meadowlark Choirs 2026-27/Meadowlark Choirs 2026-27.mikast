@@ -1,0 +1,1717 @@
+{
+  "format": "mikast",
+  "version": 1,
+  "id": "smcrostermeadow",
+  "name": "Meadowlark Choirs 2026-27",
+  "measUnit": "in",
+  "numbers": {
+    "mode": "random"
+  },
+  "groups": [
+    {
+      "id": "smcgconc",
+      "name": "Concert Choir"
+    },
+    {
+      "id": "smcgcham",
+      "name": "Chamber Choir"
+    },
+    {
+      "id": "smcgstaf",
+      "name": "Staff"
+    }
+  ],
+  "people": [
+    {
+      "id": "smcp01",
+      "first": "Adeline",
+      "last": "Tremaine",
+      "display": "",
+      "pronouns": "she/her",
+      "number": "62158",
+      "role": "",
+      "section": "S1",
+      "billing": "",
+      "groups": [
+        "smcgconc",
+        "smcgcham"
+      ],
+      "phone": "(573)555-0130",
+      "email": "adeline.tremaine@example.com",
+      "notes": "",
+      "active": true,
+      "headshot": {
+        "path": "headshots/smcp01.jpg"
+      },
+      "meas": {
+        "height": "5'2\"",
+        "chest": "34",
+        "waist": "37",
+        "inseam": "29"
+      },
+      "added": "2026-08-20T10:00:00.000Z"
+    },
+    {
+      "id": "smcp02",
+      "first": "Bianca",
+      "last": "Okonkwo",
+      "display": "",
+      "pronouns": "she/her",
+      "number": "43148",
+      "role": "",
+      "section": "S1",
+      "billing": "",
+      "groups": [
+        "smcgconc"
+      ],
+      "phone": "(573)555-0131",
+      "email": "bianca.okonkwo@example.com",
+      "notes": "",
+      "active": true,
+      "headshot": {
+        "path": "headshots/smcp02.jpg"
+      },
+      "meas": {
+        "height": "5'2\""
+      },
+      "added": "2026-08-20T10:01:00.000Z"
+    },
+    {
+      "id": "smcp03",
+      "first": "Chloe",
+      "last": "Winslow",
+      "display": "",
+      "pronouns": "she/her",
+      "number": "89323",
+      "role": "",
+      "section": "S1",
+      "billing": "",
+      "groups": [
+        "smcgconc",
+        "smcgcham"
+      ],
+      "phone": "(573)555-0132",
+      "email": "chloe.winslow@example.com",
+      "notes": "",
+      "active": true,
+      "headshot": {
+        "path": "headshots/smcp03.jpg"
+      },
+      "meas": {
+        "height": "5'6\"",
+        "chest": "32",
+        "waist": "29",
+        "inseam": "31"
+      },
+      "added": "2026-08-20T10:02:00.000Z"
+    },
+    {
+      "id": "smcp04",
+      "first": "Daphne",
+      "last": "Zielinski",
+      "display": "",
+      "pronouns": "she/her",
+      "number": "30469",
+      "role": "",
+      "section": "S1",
+      "billing": "",
+      "groups": [
+        "smcgconc"
+      ],
+      "phone": "(573)555-0133",
+      "email": "daphne.zielinski@example.com",
+      "notes": "Bee-sting allergy. EpiPen in the choir office.",
+      "active": true,
+      "headshot": {
+        "path": "headshots/smcp04.jpg"
+      },
+      "meas": {
+        "height": "5'1\"",
+        "chest": "36",
+        "waist": "34",
+        "inseam": "34"
+      },
+      "added": "2026-08-20T10:03:00.000Z"
+    },
+    {
+      "id": "smcp05",
+      "first": "Elise",
+      "last": "Ellery",
+      "display": "",
+      "pronouns": "she/her",
+      "number": "82002",
+      "role": "",
+      "section": "S1",
+      "billing": "",
+      "groups": [
+        "smcgconc",
+        "smcgcham"
+      ],
+      "phone": "(573)555-0134",
+      "email": "elise.ellery@example.com",
+      "notes": "",
+      "active": true,
+      "headshot": {
+        "path": "headshots/smcp05.jpg"
+      },
+      "meas": {
+        "height": "5'4\"",
+        "chest": "41",
+        "waist": "27",
+        "inseam": "32"
+      },
+      "added": "2026-08-20T10:04:00.000Z"
+    },
+    {
+      "id": "smcp06",
+      "first": "Freya",
+      "last": "Ingram",
+      "display": "",
+      "pronouns": "she/her",
+      "number": "88797",
+      "role": "",
+      "section": "S2",
+      "billing": "",
+      "groups": [
+        "smcgconc"
+      ],
+      "phone": "(573)555-0135",
+      "email": "freya.ingram@example.com",
+      "notes": "",
+      "active": true,
+      "headshot": {
+        "path": "headshots/smcp06.jpg"
+      },
+      "meas": {
+        "height": "5'7\"",
+        "chest": "41",
+        "waist": "37",
+        "inseam": "30"
+      },
+      "added": "2026-08-20T10:05:00.000Z"
+    },
+    {
+      "id": "smcp07",
+      "first": "Greta",
+      "last": "Eastman",
+      "display": "",
+      "pronouns": "she/her",
+      "number": "77744",
+      "role": "",
+      "section": "S2",
+      "billing": "",
+      "groups": [
+        "smcgconc",
+        "smcgcham"
+      ],
+      "phone": "(573)555-0136",
+      "email": "greta.eastman@example.com",
+      "notes": "",
+      "active": true,
+      "headshot": {
+        "path": "headshots/smcp07.jpg"
+      },
+      "meas": {
+        "height": "5'7\"",
+        "chest": "43",
+        "waist": "35",
+        "inseam": "32"
+      },
+      "added": "2026-08-20T10:06:00.000Z"
+    },
+    {
+      "id": "smcp08",
+      "first": "Imogen",
+      "last": "Iwasaki",
+      "display": "",
+      "pronouns": "she/her",
+      "number": "83489",
+      "role": "",
+      "section": "S2",
+      "billing": "",
+      "groups": [
+        "smcgconc"
+      ],
+      "phone": "(573)555-0137",
+      "email": "imogen.iwasaki@example.com",
+      "notes": "",
+      "active": true,
+      "headshot": {
+        "path": "headshots/smcp08.jpg"
+      },
+      "meas": {
+        "height": "5'7\"",
+        "chest": "41",
+        "waist": "31",
+        "inseam": "29"
+      },
+      "added": "2026-08-20T10:07:00.000Z"
+    },
+    {
+      "id": "smcp09",
+      "first": "Jocelyn",
+      "last": "Cordova",
+      "display": "",
+      "pronouns": "she/her",
+      "number": "56560",
+      "role": "",
+      "section": "S2",
+      "billing": "",
+      "groups": [
+        "smcgconc"
+      ],
+      "phone": "(573)555-0138",
+      "email": "jocelyn.cordova@example.com",
+      "notes": "",
+      "active": true,
+      "headshot": {
+        "path": "headshots/smcp09.jpg"
+      },
+      "meas": {
+        "height": "5'1\"",
+        "chest": "42",
+        "waist": "32",
+        "inseam": "28"
+      },
+      "added": "2026-08-20T10:08:00.000Z"
+    },
+    {
+      "id": "smcp10",
+      "first": "Keiko",
+      "last": "Rosewood",
+      "display": "",
+      "pronouns": "she/her",
+      "number": "19975",
+      "role": "",
+      "section": "S2",
+      "billing": "",
+      "groups": [
+        "smcgconc"
+      ],
+      "phone": "(573)555-0139",
+      "email": "keiko.rosewood@example.com",
+      "notes": "",
+      "active": true,
+      "headshot": {
+        "path": "headshots/smcp10.jpg"
+      },
+      "meas": {
+        "height": "5'8\"",
+        "chest": "42",
+        "waist": "38",
+        "inseam": "34"
+      },
+      "added": "2026-08-20T10:09:00.000Z"
+    },
+    {
+      "id": "smcp11",
+      "first": "Leila",
+      "last": "Farnsworth",
+      "display": "",
+      "pronouns": "she/her",
+      "number": "68727",
+      "role": "",
+      "section": "A1",
+      "billing": "",
+      "groups": [
+        "smcgconc",
+        "smcgcham"
+      ],
+      "phone": "(573)555-0140",
+      "email": "leila.farnsworth@example.com",
+      "notes": "",
+      "active": true,
+      "headshot": {
+        "path": "headshots/smcp11.jpg"
+      },
+      "meas": {
+        "height": "5'2\"",
+        "chest": "32",
+        "waist": "36",
+        "inseam": "33"
+      },
+      "added": "2026-08-20T10:10:00.000Z"
+    },
+    {
+      "id": "smcp12",
+      "first": "Maren",
+      "last": "Dalgaard",
+      "display": "",
+      "pronouns": "she/her",
+      "number": "68017",
+      "role": "",
+      "section": "A1",
+      "billing": "",
+      "groups": [
+        "smcgconc"
+      ],
+      "phone": "(573)555-0141",
+      "email": "maren.dalgaard@example.com",
+      "notes": "",
+      "active": true,
+      "headshot": {
+        "path": "headshots/smcp12.jpg"
+      },
+      "meas": {
+        "height": "5'6\"",
+        "chest": "40",
+        "waist": "32",
+        "inseam": "31"
+      },
+      "added": "2026-08-20T10:11:00.000Z"
+    },
+    {
+      "id": "smcp13",
+      "first": "Noemi",
+      "last": "Mbeki",
+      "display": "",
+      "pronouns": "she/her",
+      "number": "19221",
+      "role": "",
+      "section": "A1",
+      "billing": "",
+      "groups": [
+        "smcgconc",
+        "smcgcham"
+      ],
+      "phone": "(573)555-0142",
+      "email": "noemi.mbeki@example.com",
+      "notes": "",
+      "active": true,
+      "headshot": {
+        "path": "headshots/smcp13.jpg"
+      },
+      "meas": {
+        "height": "5'2\"",
+        "chest": "32",
+        "waist": "36",
+        "inseam": "31"
+      },
+      "added": "2026-08-20T10:12:00.000Z"
+    },
+    {
+      "id": "smcp14",
+      "first": "Opal",
+      "last": "Castillo",
+      "display": "",
+      "pronouns": "they/them",
+      "number": "15510",
+      "role": "",
+      "section": "A1",
+      "billing": "",
+      "groups": [
+        "smcgconc"
+      ],
+      "phone": "(573)555-0143",
+      "email": "opal.castillo@example.com",
+      "notes": "",
+      "active": true,
+      "headshot": {
+        "path": "headshots/smcp14.jpg"
+      },
+      "meas": {
+        "height": "5'1\"",
+        "chest": "43",
+        "waist": "35",
+        "inseam": "34"
+      },
+      "added": "2026-08-20T10:13:00.000Z"
+    },
+    {
+      "id": "smcp15",
+      "first": "Paige",
+      "last": "Bellamy",
+      "display": "",
+      "pronouns": "she/her",
+      "number": "63029",
+      "role": "",
+      "section": "A1",
+      "billing": "",
+      "groups": [
+        "smcgconc",
+        "smcgcham"
+      ],
+      "phone": "(573)555-0144",
+      "email": "paige.bellamy@example.com",
+      "notes": "",
+      "active": true,
+      "headshot": {
+        "path": "headshots/smcp15.jpg"
+      },
+      "meas": {
+        "height": "5'1\"",
+        "chest": "39",
+        "waist": "38",
+        "inseam": "29"
+      },
+      "added": "2026-08-20T10:14:00.000Z"
+    },
+    {
+      "id": "smcp16",
+      "first": "Renata",
+      "last": "Northcott",
+      "display": "",
+      "pronouns": "she/her",
+      "number": "62289",
+      "role": "",
+      "section": "A2",
+      "billing": "",
+      "groups": [
+        "smcgconc"
+      ],
+      "phone": "(573)555-0145",
+      "email": "renata.northcott@example.com",
+      "notes": "",
+      "active": true,
+      "headshot": {
+        "path": "headshots/smcp16.jpg"
+      },
+      "meas": {
+        "height": "5'4\"",
+        "chest": "39",
+        "waist": "29",
+        "inseam": "33"
+      },
+      "added": "2026-08-20T10:15:00.000Z"
+    },
+    {
+      "id": "smcp17",
+      "first": "Selah",
+      "last": "Lindholm",
+      "display": "",
+      "pronouns": "she/her",
+      "number": "95764",
+      "role": "",
+      "section": "A2",
+      "billing": "",
+      "groups": [
+        "smcgconc",
+        "smcgcham"
+      ],
+      "phone": "(573)555-0146",
+      "email": "selah.lindholm@example.com",
+      "notes": "",
+      "active": true,
+      "headshot": {
+        "path": "headshots/smcp17.jpg"
+      },
+      "meas": {
+        "height": "5'7\"",
+        "chest": "39",
+        "waist": "28",
+        "inseam": "31"
+      },
+      "added": "2026-08-20T10:16:00.000Z"
+    },
+    {
+      "id": "smcp18",
+      "first": "Tamsin",
+      "last": "Sandoval",
+      "display": "",
+      "pronouns": "she/her",
+      "number": "58893",
+      "role": "",
+      "section": "A2",
+      "billing": "",
+      "groups": [
+        "smcgconc"
+      ],
+      "phone": "(573)555-0147",
+      "email": "tamsin.sandoval@example.com",
+      "notes": "",
+      "active": true,
+      "headshot": {
+        "path": "headshots/smcp18.jpg"
+      },
+      "meas": {
+        "height": "5'5\"",
+        "chest": "35",
+        "waist": "38",
+        "inseam": "31"
+      },
+      "added": "2026-08-20T10:17:00.000Z"
+    },
+    {
+      "id": "smcp19",
+      "first": "Una",
+      "last": "Ashworth",
+      "display": "",
+      "pronouns": "she/her",
+      "number": "92156",
+      "role": "",
+      "section": "A2",
+      "billing": "",
+      "groups": [
+        "smcgconc"
+      ],
+      "phone": "(573)555-0148",
+      "email": "una.ashworth@example.com",
+      "notes": "",
+      "active": true,
+      "headshot": {
+        "path": "headshots/smcp19.jpg"
+      },
+      "meas": {
+        "height": "5'3\"",
+        "chest": "41",
+        "waist": "36",
+        "inseam": "33"
+      },
+      "added": "2026-08-20T10:18:00.000Z"
+    },
+    {
+      "id": "smcp20",
+      "first": "Anders",
+      "last": "Hollis",
+      "display": "",
+      "pronouns": "he/him",
+      "number": "89376",
+      "role": "",
+      "section": "T1",
+      "billing": "",
+      "groups": [
+        "smcgconc",
+        "smcgcham"
+      ],
+      "phone": "(573)555-0149",
+      "email": "anders.hollis@example.com",
+      "notes": "",
+      "active": true,
+      "headshot": {
+        "path": "headshots/smcp20.jpg"
+      },
+      "meas": {
+        "height": "5'8\"",
+        "chest": "42",
+        "waist": "30",
+        "inseam": "29"
+      },
+      "added": "2026-08-20T10:19:00.000Z"
+    },
+    {
+      "id": "smcp21",
+      "first": "Benedict",
+      "last": "Valencia",
+      "display": "",
+      "pronouns": "he/him",
+      "number": "73071",
+      "role": "",
+      "section": "T1",
+      "billing": "",
+      "groups": [
+        "smcgconc"
+      ],
+      "phone": "(573)555-0150",
+      "email": "benedict.valencia@example.com",
+      "notes": "Leaves by 4:15 on Wednesdays.",
+      "active": true,
+      "headshot": {
+        "path": "headshots/smcp21.jpg"
+      },
+      "meas": {
+        "height": "5'10\""
+      },
+      "added": "2026-08-20T10:20:00.000Z"
+    },
+    {
+      "id": "smcp22",
+      "first": "Caleb",
+      "last": "Yamada",
+      "display": "",
+      "pronouns": "he/him",
+      "number": "60587",
+      "role": "",
+      "section": "T1",
+      "billing": "",
+      "groups": [
+        "smcgconc",
+        "smcgcham"
+      ],
+      "phone": "(573)555-0151",
+      "email": "caleb.yamada@example.com",
+      "notes": "",
+      "active": true,
+      "headshot": {
+        "path": "headshots/smcp22.jpg"
+      },
+      "meas": {
+        "height": "5'9\"",
+        "chest": "38",
+        "waist": "34",
+        "inseam": "33"
+      },
+      "added": "2026-08-20T10:21:00.000Z"
+    },
+    {
+      "id": "smcp23",
+      "first": "Dario",
+      "last": "Fairbanks",
+      "display": "",
+      "pronouns": "he/him",
+      "number": "10836",
+      "role": "",
+      "section": "T1",
+      "billing": "",
+      "groups": [
+        "smcgconc"
+      ],
+      "phone": "(573)555-0152",
+      "email": "dario.fairbanks@example.com",
+      "notes": "",
+      "active": true,
+      "headshot": {
+        "path": "headshots/smcp23.jpg"
+      },
+      "meas": {
+        "height": "6'3\"",
+        "chest": "35",
+        "waist": "30",
+        "inseam": "31"
+      },
+      "added": "2026-08-20T10:22:00.000Z"
+    },
+    {
+      "id": "smcp24",
+      "first": "Ezra",
+      "last": "Quintero",
+      "display": "",
+      "pronouns": "he/him",
+      "number": "29060",
+      "role": "",
+      "section": "T2",
+      "billing": "",
+      "groups": [
+        "smcgconc",
+        "smcgcham"
+      ],
+      "phone": "(573)555-0153",
+      "email": "ezra.quintero@example.com",
+      "notes": "",
+      "active": true,
+      "headshot": {
+        "path": "headshots/smcp24.jpg"
+      },
+      "meas": {
+        "height": "5'10\"",
+        "chest": "34",
+        "waist": "27",
+        "inseam": "32"
+      },
+      "added": "2026-08-20T10:23:00.000Z"
+    },
+    {
+      "id": "smcp25",
+      "first": "Finn",
+      "last": "Delacroix",
+      "display": "",
+      "pronouns": "he/him",
+      "number": "49662",
+      "role": "",
+      "section": "T2",
+      "billing": "",
+      "groups": [
+        "smcgconc"
+      ],
+      "phone": "(573)555-0154",
+      "email": "finn.delacroix@example.com",
+      "notes": "",
+      "active": true,
+      "headshot": {
+        "path": "headshots/smcp25.jpg"
+      },
+      "meas": {
+        "height": "5'6\"",
+        "chest": "38",
+        "waist": "37",
+        "inseam": "33"
+      },
+      "added": "2026-08-20T10:24:00.000Z"
+    },
+    {
+      "id": "smcp26",
+      "first": "Gideon",
+      "last": "Abernathy",
+      "display": "",
+      "pronouns": "he/him",
+      "number": "70601",
+      "role": "",
+      "section": "T2",
+      "billing": "",
+      "groups": [
+        "smcgconc",
+        "smcgcham"
+      ],
+      "phone": "(573)555-0155",
+      "email": "gideon.abernathy@example.com",
+      "notes": "",
+      "active": true,
+      "headshot": {
+        "path": "headshots/smcp26.jpg"
+      },
+      "meas": {
+        "height": "5'10\""
+      },
+      "added": "2026-08-20T10:25:00.000Z"
+    },
+    {
+      "id": "smcp27",
+      "first": "Hugo",
+      "last": "Gupta",
+      "display": "",
+      "pronouns": "he/him",
+      "number": "31815",
+      "role": "",
+      "section": "B1",
+      "billing": "",
+      "groups": [
+        "smcgconc",
+        "smcgcham"
+      ],
+      "phone": "(573)555-0156",
+      "email": "hugo.gupta@example.com",
+      "notes": "",
+      "active": true,
+      "headshot": {
+        "path": "headshots/smcp27.jpg"
+      },
+      "meas": {
+        "height": "5'10\"",
+        "chest": "35",
+        "waist": "36",
+        "inseam": "30"
+      },
+      "added": "2026-08-20T10:26:00.000Z"
+    },
+    {
+      "id": "smcp28",
+      "first": "Isaac",
+      "last": "Grantham",
+      "display": "",
+      "pronouns": "he/him",
+      "number": "58755",
+      "role": "",
+      "section": "B1",
+      "billing": "",
+      "groups": [
+        "smcgconc"
+      ],
+      "phone": "(573)555-0157",
+      "email": "isaac.grantham@example.com",
+      "notes": "",
+      "active": true,
+      "headshot": {
+        "path": "headshots/smcp28.jpg"
+      },
+      "meas": {
+        "height": "5'8\"",
+        "chest": "42",
+        "waist": "29",
+        "inseam": "30"
+      },
+      "added": "2026-08-20T10:27:00.000Z"
+    },
+    {
+      "id": "smcp29",
+      "first": "Jasper",
+      "last": "Pemberton",
+      "display": "",
+      "pronouns": "he/him",
+      "number": "20747",
+      "role": "",
+      "section": "B1",
+      "billing": "",
+      "groups": [
+        "smcgconc",
+        "smcgcham"
+      ],
+      "phone": "(573)555-0158",
+      "email": "jasper.pemberton@example.com",
+      "notes": "",
+      "active": true,
+      "headshot": {
+        "path": "headshots/smcp29.jpg"
+      },
+      "meas": {
+        "height": "5'8\""
+      },
+      "added": "2026-08-20T10:28:00.000Z"
+    },
+    {
+      "id": "smcp30",
+      "first": "Kofi",
+      "last": "Jarvis",
+      "display": "",
+      "pronouns": "he/him",
+      "number": "52219",
+      "role": "",
+      "section": "B1",
+      "billing": "",
+      "groups": [
+        "smcgconc"
+      ],
+      "phone": "(573)555-0159",
+      "email": "kofi.jarvis@example.com",
+      "notes": "",
+      "active": true,
+      "headshot": {
+        "path": "headshots/smcp30.jpg"
+      },
+      "meas": {
+        "height": "5'7\"",
+        "chest": "34",
+        "waist": "36",
+        "inseam": "32"
+      },
+      "added": "2026-08-20T10:29:00.000Z"
+    },
+    {
+      "id": "smcp31",
+      "first": "Lorenzo",
+      "last": "Underhill",
+      "display": "",
+      "pronouns": "he/him",
+      "number": "36198",
+      "role": "",
+      "section": "B2",
+      "billing": "",
+      "groups": [
+        "smcgconc",
+        "smcgcham"
+      ],
+      "phone": "(573)555-0160",
+      "email": "lorenzo.underhill@example.com",
+      "notes": "",
+      "active": true,
+      "headshot": {
+        "path": "headshots/smcp31.jpg"
+      },
+      "meas": {
+        "height": "5'10\"",
+        "chest": "43",
+        "waist": "30",
+        "inseam": "33"
+      },
+      "added": "2026-08-20T10:30:00.000Z"
+    },
+    {
+      "id": "smcp32",
+      "first": "Magnus",
+      "last": "Hathaway",
+      "display": "",
+      "pronouns": "he/him",
+      "number": "59675",
+      "role": "",
+      "section": "B2",
+      "billing": "",
+      "groups": [
+        "smcgconc"
+      ],
+      "phone": "(573)555-0161",
+      "email": "magnus.hathaway@example.com",
+      "notes": "",
+      "active": true,
+      "headshot": {
+        "path": "headshots/smcp32.jpg"
+      },
+      "meas": {
+        "height": "5'9\"",
+        "chest": "38",
+        "waist": "33",
+        "inseam": "31"
+      },
+      "added": "2026-08-20T10:31:00.000Z"
+    },
+    {
+      "id": "smcp33",
+      "first": "Nikhil",
+      "last": "Brightwell",
+      "display": "",
+      "pronouns": "he/him",
+      "number": "67262",
+      "role": "",
+      "section": "B2",
+      "billing": "",
+      "groups": [
+        "smcgconc",
+        "smcgcham"
+      ],
+      "phone": "(573)555-0162",
+      "email": "nikhil.brightwell@example.com",
+      "notes": "",
+      "active": true,
+      "headshot": {
+        "path": "headshots/smcp33.jpg"
+      },
+      "meas": {
+        "height": "6'0\"",
+        "chest": "42",
+        "waist": "30",
+        "inseam": "33"
+      },
+      "added": "2026-08-20T10:32:00.000Z"
+    },
+    {
+      "id": "smcp34",
+      "first": "Otis",
+      "last": "Kettering",
+      "display": "",
+      "pronouns": "he/him",
+      "number": "32851",
+      "role": "",
+      "section": "B2",
+      "billing": "",
+      "groups": [
+        "smcgconc"
+      ],
+      "phone": "(573)555-0163",
+      "email": "otis.kettering@example.com",
+      "notes": "",
+      "active": true,
+      "headshot": {
+        "path": "headshots/smcp34.jpg"
+      },
+      "meas": {
+        "height": "5'6\"",
+        "chest": "41",
+        "waist": "30",
+        "inseam": "28"
+      },
+      "added": "2026-08-20T10:33:00.000Z"
+    },
+    {
+      "id": "smcp35",
+      "first": "Corinne",
+      "last": "Halvorsen",
+      "display": "",
+      "pronouns": "she/her",
+      "number": "34701",
+      "role": "Director",
+      "section": "",
+      "billing": "",
+      "groups": [
+        "smcgstaf"
+      ],
+      "phone": "(573)555-0164",
+      "email": "corinne.halvorsen@example.com",
+      "notes": "",
+      "active": true,
+      "headshot": {
+        "path": "headshots/smcp35.jpg"
+      },
+      "meas": {},
+      "added": "2026-08-20T10:34:00.000Z"
+    },
+    {
+      "id": "smcp36",
+      "first": "Malcolm",
+      "last": "Reyes-Hart",
+      "display": "",
+      "pronouns": "he/him",
+      "number": "38205",
+      "role": "Accompanist",
+      "section": "",
+      "billing": "",
+      "groups": [
+        "smcgstaf"
+      ],
+      "phone": "(573)555-0165",
+      "email": "malcolm.reyes-hart@example.com",
+      "notes": "",
+      "active": true,
+      "headshot": {
+        "path": "headshots/smcp36.jpg"
+      },
+      "meas": {},
+      "added": "2026-08-20T10:35:00.000Z"
+    }
+  ],
+  "calls": [
+    {
+      "id": "smcc01",
+      "date": "2027-01-06",
+      "kind": "Rehearsal",
+      "start": "15:30",
+      "end": "17:00",
+      "show": "",
+      "place": "Choir Room",
+      "work": "Read spring music",
+      "groups": [
+        "smcgconc"
+      ],
+      "people": [],
+      "notCalled": [],
+      "notes": "",
+      "absentAt": "15:15"
+    },
+    {
+      "id": "smcc02",
+      "date": "2027-01-13",
+      "kind": "Rehearsal",
+      "start": "15:30",
+      "end": "17:00",
+      "show": "",
+      "place": "Choir Room",
+      "work": "Sectionals",
+      "groups": [
+        "smcgconc"
+      ],
+      "people": [],
+      "notCalled": [],
+      "notes": "",
+      "absentAt": "15:15"
+    },
+    {
+      "id": "smcc03",
+      "date": "2027-01-20",
+      "kind": "Rehearsal",
+      "start": "15:30",
+      "end": "17:00",
+      "show": "",
+      "place": "Choir Room",
+      "work": "Shenandoah, Deep River",
+      "groups": [
+        "smcgconc"
+      ],
+      "people": [],
+      "notCalled": [],
+      "notes": "",
+      "absentAt": "15:15"
+    },
+    {
+      "id": "smcc04",
+      "date": "2027-01-21",
+      "kind": "Rehearsal",
+      "start": "15:30",
+      "end": "17:00",
+      "show": "",
+      "place": "Choir Room",
+      "work": "Chamber: madrigals",
+      "groups": [
+        "smcgcham"
+      ],
+      "people": [],
+      "notCalled": [],
+      "notes": "",
+      "absentAt": "15:15"
+    },
+    {
+      "id": "smcc05",
+      "date": "2027-02-03",
+      "kind": "Rehearsal",
+      "start": "15:30",
+      "end": "17:00",
+      "show": "",
+      "place": "Choir Room",
+      "work": "Memorize set one",
+      "groups": [
+        "smcgconc"
+      ],
+      "people": [],
+      "notCalled": [],
+      "notes": "",
+      "absentAt": "15:15"
+    },
+    {
+      "id": "smcc06",
+      "date": "2027-02-04",
+      "kind": "Rehearsal",
+      "start": "15:30",
+      "end": "17:00",
+      "show": "",
+      "place": "Choir Room",
+      "work": "Chamber: madrigals",
+      "groups": [
+        "smcgcham"
+      ],
+      "people": [],
+      "notCalled": [],
+      "notes": "",
+      "absentAt": "15:15"
+    },
+    {
+      "id": "smcc07",
+      "date": "2027-03-03",
+      "kind": "Rehearsal",
+      "start": "15:30",
+      "end": "17:00",
+      "show": "",
+      "place": "Choir Room",
+      "work": "Run set one",
+      "groups": [
+        "smcgconc"
+      ],
+      "people": [],
+      "notCalled": [],
+      "notes": "",
+      "absentAt": "15:15"
+    },
+    {
+      "id": "smcc08",
+      "date": "2027-04-07",
+      "kind": "Rehearsal",
+      "start": "15:30",
+      "end": "17:00",
+      "show": "",
+      "place": "Choir Room",
+      "work": "Run full program",
+      "groups": [
+        "smcgconc"
+      ],
+      "people": [],
+      "notCalled": [],
+      "notes": "",
+      "absentAt": "15:15"
+    },
+    {
+      "id": "smcc09",
+      "date": "2027-04-21",
+      "kind": "Dress",
+      "start": "18:00",
+      "end": "20:30",
+      "show": "",
+      "place": "Auditorium",
+      "work": "Dress rehearsal",
+      "groups": [
+        "smcgconc"
+      ],
+      "people": [],
+      "notCalled": [],
+      "notes": "",
+      "absentAt": "17:45"
+    },
+    {
+      "id": "smcc10",
+      "date": "2027-04-22",
+      "kind": "Performance",
+      "start": "18:15",
+      "end": "21:00",
+      "show": "19:00",
+      "place": "Auditorium",
+      "work": "",
+      "groups": [
+        "smcgconc"
+      ],
+      "people": [],
+      "notCalled": [],
+      "notes": "",
+      "absentAt": "18:30"
+    }
+  ],
+  "mics": {
+    "count": 8,
+    "plots": [
+      {
+        "id": "smcmain",
+        "name": "Main",
+        "rows": {}
+      }
+    ]
+  },
+  "link": {
+    "v": 1,
+    "calls": [
+      {
+        "id": "smcc01",
+        "date": "2027-01-06",
+        "kind": "Rehearsal",
+        "start": "15:30",
+        "end": "17:00",
+        "show": "",
+        "place": "Choir Room",
+        "work": "Read spring music",
+        "called": [
+          "smcp01",
+          "smcp02",
+          "smcp03",
+          "smcp04",
+          "smcp05",
+          "smcp06",
+          "smcp07",
+          "smcp08",
+          "smcp09",
+          "smcp10",
+          "smcp11",
+          "smcp12",
+          "smcp13",
+          "smcp14",
+          "smcp15",
+          "smcp16",
+          "smcp17",
+          "smcp18",
+          "smcp19",
+          "smcp20",
+          "smcp21",
+          "smcp22",
+          "smcp23",
+          "smcp24",
+          "smcp25",
+          "smcp26",
+          "smcp27",
+          "smcp28",
+          "smcp29",
+          "smcp30",
+          "smcp31",
+          "smcp32",
+          "smcp33",
+          "smcp34"
+        ]
+      },
+      {
+        "id": "smcc02",
+        "date": "2027-01-13",
+        "kind": "Rehearsal",
+        "start": "15:30",
+        "end": "17:00",
+        "show": "",
+        "place": "Choir Room",
+        "work": "Sectionals",
+        "called": [
+          "smcp01",
+          "smcp02",
+          "smcp03",
+          "smcp04",
+          "smcp05",
+          "smcp06",
+          "smcp07",
+          "smcp08",
+          "smcp09",
+          "smcp10",
+          "smcp11",
+          "smcp12",
+          "smcp13",
+          "smcp14",
+          "smcp15",
+          "smcp16",
+          "smcp17",
+          "smcp18",
+          "smcp19",
+          "smcp20",
+          "smcp21",
+          "smcp22",
+          "smcp23",
+          "smcp24",
+          "smcp25",
+          "smcp26",
+          "smcp27",
+          "smcp28",
+          "smcp29",
+          "smcp30",
+          "smcp31",
+          "smcp32",
+          "smcp33",
+          "smcp34"
+        ]
+      },
+      {
+        "id": "smcc03",
+        "date": "2027-01-20",
+        "kind": "Rehearsal",
+        "start": "15:30",
+        "end": "17:00",
+        "show": "",
+        "place": "Choir Room",
+        "work": "Shenandoah, Deep River",
+        "called": [
+          "smcp01",
+          "smcp02",
+          "smcp03",
+          "smcp04",
+          "smcp05",
+          "smcp06",
+          "smcp07",
+          "smcp08",
+          "smcp09",
+          "smcp10",
+          "smcp11",
+          "smcp12",
+          "smcp13",
+          "smcp14",
+          "smcp15",
+          "smcp16",
+          "smcp17",
+          "smcp18",
+          "smcp19",
+          "smcp20",
+          "smcp21",
+          "smcp22",
+          "smcp23",
+          "smcp24",
+          "smcp25",
+          "smcp26",
+          "smcp27",
+          "smcp28",
+          "smcp29",
+          "smcp30",
+          "smcp31",
+          "smcp32",
+          "smcp33",
+          "smcp34"
+        ]
+      },
+      {
+        "id": "smcc04",
+        "date": "2027-01-21",
+        "kind": "Rehearsal",
+        "start": "15:30",
+        "end": "17:00",
+        "show": "",
+        "place": "Choir Room",
+        "work": "Chamber: madrigals",
+        "called": [
+          "smcp01",
+          "smcp03",
+          "smcp05",
+          "smcp07",
+          "smcp11",
+          "smcp13",
+          "smcp15",
+          "smcp17",
+          "smcp20",
+          "smcp22",
+          "smcp24",
+          "smcp26",
+          "smcp27",
+          "smcp29",
+          "smcp31",
+          "smcp33"
+        ]
+      },
+      {
+        "id": "smcc05",
+        "date": "2027-02-03",
+        "kind": "Rehearsal",
+        "start": "15:30",
+        "end": "17:00",
+        "show": "",
+        "place": "Choir Room",
+        "work": "Memorize set one",
+        "called": [
+          "smcp01",
+          "smcp02",
+          "smcp03",
+          "smcp04",
+          "smcp05",
+          "smcp06",
+          "smcp07",
+          "smcp08",
+          "smcp09",
+          "smcp10",
+          "smcp11",
+          "smcp12",
+          "smcp13",
+          "smcp14",
+          "smcp15",
+          "smcp16",
+          "smcp17",
+          "smcp18",
+          "smcp19",
+          "smcp20",
+          "smcp21",
+          "smcp22",
+          "smcp23",
+          "smcp24",
+          "smcp25",
+          "smcp26",
+          "smcp27",
+          "smcp28",
+          "smcp29",
+          "smcp30",
+          "smcp31",
+          "smcp32",
+          "smcp33",
+          "smcp34"
+        ]
+      },
+      {
+        "id": "smcc06",
+        "date": "2027-02-04",
+        "kind": "Rehearsal",
+        "start": "15:30",
+        "end": "17:00",
+        "show": "",
+        "place": "Choir Room",
+        "work": "Chamber: madrigals",
+        "called": [
+          "smcp01",
+          "smcp03",
+          "smcp05",
+          "smcp07",
+          "smcp11",
+          "smcp13",
+          "smcp15",
+          "smcp17",
+          "smcp20",
+          "smcp22",
+          "smcp24",
+          "smcp26",
+          "smcp27",
+          "smcp29",
+          "smcp31",
+          "smcp33"
+        ]
+      },
+      {
+        "id": "smcc07",
+        "date": "2027-03-03",
+        "kind": "Rehearsal",
+        "start": "15:30",
+        "end": "17:00",
+        "show": "",
+        "place": "Choir Room",
+        "work": "Run set one",
+        "called": [
+          "smcp01",
+          "smcp02",
+          "smcp03",
+          "smcp04",
+          "smcp05",
+          "smcp06",
+          "smcp07",
+          "smcp08",
+          "smcp09",
+          "smcp10",
+          "smcp11",
+          "smcp12",
+          "smcp13",
+          "smcp14",
+          "smcp15",
+          "smcp16",
+          "smcp17",
+          "smcp18",
+          "smcp19",
+          "smcp20",
+          "smcp21",
+          "smcp22",
+          "smcp23",
+          "smcp24",
+          "smcp25",
+          "smcp26",
+          "smcp27",
+          "smcp28",
+          "smcp29",
+          "smcp30",
+          "smcp31",
+          "smcp32",
+          "smcp33",
+          "smcp34"
+        ]
+      },
+      {
+        "id": "smcc08",
+        "date": "2027-04-07",
+        "kind": "Rehearsal",
+        "start": "15:30",
+        "end": "17:00",
+        "show": "",
+        "place": "Choir Room",
+        "work": "Run full program",
+        "called": [
+          "smcp01",
+          "smcp02",
+          "smcp03",
+          "smcp04",
+          "smcp05",
+          "smcp06",
+          "smcp07",
+          "smcp08",
+          "smcp09",
+          "smcp10",
+          "smcp11",
+          "smcp12",
+          "smcp13",
+          "smcp14",
+          "smcp15",
+          "smcp16",
+          "smcp17",
+          "smcp18",
+          "smcp19",
+          "smcp20",
+          "smcp21",
+          "smcp22",
+          "smcp23",
+          "smcp24",
+          "smcp25",
+          "smcp26",
+          "smcp27",
+          "smcp28",
+          "smcp29",
+          "smcp30",
+          "smcp31",
+          "smcp32",
+          "smcp33",
+          "smcp34"
+        ]
+      },
+      {
+        "id": "smcc09",
+        "date": "2027-04-21",
+        "kind": "Dress",
+        "start": "18:00",
+        "end": "20:30",
+        "show": "",
+        "place": "Auditorium",
+        "work": "Dress rehearsal",
+        "called": [
+          "smcp01",
+          "smcp02",
+          "smcp03",
+          "smcp04",
+          "smcp05",
+          "smcp06",
+          "smcp07",
+          "smcp08",
+          "smcp09",
+          "smcp10",
+          "smcp11",
+          "smcp12",
+          "smcp13",
+          "smcp14",
+          "smcp15",
+          "smcp16",
+          "smcp17",
+          "smcp18",
+          "smcp19",
+          "smcp20",
+          "smcp21",
+          "smcp22",
+          "smcp23",
+          "smcp24",
+          "smcp25",
+          "smcp26",
+          "smcp27",
+          "smcp28",
+          "smcp29",
+          "smcp30",
+          "smcp31",
+          "smcp32",
+          "smcp33",
+          "smcp34"
+        ]
+      },
+      {
+        "id": "smcc10",
+        "date": "2027-04-22",
+        "kind": "Performance",
+        "start": "18:15",
+        "end": "21:00",
+        "show": "19:00",
+        "place": "Auditorium",
+        "work": "",
+        "called": [
+          "smcp01",
+          "smcp02",
+          "smcp03",
+          "smcp04",
+          "smcp05",
+          "smcp06",
+          "smcp07",
+          "smcp08",
+          "smcp09",
+          "smcp10",
+          "smcp11",
+          "smcp12",
+          "smcp13",
+          "smcp14",
+          "smcp15",
+          "smcp16",
+          "smcp17",
+          "smcp18",
+          "smcp19",
+          "smcp20",
+          "smcp21",
+          "smcp22",
+          "smcp23",
+          "smcp24",
+          "smcp25",
+          "smcp26",
+          "smcp27",
+          "smcp28",
+          "smcp29",
+          "smcp30",
+          "smcp31",
+          "smcp32",
+          "smcp33",
+          "smcp34"
+        ]
+      }
+    ],
+    "names": {
+      "smcp01": "Adeline T.",
+      "smcp02": "Bianca O.",
+      "smcp03": "Chloe W.",
+      "smcp04": "Daphne Z.",
+      "smcp05": "Elise E.",
+      "smcp06": "Freya I.",
+      "smcp07": "Greta E.",
+      "smcp08": "Imogen I.",
+      "smcp09": "Jocelyn C.",
+      "smcp10": "Keiko R.",
+      "smcp11": "Leila F.",
+      "smcp12": "Maren D.",
+      "smcp13": "Noemi M.",
+      "smcp14": "Opal C.",
+      "smcp15": "Paige B.",
+      "smcp16": "Renata N.",
+      "smcp17": "Selah L.",
+      "smcp18": "Tamsin S.",
+      "smcp19": "Una A.",
+      "smcp20": "Anders H.",
+      "smcp21": "Benedict V.",
+      "smcp22": "Caleb Y.",
+      "smcp23": "Dario F.",
+      "smcp24": "Ezra Q.",
+      "smcp25": "Finn D.",
+      "smcp26": "Gideon A.",
+      "smcp27": "Hugo G.",
+      "smcp28": "Isaac G.",
+      "smcp29": "Jasper P.",
+      "smcp30": "Kofi J.",
+      "smcp31": "Lorenzo U.",
+      "smcp32": "Magnus H.",
+      "smcp33": "Nikhil B.",
+      "smcp34": "Otis K.",
+      "smcp35": "Corinne H.",
+      "smcp36": "Malcolm R."
+    },
+    "pronouns": {
+      "smcp01": "she/her",
+      "smcp02": "she/her",
+      "smcp03": "she/her",
+      "smcp04": "she/her",
+      "smcp05": "she/her",
+      "smcp06": "she/her",
+      "smcp07": "she/her",
+      "smcp08": "she/her",
+      "smcp09": "she/her",
+      "smcp10": "she/her",
+      "smcp11": "she/her",
+      "smcp12": "she/her",
+      "smcp13": "she/her",
+      "smcp14": "they/them",
+      "smcp15": "she/her",
+      "smcp16": "she/her",
+      "smcp17": "she/her",
+      "smcp18": "she/her",
+      "smcp19": "she/her",
+      "smcp20": "he/him",
+      "smcp21": "he/him",
+      "smcp22": "he/him",
+      "smcp23": "he/him",
+      "smcp24": "he/him",
+      "smcp25": "he/him",
+      "smcp26": "he/him",
+      "smcp27": "he/him",
+      "smcp28": "he/him",
+      "smcp29": "he/him",
+      "smcp30": "he/him",
+      "smcp31": "he/him",
+      "smcp32": "he/him",
+      "smcp33": "he/him",
+      "smcp34": "he/him",
+      "smcp35": "she/her",
+      "smcp36": "he/him"
+    },
+    "mics": {}
+  },
+  "savedAt": "2026-12-29T04:58:04.872Z"
+}
