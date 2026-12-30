@@ -1,25 +1,24 @@
+cd C:\Users\mikep\Desktop\MiKollection\mikollection-suite
+@'
 name: Build installers
 
 on:
   workflow_dispatch:        # adds a "Run workflow" button on the Actions tab
-  push:
-    tags:
-      - 'v*'                # also runs when you push a tag like v2026.1.1
+    inputs:
+      platform:
+        description: 'Build for'
+        type: choice
+        options: [mac, windows, both]
+        default: mac
 
 jobs:
   build:
     strategy:
-      fail-fast: false      # if one platform fails, the other still finishes
+      fail-fast: false      # if one fails, the others still finish
       matrix:
-        include:
-          - os: windows-latest
-            script: build:win
-            files: dist/*.exe
-            label: windows
-          - os: macos-latest
-            script: build:mac
-            files: dist/*.dmg
-            label: mac
+        package: [choirs, theatre]
+        os: ${{ fromJSON(inputs.platform == 'both' && '["macos-latest","windows-latest"]' || inputs.platform == 'windows' && '["windows-latest"]' || '["macos-latest"]') }}
+    name: ${{ matrix.package }}, ${{ matrix.os }}
     runs-on: ${{ matrix.os }}
 
     steps:
@@ -35,14 +34,22 @@ jobs:
       - name: Install dependencies
         run: npm ci
 
+      # The apps' folders aren't here, so tools/ is used as committed (npm run sync, then commit)
       - name: Build installer
         shell: bash
-        run: npm run ${{ matrix.script }} -- --publish never
+        run: npm run pack:${{ matrix.package }} -- ${{ runner.os == 'macOS' && '--mac' || '--win' }} --publish never
 
       - name: Save installer
         uses: actions/upload-artifact@v4
         with:
-          name: ${{ github.event.repository.name }}-${{ matrix.label }}
-          path: ${{ matrix.files }}
+          name: MiKollection-${{ matrix.package }}-${{ runner.os == 'macOS' && 'mac' || 'windows' }}
+          path: |
+            dist/${{ matrix.package }}/*.dmg
+            dist/${{ matrix.package }}/*.exe
           if-no-files-found: error
           retention-days: 7
+'@ | Set-Content -Encoding ascii .github\workflows\build.yml
+git pull
+git add .github
+git commit -m "Use the suite's own installer builds"
+git push
