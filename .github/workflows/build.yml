@@ -1,5 +1,3 @@
-cd C:\Users\mikep\Desktop\MiKollection\mikollection-suite
-@'
 name: Build installers
 
 on:
