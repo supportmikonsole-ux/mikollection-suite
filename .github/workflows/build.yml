@@ -46,8 +46,3 @@ jobs:
             dist/${{ matrix.package }}/*.exe
           if-no-files-found: error
           retention-days: 7
-'@ | Set-Content -Encoding ascii .github\workflows\build.yml
-git pull
-git add .github
-git commit -m "Use the suite's own installer builds"
-git push
